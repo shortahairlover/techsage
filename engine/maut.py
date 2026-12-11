@@ -1,6 +1,6 @@
 """Multi-Attribute Utility Theory (MAUT) scoring.
 
-U(stack) = sum(w_i * v_i(stack)) + SOFT_BONUS * (number of soft rules satisfied)
+U(stack) = sum(w_i * v_i(stack)) + sum(bonus of each soft rule satisfied)
 
 Weights w_i come from the user's priority sliders (1-5), normalised to sum to 1.
 Values v_i are attribute values mapped to the range 0-1.
@@ -18,7 +18,7 @@ DIMENSIONS = {
     "biaya": "Biaya murah",
 }
 DEFAULT_PRIORITY = 3
-SOFT_BONUS = 0.05
+DEFAULT_SOFT_BONUS = 0.05
 BUDGET_LIMITS = {"le50k": 50_000, "le200k": 200_000}
 
 
@@ -65,7 +65,11 @@ def attribute_value(stack: dict, dim: str, answers: dict, cost_ref: int) -> floa
     raise KeyError(dim)
 
 
-def score(stack: dict, answers: dict, weights: dict[str, float], cost_ref: int, soft_satisfied: int = 0) -> dict:
+def soft_bonus(rules: list[dict]) -> float:
+    return sum(r.get("bonus", DEFAULT_SOFT_BONUS) for r in rules)
+
+
+def score(stack: dict, answers: dict, weights: dict[str, float], cost_ref: int, bonus: float = 0.0) -> dict:
     breakdown = []
     for dim, label in DIMENSIONS.items():
         value = attribute_value(stack, dim, answers, cost_ref)
@@ -77,7 +81,6 @@ def score(stack: dict, answers: dict, weights: dict[str, float], cost_ref: int, 
             "kontribusi": round(weights[dim] * value, 4),
         })
     utility = sum(b["kontribusi"] for b in breakdown)
-    bonus = SOFT_BONUS * soft_satisfied
     return {
         "utility": round(utility, 4),
         "bonus": round(bonus, 4),
