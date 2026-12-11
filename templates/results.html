@@ -1,13 +1,11 @@
-<!DOCTYPE html>
-<html lang="id">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hasil | TechSage</title>
-</head>
-<body>
-  <main>
-    <h1>Hasil</h1>
-  </main>
-</body>
-</html>
+{% extends "base.html" %}
+{% block title %}Stack untuk proyekmu{% endblock %}
+{% block page %}results{% endblock %}
+{% block content %}
+<div class="wrap" id="results">
+  <p class="loading">Mencari stack yang cocok...</p>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/results.js') }}"></script>
+{% endblock %}

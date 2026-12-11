@@ -71,6 +71,7 @@ a:hover { text-decoration-thickness: 2px; }
   outline: 2px solid var(--biru);
   outline-offset: 2px;
 }
+[tabindex="-1"]:focus { outline: none; }
 
 .sr-only {
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
@@ -462,7 +463,7 @@ a:hover { text-decoration-thickness: 2px; }
 .chip button:hover { background: #EAEEF1; color: var(--tinta); }
 .chip .ico { width: 16px; height: 16px; }
 
-.top-pick .peringkat-label { font-size: var(--fs-6); color: var(--pudar); font-weight: 550; }
+.top-pick .peringkat-label { font-size: var(--fs-6); color: var(--pudar); font-weight: 550; display: flex; align-items: center; gap: 12px; margin-bottom: 6px; }
 .top-pick .head { display: flex; justify-content: space-between; gap: 24px; align-items: start; flex-wrap: wrap; }
 .top-pick h2 { margin-top: 2px; }
 .top-pick .deskripsi { margin-top: 10px; max-width: var(--measure); color: var(--pudar); }
@@ -482,7 +483,7 @@ a:hover { text-decoration-thickness: 2px; }
 .rincian { display: grid; gap: 8px; font-size: var(--fs-6); }
 .rincian-row {
   display: grid;
-  grid-template-columns: 170px 1fr 44px 76px;
+  grid-template-columns: 196px 1fr 44px 76px;
   gap: 12px;
   align-items: center;
 }
@@ -653,7 +654,7 @@ td.num, th.num { text-align: right; }
   .row-detail { padding: 4px 0 28px; }
   .sumber dl { grid-template-columns: 1fr; gap: 2px; }
   .sumber dd { margin-bottom: 12px; }
-  .skor-besar { text-align: left; }
+  .skor-besar { text-align: left; display: flex; align-items: baseline; gap: 8px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
