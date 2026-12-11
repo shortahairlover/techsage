@@ -1,0 +1,1731 @@
+{
+  "meta": {
+    "sumber": "Stack Overflow Developer Survey 2026",
+    "url": "https://survey.stackoverflow.co/2026",
+    "lisensi": "Open Database License (ODbL) 1.0",
+    "total_responden": 30903,
+    "definisi": {
+      "usage_pct": "Persentase responden (yang menjawab kategori itu) yang pernah memakai teknologi tersebut.",
+      "admired_pct": "Persentase pemakai yang ingin tetap memakai teknologi tersebut.",
+      "learner_index": "Usage di kalangan pemula (Role = Student atau pengalaman coding <= 3 tahun) dibagi usage semua responden. Di atas 1 berarti relatif lebih populer di kalangan pemula.",
+      "proksi": "Stack yang frameworknya tidak ada di survei memakai data bahasanya; nilai komunitas dibatasi maksimal 4.",
+      "skor": "Peringkat persentil dalam satu kategori dibagi lima kuantil: 20% terbawah = 1, 20% teratas = 5."
+    }
+  },
+  "kategori": {
+    "Languages": {
+      "responden_menjawab": 13924,
+      "responden_pemula": 1392,
+      "teknologi": {
+        "JavaScript": {
+          "pengguna": 8742,
+          "usage_pct": 62.78,
+          "admired_pct": 42.03,
+          "learner_index": 0.951,
+          "skor_usage": 5,
+          "skor_admired": 3,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "SQL": {
+          "pengguna": 8237,
+          "usage_pct": 59.16,
+          "admired_pct": 51.39,
+          "learner_index": 0.793,
+          "skor_usage": 5,
+          "skor_admired": 5,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "HTML/CSS": {
+          "pengguna": 8211,
+          "usage_pct": 58.97,
+          "admired_pct": 47.77,
+          "learner_index": 1.105,
+          "skor_usage": 5,
+          "skor_admired": 3,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "Python": {
+          "pengguna": 8182,
+          "usage_pct": 58.76,
+          "admired_pct": 50.61,
+          "learner_index": 1.196,
+          "skor_usage": 5,
+          "skor_admired": 4,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "Bash/Shell (all shells)": {
+          "pengguna": 7231,
+          "usage_pct": 51.93,
+          "admired_pct": 48.11,
+          "learner_index": 0.928,
+          "skor_usage": 5,
+          "skor_admired": 4,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "TypeScript": {
+          "pengguna": 6169,
+          "usage_pct": 44.3,
+          "admired_pct": 53.01,
+          "learner_index": 0.759,
+          "skor_usage": 5,
+          "skor_admired": 5,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "Java": {
+          "pengguna": 3884,
+          "usage_pct": 27.89,
+          "admired_pct": 38.52,
+          "learner_index": 1.375,
+          "skor_usage": 5,
+          "skor_admired": 2,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "C#": {
+          "pengguna": 3818,
+          "usage_pct": 27.42,
+          "admired_pct": 50.08,
+          "learner_index": 0.849,
+          "skor_usage": 5,
+          "skor_admired": 4,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "PowerShell": {
+          "pengguna": 3472,
+          "usage_pct": 24.94,
+          "admired_pct": 31.45,
+          "learner_index": 0.89,
+          "skor_usage": 5,
+          "skor_admired": 1,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "C++": {
+          "pengguna": 3425,
+          "usage_pct": 24.6,
+          "admired_pct": 45.81,
+          "learner_index": 1.729,
+          "skor_usage": 5,
+          "skor_admired": 3,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "C": {
+          "pengguna": 3070,
+          "usage_pct": 22.05,
+          "admired_pct": 45.86,
+          "learner_index": 1.975,
+          "skor_usage": 4,
+          "skor_admired": 3,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "Rust": {
+          "pengguna": 2540,
+          "usage_pct": 18.24,
+          "admired_pct": 67.4,
+          "learner_index": 1.449,
+          "skor_usage": 4,
+          "skor_admired": 5,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "PHP": {
+          "pengguna": 2490,
+          "usage_pct": 17.88,
+          "admired_pct": 35.7,
+          "learner_index": 0.86,
+          "skor_usage": 4,
+          "skor_admired": 2,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "Go": {
+          "pengguna": 2328,
+          "usage_pct": 16.72,
+          "admired_pct": 49.48,
+          "learner_index": 0.859,
+          "skor_usage": 4,
+          "skor_admired": 4,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "Kotlin": {
+          "pengguna": 1524,
+          "usage_pct": 10.95,
+          "admired_pct": 43.11,
+          "learner_index": 1.063,
+          "skor_usage": 4,
+          "skor_admired": 3,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "Lua": {
+          "pengguna": 1327,
+          "usage_pct": 9.53,
+          "admired_pct": 40.77,
+          "learner_index": 1.839,
+          "skor_usage": 4,
+          "skor_admired": 2,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "Assembly": {
+          "pengguna": 1019,
+          "usage_pct": 7.32,
+          "admired_pct": 48.38,
+          "learner_index": 2.179,
+          "skor_usage": 4,
+          "skor_admired": 4,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "Swift": {
+          "pengguna": 827,
+          "usage_pct": 5.94,
+          "admired_pct": 48.25,
+          "learner_index": 0.835,
+          "skor_usage": 4,
+          "skor_admired": 4,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "Ruby": {
+          "pengguna": 823,
+          "usage_pct": 5.91,
+          "admired_pct": 42.41,
+          "learner_index": 0.62,
+          "skor_usage": 4,
+          "skor_admired": 3,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "Dart": {
+          "pengguna": 694,
+          "usage_pct": 4.98,
+          "admired_pct": 42.22,
+          "learner_index": 1.283,
+          "skor_usage": 4,
+          "skor_admired": 3,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "R": {
+          "pengguna": 639,
+          "usage_pct": 4.59,
+          "admired_pct": 40.69,
+          "learner_index": 1.331,
+          "skor_usage": 3,
+          "skor_admired": 2,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "Nix": {
+          "pengguna": 623,
+          "usage_pct": 4.47,
+          "admired_pct": 56.82,
+          "learner_index": 2.055,
+          "skor_usage": 3,
+          "skor_admired": 5,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "GDScript": {
+          "pengguna": 571,
+          "usage_pct": 4.1,
+          "admired_pct": 53.77,
+          "learner_index": 2.435,
+          "skor_usage": 3,
+          "skor_admired": 5,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "Visual Basic (.Net)": {
+          "pengguna": 557,
+          "usage_pct": 4.0,
+          "admired_pct": 25.49,
+          "learner_index": 1.095,
+          "skor_usage": 3,
+          "skor_admired": 1,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "VBA": {
+          "pengguna": 551,
+          "usage_pct": 3.96,
+          "admired_pct": 20.15,
+          "learner_index": 0.817,
+          "skor_usage": 3,
+          "skor_admired": 1,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "Groovy": {
+          "pengguna": 541,
+          "usage_pct": 3.89,
+          "admired_pct": 21.81,
+          "learner_index": 0.61,
+          "skor_usage": 3,
+          "skor_admired": 1,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "Perl": {
+          "pengguna": 538,
+          "usage_pct": 3.86,
+          "admired_pct": 30.67,
+          "learner_index": 0.595,
+          "skor_usage": 3,
+          "skor_admired": 1,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "MATLAB": {
+          "pengguna": 513,
+          "usage_pct": 3.68,
+          "admired_pct": 24.37,
+          "learner_index": 2.242,
+          "skor_usage": 3,
+          "skor_admired": 1,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "Zig": {
+          "pengguna": 398,
+          "usage_pct": 2.86,
+          "admired_pct": 58.29,
+          "learner_index": 2.111,
+          "skor_usage": 3,
+          "skor_admired": 5,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "MicroPython": {
+          "pengguna": 384,
+          "usage_pct": 2.76,
+          "admired_pct": 36.98,
+          "learner_index": 2.292,
+          "skor_usage": 2,
+          "skor_admired": 2,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "Lisp": {
+          "pengguna": 367,
+          "usage_pct": 2.64,
+          "admired_pct": 55.59,
+          "learner_index": 1.826,
+          "skor_usage": 2,
+          "skor_admired": 5,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "Elixir": {
+          "pengguna": 366,
+          "usage_pct": 2.63,
+          "admired_pct": 62.02,
+          "learner_index": 0.929,
+          "skor_usage": 2,
+          "skor_admired": 5,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "Objective-C": {
+          "pengguna": 357,
+          "usage_pct": 2.56,
+          "admired_pct": 21.29,
+          "learner_index": 1.065,
+          "skor_usage": 2,
+          "skor_admired": 1,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "Haskell": {
+          "pengguna": 324,
+          "usage_pct": 2.33,
+          "admired_pct": 47.84,
+          "learner_index": 2.624,
+          "skor_usage": 2,
+          "skor_admired": 4,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "Scala": {
+          "pengguna": 309,
+          "usage_pct": 2.22,
+          "admired_pct": 39.16,
+          "learner_index": 1.068,
+          "skor_usage": 2,
+          "skor_admired": 2,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "Delphi": {
+          "pengguna": 266,
+          "usage_pct": 1.91,
+          "admired_pct": 35.71,
+          "learner_index": 0.827,
+          "skor_usage": 2,
+          "skor_admired": 2,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "Fortran": {
+          "pengguna": 239,
+          "usage_pct": 1.72,
+          "admired_pct": 33.05,
+          "learner_index": 1.214,
+          "skor_usage": 2,
+          "skor_admired": 1,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "Erlang": {
+          "pengguna": 218,
+          "usage_pct": 1.57,
+          "admired_pct": 49.08,
+          "learner_index": 1.147,
+          "skor_usage": 2,
+          "skor_admired": 4,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "Julia": {
+          "pengguna": 210,
+          "usage_pct": 1.51,
+          "admired_pct": 47.14,
+          "learner_index": 1.62,
+          "skor_usage": 2,
+          "skor_admired": 3,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "Clojure": {
+          "pengguna": 187,
+          "usage_pct": 1.34,
+          "admired_pct": 48.66,
+          "learner_index": 1.712,
+          "skor_usage": 1,
+          "skor_admired": 4,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "Gleam": {
+          "pengguna": 176,
+          "usage_pct": 1.26,
+          "admired_pct": 52.27,
+          "learner_index": 2.046,
+          "skor_usage": 1,
+          "skor_admired": 5,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "Ada": {
+          "pengguna": 172,
+          "usage_pct": 1.24,
+          "admired_pct": 38.37,
+          "learner_index": 2.035,
+          "skor_usage": 1,
+          "skor_admired": 2,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "F#": {
+          "pengguna": 172,
+          "usage_pct": 1.24,
+          "admired_pct": 48.26,
+          "learner_index": 1.338,
+          "skor_usage": 1,
+          "skor_admired": 4,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "OCaml": {
+          "pengguna": 165,
+          "usage_pct": 1.19,
+          "admired_pct": 51.52,
+          "learner_index": 2.849,
+          "skor_usage": 1,
+          "skor_admired": 5,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "COBOL": {
+          "pengguna": 150,
+          "usage_pct": 1.08,
+          "admired_pct": 28.0,
+          "learner_index": 1.534,
+          "skor_usage": 1,
+          "skor_admired": 1,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "Prolog": {
+          "pengguna": 129,
+          "usage_pct": 0.93,
+          "admired_pct": 34.11,
+          "learner_index": 2.249,
+          "skor_usage": 1,
+          "skor_admired": 2,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "Solidity": {
+          "pengguna": 118,
+          "usage_pct": 0.85,
+          "admired_pct": 41.53,
+          "learner_index": 2.034,
+          "skor_usage": 1,
+          "skor_admired": 2,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "Mojo": {
+          "pengguna": 82,
+          "usage_pct": 0.59,
+          "admired_pct": 45.12,
+          "learner_index": 2.562,
+          "skor_usage": 1,
+          "skor_admired": 3,
+          "skor_learner": 5,
+          "sampel_kecil": true
+        }
+      }
+    },
+    "Databases": {
+      "responden_menjawab": 11852,
+      "responden_pemula": 896,
+      "teknologi": {
+        "PostgreSQL": {
+          "pengguna": 6983,
+          "usage_pct": 58.92,
+          "admired_pct": 62.25,
+          "learner_index": 0.907,
+          "skor_usage": 5,
+          "skor_admired": 5,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "SQLite": {
+          "pengguna": 5081,
+          "usage_pct": 42.87,
+          "admired_pct": 56.37,
+          "learner_index": 1.27,
+          "skor_usage": 5,
+          "skor_admired": 5,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "MySQL": {
+          "pengguna": 4235,
+          "usage_pct": 35.73,
+          "admired_pct": 38.23,
+          "learner_index": 1.193,
+          "skor_usage": 5,
+          "skor_admired": 3,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "Redis": {
+          "pengguna": 3414,
+          "usage_pct": 28.81,
+          "admired_pct": 51.0,
+          "learner_index": 0.639,
+          "skor_usage": 5,
+          "skor_admired": 5,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "Microsoft SQL Server": {
+          "pengguna": 3270,
+          "usage_pct": 27.59,
+          "admired_pct": 41.77,
+          "learner_index": 0.607,
+          "skor_usage": 5,
+          "skor_admired": 4,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "MariaDB": {
+          "pengguna": 2446,
+          "usage_pct": 20.64,
+          "admired_pct": 43.3,
+          "learner_index": 0.936,
+          "skor_usage": 5,
+          "skor_admired": 4,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "MongoDB": {
+          "pengguna": 2297,
+          "usage_pct": 19.38,
+          "admired_pct": 38.53,
+          "learner_index": 1.29,
+          "skor_usage": 4,
+          "skor_admired": 3,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "Elasticsearch": {
+          "pengguna": 1784,
+          "usage_pct": 15.05,
+          "admired_pct": 35.48,
+          "learner_index": 0.304,
+          "skor_usage": 4,
+          "skor_admired": 2,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "Oracle": {
+          "pengguna": 1133,
+          "usage_pct": 9.56,
+          "admired_pct": 31.42,
+          "learner_index": 0.794,
+          "skor_usage": 4,
+          "skor_admired": 1,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "Dynamodb": {
+          "pengguna": 1116,
+          "usage_pct": 9.42,
+          "admired_pct": 37.54,
+          "learner_index": 0.427,
+          "skor_usage": 4,
+          "skor_admired": 3,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "Supabase": {
+          "pengguna": 933,
+          "usage_pct": 7.87,
+          "admired_pct": 41.26,
+          "learner_index": 1.886,
+          "skor_usage": 4,
+          "skor_admired": 4,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "BigQuery": {
+          "pengguna": 809,
+          "usage_pct": 6.83,
+          "admired_pct": 40.05,
+          "learner_index": 0.867,
+          "skor_usage": 4,
+          "skor_admired": 3,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "DuckDB": {
+          "pengguna": 690,
+          "usage_pct": 5.82,
+          "admired_pct": 50.58,
+          "learner_index": 0.92,
+          "skor_usage": 3,
+          "skor_admired": 5,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "Valkey": {
+          "pengguna": 603,
+          "usage_pct": 5.09,
+          "admired_pct": 56.22,
+          "learner_index": 0.899,
+          "skor_usage": 3,
+          "skor_admired": 5,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "Cloud Firestore": {
+          "pengguna": 582,
+          "usage_pct": 4.91,
+          "admired_pct": 34.02,
+          "learner_index": 1.227,
+          "skor_usage": 3,
+          "skor_admired": 2,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "H2": {
+          "pengguna": 564,
+          "usage_pct": 4.76,
+          "admired_pct": 35.99,
+          "learner_index": 1.055,
+          "skor_usage": 3,
+          "skor_admired": 2,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "Snowflake": {
+          "pengguna": 541,
+          "usage_pct": 4.56,
+          "admired_pct": 35.86,
+          "learner_index": 0.685,
+          "skor_usage": 3,
+          "skor_admired": 2,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "Cosmos DB": {
+          "pengguna": 513,
+          "usage_pct": 4.33,
+          "admired_pct": 35.48,
+          "learner_index": 0.49,
+          "skor_usage": 3,
+          "skor_admired": 2,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "Databricks SQL": {
+          "pengguna": 510,
+          "usage_pct": 4.3,
+          "admired_pct": 36.47,
+          "learner_index": 1.012,
+          "skor_usage": 2,
+          "skor_admired": 2,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "Firebase Realtime Database": {
+          "pengguna": 504,
+          "usage_pct": 4.25,
+          "admired_pct": 38.69,
+          "learner_index": 1.785,
+          "skor_usage": 2,
+          "skor_admired": 3,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "Microsoft Access": {
+          "pengguna": 483,
+          "usage_pct": 4.08,
+          "admired_pct": 25.05,
+          "learner_index": 1.588,
+          "skor_usage": 2,
+          "skor_admired": 1,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "InfluxDB": {
+          "pengguna": 432,
+          "usage_pct": 3.64,
+          "admired_pct": 31.48,
+          "learner_index": 1.01,
+          "skor_usage": 2,
+          "skor_admired": 1,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "Clickhouse": {
+          "pengguna": 428,
+          "usage_pct": 3.61,
+          "admired_pct": 50.47,
+          "learner_index": 0.742,
+          "skor_usage": 2,
+          "skor_admired": 5,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "Neo4J": {
+          "pengguna": 332,
+          "usage_pct": 2.8,
+          "admired_pct": 40.36,
+          "learner_index": 1.434,
+          "skor_usage": 2,
+          "skor_admired": 4,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "Cassandra": {
+          "pengguna": 300,
+          "usage_pct": 2.53,
+          "admired_pct": 30.0,
+          "learner_index": 1.146,
+          "skor_usage": 1,
+          "skor_admired": 1,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "IBM DB2": {
+          "pengguna": 269,
+          "usage_pct": 2.27,
+          "admired_pct": 27.51,
+          "learner_index": 1.082,
+          "skor_usage": 1,
+          "skor_admired": 1,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "Amazon Redshift": {
+          "pengguna": 268,
+          "usage_pct": 2.26,
+          "admired_pct": 29.85,
+          "learner_index": 0.74,
+          "skor_usage": 1,
+          "skor_admired": 1,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "Pocketbase": {
+          "pengguna": 128,
+          "usage_pct": 1.08,
+          "admired_pct": 45.31,
+          "learner_index": 2.17,
+          "skor_usage": 1,
+          "skor_admired": 4,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "Cockroachdb": {
+          "pengguna": 117,
+          "usage_pct": 0.99,
+          "admired_pct": 40.17,
+          "learner_index": 2.035,
+          "skor_usage": 1,
+          "skor_admired": 3,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "Datomic": {
+          "pengguna": 64,
+          "usage_pct": 0.54,
+          "admired_pct": 46.88,
+          "learner_index": 3.1,
+          "skor_usage": 1,
+          "skor_admired": 4,
+          "skor_learner": 5,
+          "sampel_kecil": true
+        }
+      }
+    },
+    "WebFramework": {
+      "responden_menjawab": 9957,
+      "responden_pemula": 851,
+      "teknologi": {
+        "Node.js": {
+          "pengguna": 4769,
+          "usage_pct": 47.9,
+          "admired_pct": 46.11,
+          "learner_index": 1.17,
+          "skor_usage": 5,
+          "skor_admired": 3,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "React": {
+          "pengguna": 4263,
+          "usage_pct": 42.81,
+          "admired_pct": 46.7,
+          "learner_index": 0.985,
+          "skor_usage": 5,
+          "skor_admired": 3,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "Next.js": {
+          "pengguna": 2117,
+          "usage_pct": 21.26,
+          "admired_pct": 39.3,
+          "learner_index": 1.194,
+          "skor_usage": 5,
+          "skor_admired": 2,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "ASP.NET Core": {
+          "pengguna": 2045,
+          "usage_pct": 20.54,
+          "admired_pct": 58.0,
+          "learner_index": 0.515,
+          "skor_usage": 5,
+          "skor_admired": 5,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "jQuery": {
+          "pengguna": 2028,
+          "usage_pct": 20.37,
+          "admired_pct": 26.63,
+          "learner_index": 0.635,
+          "skor_usage": 5,
+          "skor_admired": 1,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "FastAPI": {
+          "pengguna": 1903,
+          "usage_pct": 19.11,
+          "admired_pct": 51.34,
+          "learner_index": 1.162,
+          "skor_usage": 5,
+          "skor_admired": 4,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "Vue.js": {
+          "pengguna": 1773,
+          "usage_pct": 17.81,
+          "admired_pct": 47.15,
+          "learner_index": 0.845,
+          "skor_usage": 5,
+          "skor_admired": 3,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "Angular": {
+          "pengguna": 1642,
+          "usage_pct": 16.49,
+          "admired_pct": 42.08,
+          "learner_index": 0.542,
+          "skor_usage": 4,
+          "skor_admired": 2,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "Express": {
+          "pengguna": 1604,
+          "usage_pct": 16.11,
+          "admired_pct": 39.78,
+          "learner_index": 1.379,
+          "skor_usage": 4,
+          "skor_admired": 2,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "ASP.NET": {
+          "pengguna": 1428,
+          "usage_pct": 14.34,
+          "admired_pct": 31.65,
+          "learner_index": 0.647,
+          "skor_usage": 4,
+          "skor_admired": 1,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "WordPress": {
+          "pengguna": 1365,
+          "usage_pct": 13.71,
+          "admired_pct": 26.52,
+          "learner_index": 1.054,
+          "skor_usage": 4,
+          "skor_admired": 1,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "Spring Boot": {
+          "pengguna": 1314,
+          "usage_pct": 13.2,
+          "admired_pct": 50.15,
+          "learner_index": 0.899,
+          "skor_usage": 4,
+          "skor_admired": 4,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "Flask": {
+          "pengguna": 1284,
+          "usage_pct": 12.9,
+          "admired_pct": 38.08,
+          "learner_index": 1.504,
+          "skor_usage": 4,
+          "skor_admired": 1,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "Django": {
+          "pengguna": 1160,
+          "usage_pct": 11.65,
+          "admired_pct": 43.79,
+          "learner_index": 1.372,
+          "skor_usage": 4,
+          "skor_admired": 2,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "Svelte": {
+          "pengguna": 802,
+          "usage_pct": 8.05,
+          "admired_pct": 59.35,
+          "learner_index": 1.838,
+          "skor_usage": 3,
+          "skor_admired": 5,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "Laravel": {
+          "pengguna": 785,
+          "usage_pct": 7.88,
+          "admired_pct": 45.22,
+          "learner_index": 0.745,
+          "skor_usage": 3,
+          "skor_admired": 3,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "Blazor": {
+          "pengguna": 692,
+          "usage_pct": 6.95,
+          "admired_pct": 47.4,
+          "learner_index": 0.626,
+          "skor_usage": 3,
+          "skor_admired": 3,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "Astro": {
+          "pengguna": 634,
+          "usage_pct": 6.37,
+          "admired_pct": 58.83,
+          "learner_index": 1.513,
+          "skor_usage": 3,
+          "skor_admired": 5,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "AngularJS": {
+          "pengguna": 612,
+          "usage_pct": 6.15,
+          "admired_pct": 20.1,
+          "learner_index": 0.822,
+          "skor_usage": 3,
+          "skor_admired": 1,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "NestJS": {
+          "pengguna": 600,
+          "usage_pct": 6.03,
+          "admired_pct": 46.33,
+          "learner_index": 0.995,
+          "skor_usage": 3,
+          "skor_admired": 3,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "Ruby on Rails": {
+          "pengguna": 583,
+          "usage_pct": 5.86,
+          "admired_pct": 50.09,
+          "learner_index": 0.442,
+          "skor_usage": 3,
+          "skor_admired": 4,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "SvelteKit": {
+          "pengguna": 576,
+          "usage_pct": 5.78,
+          "admired_pct": 64.41,
+          "learner_index": 1.991,
+          "skor_usage": 2,
+          "skor_admired": 5,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "htmx": {
+          "pengguna": 555,
+          "usage_pct": 5.57,
+          "admired_pct": 55.86,
+          "learner_index": 1.033,
+          "skor_usage": 2,
+          "skor_admired": 5,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "Nuxt.js": {
+          "pengguna": 454,
+          "usage_pct": 4.56,
+          "admired_pct": 46.48,
+          "learner_index": 0.902,
+          "skor_usage": 2,
+          "skor_admired": 3,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "Deno": {
+          "pengguna": 416,
+          "usage_pct": 4.18,
+          "admired_pct": 51.44,
+          "learner_index": 1.603,
+          "skor_usage": 2,
+          "skor_admired": 4,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "Symfony": {
+          "pengguna": 411,
+          "usage_pct": 4.13,
+          "admired_pct": 44.28,
+          "learner_index": 0.598,
+          "skor_usage": 2,
+          "skor_admired": 2,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "Axum": {
+          "pengguna": 371,
+          "usage_pct": 3.73,
+          "admired_pct": 70.35,
+          "learner_index": 1.325,
+          "skor_usage": 2,
+          "skor_admired": 5,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "Fastify": {
+          "pengguna": 355,
+          "usage_pct": 3.57,
+          "admired_pct": 42.82,
+          "learner_index": 0.923,
+          "skor_usage": 2,
+          "skor_admired": 2,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "Hono": {
+          "pengguna": 285,
+          "usage_pct": 2.86,
+          "admired_pct": 50.88,
+          "learner_index": 1.273,
+          "skor_usage": 1,
+          "skor_admired": 4,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "Phoenix": {
+          "pengguna": 262,
+          "usage_pct": 2.63,
+          "admired_pct": 69.47,
+          "learner_index": 0.848,
+          "skor_usage": 1,
+          "skor_admired": 5,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "Drupal": {
+          "pengguna": 206,
+          "usage_pct": 2.07,
+          "admired_pct": 37.86,
+          "learner_index": 0.625,
+          "skor_usage": 1,
+          "skor_admired": 1,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "Preact": {
+          "pengguna": 193,
+          "usage_pct": 1.94,
+          "admired_pct": 49.22,
+          "learner_index": 1.394,
+          "skor_usage": 1,
+          "skor_admired": 4,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "Remix": {
+          "pengguna": 177,
+          "usage_pct": 1.78,
+          "admired_pct": 38.42,
+          "learner_index": 1.322,
+          "skor_usage": 1,
+          "skor_admired": 1,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "SolidJS": {
+          "pengguna": 155,
+          "usage_pct": 1.56,
+          "admired_pct": 55.48,
+          "learner_index": 1.283,
+          "skor_usage": 1,
+          "skor_admired": 4,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "Koa": {
+          "pengguna": 92,
+          "usage_pct": 0.92,
+          "admired_pct": 43.48,
+          "learner_index": 1.653,
+          "skor_usage": 1,
+          "skor_admired": 2,
+          "skor_learner": 5,
+          "sampel_kecil": true
+        }
+      }
+    },
+    "CloudPlat": {
+      "responden_menjawab": 10759,
+      "responden_pemula": 777,
+      "teknologi": {
+        "Docker / Docker Compose": {
+          "pengguna": 6440,
+          "usage_pct": 59.86,
+          "admired_pct": 58.91,
+          "learner_index": 0.854,
+          "skor_usage": 5,
+          "skor_admired": 5,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "npm": {
+          "pengguna": 5945,
+          "usage_pct": 55.26,
+          "admired_pct": 37.91,
+          "learner_index": 0.932,
+          "skor_usage": 5,
+          "skor_admired": 1,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "pip": {
+          "pengguna": 4587,
+          "usage_pct": 42.63,
+          "admired_pct": 37.98,
+          "learner_index": 1.259,
+          "skor_usage": 5,
+          "skor_admired": 1,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "Amazon Web Services (AWS)": {
+          "pengguna": 4549,
+          "usage_pct": 42.28,
+          "admired_pct": 45.81,
+          "learner_index": 0.554,
+          "skor_usage": 5,
+          "skor_admired": 3,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "Vite": {
+          "pengguna": 3059,
+          "usage_pct": 28.43,
+          "admired_pct": 56.52,
+          "learner_index": 1.095,
+          "skor_usage": 5,
+          "skor_admired": 5,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "Homebrew": {
+          "pengguna": 2978,
+          "usage_pct": 27.68,
+          "admired_pct": 52.45,
+          "learner_index": 0.586,
+          "skor_usage": 5,
+          "skor_admired": 4,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "Kubernetes": {
+          "pengguna": 2836,
+          "usage_pct": 26.36,
+          "admired_pct": 53.46,
+          "learner_index": 0.435,
+          "skor_usage": 5,
+          "skor_admired": 5,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "Microsoft Azure": {
+          "pengguna": 2737,
+          "usage_pct": 25.44,
+          "admired_pct": 43.19,
+          "learner_index": 0.491,
+          "skor_usage": 5,
+          "skor_admired": 3,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "Cloudflare": {
+          "pengguna": 2680,
+          "usage_pct": 24.91,
+          "admired_pct": 53.17,
+          "learner_index": 1.142,
+          "skor_usage": 5,
+          "skor_admired": 5,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "Google Cloud": {
+          "pengguna": 2663,
+          "usage_pct": 24.75,
+          "admired_pct": 42.62,
+          "learner_index": 0.957,
+          "skor_usage": 5,
+          "skor_admired": 2,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "uv": {
+          "pengguna": 2534,
+          "usage_pct": 23.55,
+          "admired_pct": 60.85,
+          "learner_index": 0.94,
+          "skor_usage": 5,
+          "skor_admired": 5,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "Make": {
+          "pengguna": 2479,
+          "usage_pct": 23.04,
+          "admired_pct": 45.87,
+          "learner_index": 1.128,
+          "skor_usage": 5,
+          "skor_admired": 3,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "pnpm": {
+          "pengguna": 2065,
+          "usage_pct": 19.19,
+          "admired_pct": 49.3,
+          "learner_index": 0.999,
+          "skor_usage": 4,
+          "skor_admired": 4,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "NuGet": {
+          "pengguna": 2026,
+          "usage_pct": 18.83,
+          "admired_pct": 49.46,
+          "learner_index": 0.629,
+          "skor_usage": 4,
+          "skor_admired": 4,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "Terraform": {
+          "pengguna": 1998,
+          "usage_pct": 18.57,
+          "admired_pct": 45.7,
+          "learner_index": 0.312,
+          "skor_usage": 4,
+          "skor_admired": 3,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "Yarn": {
+          "pengguna": 1823,
+          "usage_pct": 16.94,
+          "admired_pct": 27.32,
+          "learner_index": 0.706,
+          "skor_usage": 4,
+          "skor_admired": 1,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "APT": {
+          "pengguna": 1811,
+          "usage_pct": 16.83,
+          "admired_pct": 55.16,
+          "learner_index": 1.376,
+          "skor_usage": 4,
+          "skor_admired": 5,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "Cargo": {
+          "pengguna": 1768,
+          "usage_pct": 16.43,
+          "admired_pct": 65.33,
+          "learner_index": 1.621,
+          "skor_usage": 4,
+          "skor_admired": 5,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "Maven": {
+          "pengguna": 1667,
+          "usage_pct": 15.49,
+          "admired_pct": 39.35,
+          "learner_index": 1.038,
+          "skor_usage": 4,
+          "skor_admired": 2,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "CMake": {
+          "pengguna": 1626,
+          "usage_pct": 15.11,
+          "admired_pct": 40.22,
+          "learner_index": 1.873,
+          "skor_usage": 4,
+          "skor_admired": 2,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "Gradle": {
+          "pengguna": 1611,
+          "usage_pct": 14.97,
+          "admired_pct": 35.63,
+          "learner_index": 1.221,
+          "skor_usage": 4,
+          "skor_admired": 1,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "Webpack": {
+          "pengguna": 1603,
+          "usage_pct": 14.9,
+          "admired_pct": 21.71,
+          "learner_index": 0.561,
+          "skor_usage": 4,
+          "skor_admired": 1,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "Podman": {
+          "pengguna": 1413,
+          "usage_pct": 13.13,
+          "admired_pct": 54.92,
+          "learner_index": 0.882,
+          "skor_usage": 4,
+          "skor_admired": 5,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "Helm": {
+          "pengguna": 1352,
+          "usage_pct": 12.57,
+          "admired_pct": 45.19,
+          "learner_index": 0.369,
+          "skor_usage": 3,
+          "skor_admired": 3,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "Ansible": {
+          "pengguna": 1302,
+          "usage_pct": 12.1,
+          "admired_pct": 46.93,
+          "learner_index": 0.542,
+          "skor_usage": 3,
+          "skor_admired": 3,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "Winget": {
+          "pengguna": 1300,
+          "usage_pct": 12.08,
+          "admired_pct": 44.69,
+          "learner_index": 1.491,
+          "skor_usage": 3,
+          "skor_admired": 3,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "MSBuild": {
+          "pengguna": 1286,
+          "usage_pct": 11.95,
+          "admired_pct": 41.99,
+          "learner_index": 0.528,
+          "skor_usage": 3,
+          "skor_admired": 2,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "Firebase": {
+          "pengguna": 1204,
+          "usage_pct": 11.19,
+          "admired_pct": 38.62,
+          "learner_index": 1.323,
+          "skor_usage": 3,
+          "skor_admired": 1,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "Vercel": {
+          "pengguna": 1166,
+          "usage_pct": 10.84,
+          "admired_pct": 39.19,
+          "learner_index": 1.959,
+          "skor_usage": 3,
+          "skor_admired": 2,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "Chocolatey": {
+          "pengguna": 1052,
+          "usage_pct": 9.78,
+          "admired_pct": 32.6,
+          "learner_index": 1.25,
+          "skor_usage": 3,
+          "skor_admired": 1,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "DigitalOcean": {
+          "pengguna": 1040,
+          "usage_pct": 9.67,
+          "admired_pct": 44.13,
+          "learner_index": 0.759,
+          "skor_usage": 3,
+          "skor_admired": 3,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "Composer": {
+          "pengguna": 1002,
+          "usage_pct": 9.31,
+          "admired_pct": 47.31,
+          "learner_index": 0.663,
+          "skor_usage": 3,
+          "skor_admired": 4,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "Pacman": {
+          "pengguna": 995,
+          "usage_pct": 9.25,
+          "admired_pct": 58.89,
+          "learner_index": 2.463,
+          "skor_usage": 3,
+          "skor_admired": 5,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "Bun": {
+          "pengguna": 949,
+          "usage_pct": 8.82,
+          "admired_pct": 45.31,
+          "learner_index": 1.488,
+          "skor_usage": 3,
+          "skor_admired": 3,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "Hetzner Cloud": {
+          "pengguna": 849,
+          "usage_pct": 7.89,
+          "admired_pct": 63.6,
+          "learner_index": 0.783,
+          "skor_usage": 2,
+          "skor_admired": 5,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "Poetry": {
+          "pengguna": 801,
+          "usage_pct": 7.44,
+          "admired_pct": 25.34,
+          "learner_index": 0.691,
+          "skor_usage": 2,
+          "skor_admired": 1,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "Supabase": {
+          "pengguna": 756,
+          "usage_pct": 7.03,
+          "admired_pct": 45.24,
+          "learner_index": 1.685,
+          "skor_usage": 2,
+          "skor_admired": 3,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "Conda": {
+          "pengguna": 721,
+          "usage_pct": 6.7,
+          "admired_pct": 32.73,
+          "learner_index": 1.498,
+          "skor_usage": 2,
+          "skor_admired": 1,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "Nix": {
+          "pengguna": 622,
+          "usage_pct": 5.78,
+          "admired_pct": 60.45,
+          "learner_index": 2.026,
+          "skor_usage": 2,
+          "skor_admired": 5,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "Netlify": {
+          "pengguna": 615,
+          "usage_pct": 5.72,
+          "admired_pct": 38.86,
+          "learner_index": 1.869,
+          "skor_usage": 2,
+          "skor_admired": 2,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "Ninja": {
+          "pengguna": 573,
+          "usage_pct": 5.33,
+          "admired_pct": 50.09,
+          "learner_index": 1.812,
+          "skor_usage": 2,
+          "skor_admired": 4,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "RubyGems / Bundler": {
+          "pengguna": 503,
+          "usage_pct": 4.68,
+          "admired_pct": 42.94,
+          "learner_index": 0.661,
+          "skor_usage": 2,
+          "skor_admired": 2,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "Rancher": {
+          "pengguna": 480,
+          "usage_pct": 4.46,
+          "admired_pct": 40.62,
+          "learner_index": 0.663,
+          "skor_usage": 2,
+          "skor_admired": 2,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "Heroku": {
+          "pengguna": 397,
+          "usage_pct": 3.69,
+          "admired_pct": 25.94,
+          "learner_index": 1.221,
+          "skor_usage": 2,
+          "skor_admired": 1,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "OpenTofu": {
+          "pengguna": 388,
+          "usage_pct": 3.61,
+          "admired_pct": 61.08,
+          "learner_index": 0.607,
+          "skor_usage": 2,
+          "skor_admired": 5,
+          "skor_learner": 1,
+          "sampel_kecil": false
+        },
+        "OVHcloud": {
+          "pengguna": 361,
+          "usage_pct": 3.36,
+          "admired_pct": 47.09,
+          "learner_index": 1.189,
+          "skor_usage": 1,
+          "skor_admired": 4,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "Fly.io": {
+          "pengguna": 352,
+          "usage_pct": 3.27,
+          "admired_pct": 48.86,
+          "learner_index": 1.023,
+          "skor_usage": 1,
+          "skor_admired": 4,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "OpenShift": {
+          "pengguna": 345,
+          "usage_pct": 3.21,
+          "admired_pct": 42.9,
+          "learner_index": 0.642,
+          "skor_usage": 1,
+          "skor_admired": 2,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "Render": {
+          "pengguna": 330,
+          "usage_pct": 3.07,
+          "admired_pct": 44.24,
+          "learner_index": 2.895,
+          "skor_usage": 1,
+          "skor_admired": 3,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "Oracle Cloud Infrastructure (OCI)": {
+          "pengguna": 308,
+          "usage_pct": 2.86,
+          "admired_pct": 40.58,
+          "learner_index": 2.113,
+          "skor_usage": 1,
+          "skor_admired": 2,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "Bazel": {
+          "pengguna": 291,
+          "usage_pct": 2.7,
+          "admired_pct": 38.49,
+          "learner_index": 1.047,
+          "skor_usage": 1,
+          "skor_admired": 1,
+          "skor_learner": 3,
+          "sampel_kecil": false
+        },
+        "Railway": {
+          "pengguna": 282,
+          "usage_pct": 2.62,
+          "admired_pct": 47.87,
+          "learner_index": 2.308,
+          "skor_usage": 1,
+          "skor_admired": 4,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "Pulumi": {
+          "pengguna": 218,
+          "usage_pct": 2.03,
+          "admired_pct": 49.08,
+          "learner_index": 0.889,
+          "skor_usage": 1,
+          "skor_admired": 4,
+          "skor_learner": 2,
+          "sampel_kecil": false
+        },
+        "Vultr": {
+          "pengguna": 170,
+          "usage_pct": 1.58,
+          "admired_pct": 49.41,
+          "learner_index": 1.629,
+          "skor_usage": 1,
+          "skor_admired": 4,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        },
+        "Scaleway": {
+          "pengguna": 151,
+          "usage_pct": 1.4,
+          "admired_pct": 49.01,
+          "learner_index": 1.192,
+          "skor_usage": 1,
+          "skor_admired": 4,
+          "skor_learner": 4,
+          "sampel_kecil": false
+        },
+        "IBM Cloud": {
+          "pengguna": 145,
+          "usage_pct": 1.35,
+          "admired_pct": 39.31,
+          "learner_index": 2.483,
+          "skor_usage": 1,
+          "skor_admired": 2,
+          "skor_learner": 5,
+          "sampel_kecil": false
+        }
+      }
+    }
+  }
+}
