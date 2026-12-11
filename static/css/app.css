@@ -396,7 +396,8 @@ a:hover { text-decoration-thickness: 2px; }
 .wizard-nav .error-text { flex-basis: 100%; }
 
 .notes { position: sticky; top: 24px; }
-.notes > summary { display: none; }
+.notes { padding: 0; }
+.notes-toggle { display: none; }
 .notes-body { padding: 22px; }
 .notes h2 { font-size: var(--fs-4); font-weight: 650; letter-spacing: -0.01em; }
 .notes h3 { font-size: var(--fs-6); font-weight: 650; margin: 20px 0 8px; letter-spacing: 0; }
@@ -610,18 +611,25 @@ td.num, th.num { text-align: right; }
   .hero { grid-template-columns: 1fr; gap: 40px; padding-top: 48px; }
   .wizard { grid-template-columns: 1fr; gap: 32px; }
   .notes { position: static; }
-  .notes > summary {
+  .notes-toggle {
     display: flex;
+    width: 100%;
     justify-content: space-between;
     align-items: center;
     padding: 14px 18px;
     min-height: 48px;
+    background: none;
+    border: 0;
+    font: inherit;
     font-weight: 600;
+    color: inherit;
+    text-align: left;
     cursor: pointer;
-    list-style: none;
   }
-  .notes > summary::-webkit-details-marker { display: none; }
-  .notes[open] > summary { border-bottom: 1px solid var(--garis); }
+  .notes-toggle .ico { transition: transform 160ms ease-out; }
+  .notes.open .notes-toggle .ico { transform: rotate(180deg); }
+  .notes:not(.open) .notes-body { display: none; }
+  .notes.open .notes-body { border-top: 1px solid var(--garis); }
   .notes .notes-body > h2 { display: none; }
   .detail-grid { grid-template-columns: 1fr; gap: 28px; }
 }
