@@ -8,7 +8,13 @@
       "kekuatan": "hard",
       "bisa_dilonggarkan": false,
       "jika": [],
-      "maka": {"atribut": "jenis_didukung", "op": "contains", "nilai": {"var": "jenis_proyek"}},
+      "maka": {
+        "atribut": "jenis_didukung",
+        "op": "contains",
+        "nilai": {
+          "var": "jenis_proyek"
+        }
+      },
       "penjelasan": "Stack ini memang dipakai untuk jenis proyek yang kamu pilih."
     },
     {
@@ -16,11 +22,29 @@
       "nama": "Deadline pendek",
       "kekuatan": "hard",
       "bisa_dilonggarkan": true,
-      "jika": [{"var": "deadline", "op": "==", "nilai": "le2"}],
-      "maka": {"any": [
-        {"atribut": "learning_curve", "op": "<=", "nilai": 2},
-        {"atribut": "bahasa", "op": "subset", "nilai": {"var": "bahasa_dikuasai"}}
-      ]},
+      "jika": [
+        {
+          "var": "deadline",
+          "op": "==",
+          "nilai": "le2"
+        }
+      ],
+      "maka": {
+        "any": [
+          {
+            "atribut": "learning_curve",
+            "op": "<=",
+            "nilai": 2
+          },
+          {
+            "atribut": "bahasa",
+            "op": "subset",
+            "nilai": {
+              "var": "bahasa_dikuasai"
+            }
+          }
+        ]
+      },
       "penjelasan": "Deadline 2 minggu atau kurang, jadi stack harus mudah dipelajari atau memakai bahasa yang sudah kamu kuasai.",
       "label_longgar": "Abaikan batas deadline pendek"
     },
@@ -29,9 +53,24 @@
       "nama": "Hosting gratis",
       "kekuatan": "hard",
       "bisa_dilonggarkan": true,
-      "jika": [{"var": "budget_hosting", "op": "==", "nilai": "gratis"}],
-      "maka": {"atribut": "free_tier", "op": "==", "nilai": true},
-      "penjelasan": "Budget hosting gratis, jadi stack harus punya opsi hosting atau free tier tanpa biaya.",
+      "jika": [
+        {
+          "var": "budget_hosting",
+          "op": "==",
+          "nilai": "gratis"
+        },
+        {
+          "var": "skala",
+          "op": "!=",
+          "nilai": "produk_nyata"
+        }
+      ],
+      "maka": {
+        "atribut": "free_tier",
+        "op": "==",
+        "nilai": true
+      },
+      "penjelasan": "Budget hosting gratis, dan stack ini bisa dijalankan dengan paket gratis untuk demo atau proyek kecil.",
       "label_longgar": "Izinkan hosting berbayar"
     },
     {
@@ -39,9 +78,24 @@
       "nama": "Budget sampai Rp50.000",
       "kekuatan": "hard",
       "bisa_dilonggarkan": true,
-      "jika": [{"var": "budget_hosting", "op": "==", "nilai": "le50k"}],
-      "maka": {"atribut": "biaya_min_bulan", "op": "<=", "nilai": 50000},
-      "penjelasan": "Biaya hosting minimum stack ini masih di bawah Rp50.000 per bulan.",
+      "jika": [
+        {
+          "var": "budget_hosting",
+          "op": "==",
+          "nilai": "le50k"
+        },
+        {
+          "var": "skala",
+          "op": "!=",
+          "nilai": "produk_nyata"
+        }
+      ],
+      "maka": {
+        "atribut": "biaya_min_bulan",
+        "op": "<=",
+        "nilai": 50000
+      },
+      "penjelasan": "Biaya awal hosting stack ini masih di bawah Rp50.000 per bulan.",
       "label_longgar": "Naikkan budget hosting"
     },
     {
@@ -49,9 +103,24 @@
       "nama": "Budget sampai Rp200.000",
       "kekuatan": "hard",
       "bisa_dilonggarkan": true,
-      "jika": [{"var": "budget_hosting", "op": "==", "nilai": "le200k"}],
-      "maka": {"atribut": "biaya_min_bulan", "op": "<=", "nilai": 200000},
-      "penjelasan": "Biaya hosting minimum stack ini masih di bawah Rp200.000 per bulan.",
+      "jika": [
+        {
+          "var": "budget_hosting",
+          "op": "==",
+          "nilai": "le200k"
+        },
+        {
+          "var": "skala",
+          "op": "!=",
+          "nilai": "produk_nyata"
+        }
+      ],
+      "maka": {
+        "atribut": "biaya_min_bulan",
+        "op": "<=",
+        "nilai": 200000
+      },
+      "penjelasan": "Biaya awal hosting stack ini masih di bawah Rp200.000 per bulan.",
       "label_longgar": "Naikkan budget hosting"
     },
     {
@@ -60,10 +129,22 @@
       "kekuatan": "hard",
       "bisa_dilonggarkan": true,
       "jika": [
-        {"var": "jenis_proyek", "op": "==", "nilai": "mobile_app"},
-        {"var": "platform_mobile", "op": "==", "nilai": "keduanya"}
+        {
+          "var": "jenis_proyek",
+          "op": "==",
+          "nilai": "mobile_app"
+        },
+        {
+          "var": "platform_mobile",
+          "op": "==",
+          "nilai": "keduanya"
+        }
       ],
-      "maka": {"atribut": "cross_platform", "op": "==", "nilai": true},
+      "maka": {
+        "atribut": "cross_platform",
+        "op": "==",
+        "nilai": true
+      },
       "penjelasan": "Target Android dan iOS, jadi stack harus cross-platform (satu kode untuk dua platform).",
       "label_longgar": "Cukup satu platform dulu"
     },
@@ -73,10 +154,22 @@
       "kekuatan": "hard",
       "bisa_dilonggarkan": true,
       "jika": [
-        {"var": "jenis_proyek", "op": "==", "nilai": "mobile_app"},
-        {"var": "platform_mobile", "op": "==", "nilai": "ios"}
+        {
+          "var": "jenis_proyek",
+          "op": "==",
+          "nilai": "mobile_app"
+        },
+        {
+          "var": "platform_mobile",
+          "op": "==",
+          "nilai": "ios"
+        }
       ],
-      "maka": {"atribut": "platform", "op": "contains", "nilai": "ios"},
+      "maka": {
+        "atribut": "platform",
+        "op": "contains",
+        "nilai": "ios"
+      },
       "penjelasan": "Target iOS, jadi stack harus bisa menghasilkan aplikasi iOS.",
       "label_longgar": "Pertimbangkan Android dulu"
     },
@@ -86,10 +179,22 @@
       "kekuatan": "hard",
       "bisa_dilonggarkan": true,
       "jika": [
-        {"var": "jenis_proyek", "op": "==", "nilai": "mobile_app"},
-        {"var": "platform_mobile", "op": "==", "nilai": "android"}
+        {
+          "var": "jenis_proyek",
+          "op": "==",
+          "nilai": "mobile_app"
+        },
+        {
+          "var": "platform_mobile",
+          "op": "==",
+          "nilai": "android"
+        }
       ],
-      "maka": {"atribut": "platform", "op": "contains", "nilai": "android"},
+      "maka": {
+        "atribut": "platform",
+        "op": "contains",
+        "nilai": "android"
+      },
       "penjelasan": "Target Android, jadi stack harus bisa menghasilkan aplikasi Android.",
       "label_longgar": "Pertimbangkan iOS dulu"
     },
@@ -98,8 +203,21 @@
       "nama": "Data relasional",
       "kekuatan": "hard",
       "bisa_dilonggarkan": true,
-      "jika": [{"var": "tipe_data", "op": "==", "nilai": "relasional"}],
-      "maka": {"atribut": "tipe_db", "op": "in", "nilai": ["relasional", "keduanya"]},
+      "jika": [
+        {
+          "var": "tipe_data",
+          "op": "==",
+          "nilai": "relasional"
+        }
+      ],
+      "maka": {
+        "atribut": "tipe_db",
+        "op": "in",
+        "nilai": [
+          "relasional",
+          "keduanya"
+        ]
+      },
       "penjelasan": "Datamu berupa tabel yang saling berhubungan, jadi database stack ini relasional.",
       "label_longgar": "Izinkan database dokumen"
     },
@@ -108,8 +226,21 @@
       "nama": "Data dokumen",
       "kekuatan": "soft",
       "bisa_dilonggarkan": false,
-      "jika": [{"var": "tipe_data", "op": "==", "nilai": "dokumen"}],
-      "maka": {"atribut": "tipe_db", "op": "in", "nilai": ["dokumen", "keduanya"]},
+      "jika": [
+        {
+          "var": "tipe_data",
+          "op": "==",
+          "nilai": "dokumen"
+        }
+      ],
+      "maka": {
+        "atribut": "tipe_db",
+        "op": "in",
+        "nilai": [
+          "dokumen",
+          "keduanya"
+        ]
+      },
       "penjelasan": "Datamu fleksibel seperti JSON, dan database stack ini berbasis dokumen."
     },
     {
@@ -117,8 +248,18 @@
       "nama": "Bisa offline",
       "kekuatan": "hard",
       "bisa_dilonggarkan": true,
-      "jika": [{"var": "butuh_offline", "op": "==", "nilai": true}],
-      "maka": {"atribut": "offline_support", "op": "==", "nilai": true},
+      "jika": [
+        {
+          "var": "butuh_offline",
+          "op": "==",
+          "nilai": true
+        }
+      ],
+      "maka": {
+        "atribut": "offline_support",
+        "op": "==",
+        "nilai": true
+      },
       "penjelasan": "Aplikasi harus jalan tanpa internet, dan stack ini mendukung penyimpanan atau mode offline.",
       "label_longgar": "Boleh wajib online"
     },
@@ -127,8 +268,18 @@
       "nama": "Siap untuk produk nyata",
       "kekuatan": "hard",
       "bisa_dilonggarkan": true,
-      "jika": [{"var": "skala", "op": "==", "nilai": "produk_nyata"}],
-      "maka": {"atribut": "skalabilitas", "op": ">=", "nilai": 4},
+      "jika": [
+        {
+          "var": "skala",
+          "op": "==",
+          "nilai": "produk_nyata"
+        }
+      ],
+      "maka": {
+        "atribut": "skalabilitas",
+        "op": ">=",
+        "nilai": 4
+      },
       "penjelasan": "Untuk produk yang dipakai banyak orang, stack ini punya skalabilitas tinggi.",
       "label_longgar": "Mulai dari skala kecil dulu"
     },
@@ -137,8 +288,18 @@
       "nama": "Machine learning butuh Python",
       "kekuatan": "hard",
       "bisa_dilonggarkan": false,
-      "jika": [{"var": "jenis_proyek", "op": "==", "nilai": "ml_data"}],
-      "maka": {"atribut": "bahasa", "op": "contains", "nilai": "python"},
+      "jika": [
+        {
+          "var": "jenis_proyek",
+          "op": "==",
+          "nilai": "ml_data"
+        }
+      ],
+      "maka": {
+        "atribut": "bahasa",
+        "op": "contains",
+        "nilai": "python"
+      },
       "penjelasan": "Proyek machine learning dan data hampir selalu memakai ekosistem Python, dan stack ini berbasis Python."
     },
     {
@@ -146,8 +307,18 @@
       "nama": "Realtime bawaan",
       "kekuatan": "soft",
       "bisa_dilonggarkan": false,
-      "jika": [{"var": "butuh_realtime", "op": "==", "nilai": true}],
-      "maka": {"atribut": "realtime_bawaan", "op": "==", "nilai": true},
+      "jika": [
+        {
+          "var": "butuh_realtime",
+          "op": "==",
+          "nilai": true
+        }
+      ],
+      "maka": {
+        "atribut": "realtime_bawaan",
+        "op": "==",
+        "nilai": true
+      },
       "penjelasan": "Kamu butuh fitur realtime, dan stack ini sudah menyediakannya tanpa setup tambahan."
     },
     {
@@ -155,8 +326,18 @@
       "nama": "Login bawaan",
       "kekuatan": "soft",
       "bisa_dilonggarkan": false,
-      "jika": [{"var": "butuh_auth", "op": "==", "nilai": true}],
-      "maka": {"atribut": "auth_bawaan", "op": "==", "nilai": true},
+      "jika": [
+        {
+          "var": "butuh_auth",
+          "op": "==",
+          "nilai": true
+        }
+      ],
+      "maka": {
+        "atribut": "auth_bawaan",
+        "op": "==",
+        "nilai": true
+      },
       "penjelasan": "Pengguna perlu login, dan stack ini punya fitur autentikasi bawaan."
     },
     {
@@ -165,10 +346,22 @@
       "kekuatan": "soft",
       "bisa_dilonggarkan": false,
       "jika": [
-        {"var": "ukuran_tim", "op": "==", "nilai": "1"},
-        {"var": "skala", "op": "!=", "nilai": "produk_nyata"}
+        {
+          "var": "ukuran_tim",
+          "op": "==",
+          "nilai": "1"
+        },
+        {
+          "var": "skala",
+          "op": "!=",
+          "nilai": "produk_nyata"
+        }
       ],
-      "maka": {"atribut": "dev_speed", "op": ">=", "nilai": 4},
+      "maka": {
+        "atribut": "dev_speed",
+        "op": ">=",
+        "nilai": 4
+      },
       "penjelasan": "Kamu mengerjakan sendiri, dan stack ini terkenal cepat untuk dikembangkan."
     },
     {
@@ -176,9 +369,95 @@
       "nama": "Bahasa yang dikuasai",
       "kekuatan": "soft",
       "bisa_dilonggarkan": false,
-      "jika": [{"var": "bahasa_dikuasai", "op": "nonempty"}],
-      "maka": {"atribut": "bahasa", "op": "intersects", "nilai": {"var": "bahasa_dikuasai"}},
+      "jika": [
+        {
+          "var": "bahasa_dikuasai",
+          "op": "nonempty"
+        }
+      ],
+      "maka": {
+        "atribut": "bahasa",
+        "op": "intersects",
+        "nilai": {
+          "var": "bahasa_dikuasai"
+        }
+      },
       "penjelasan": "Stack ini memakai bahasa yang sudah kamu kuasai."
+    },
+    {
+      "id": "R18",
+      "nama": "Gratis untuk produk nyata",
+      "kekuatan": "hard",
+      "bisa_dilonggarkan": true,
+      "jika": [
+        {
+          "var": "budget_hosting",
+          "op": "==",
+          "nilai": "gratis"
+        },
+        {
+          "var": "skala",
+          "op": "==",
+          "nilai": "produk_nyata"
+        }
+      ],
+      "maka": {
+        "atribut": "biaya_produk_bulan",
+        "op": "<=",
+        "nilai": 0
+      },
+      "penjelasan": "Untuk produk yang dipakai banyak orang dengan budget gratis, stack ini tetap bisa selalu aktif tanpa biaya (tidak tidur dan tidak di-pause).",
+      "label_longgar": "Izinkan hosting berbayar"
+    },
+    {
+      "id": "R19",
+      "nama": "Produk nyata sampai Rp50.000",
+      "kekuatan": "hard",
+      "bisa_dilonggarkan": true,
+      "jika": [
+        {
+          "var": "budget_hosting",
+          "op": "==",
+          "nilai": "le50k"
+        },
+        {
+          "var": "skala",
+          "op": "==",
+          "nilai": "produk_nyata"
+        }
+      ],
+      "maka": {
+        "atribut": "biaya_produk_bulan",
+        "op": "<=",
+        "nilai": 50000
+      },
+      "penjelasan": "Biaya hosting yang selalu aktif untuk stack ini masih di bawah Rp50.000 per bulan.",
+      "label_longgar": "Naikkan budget hosting"
+    },
+    {
+      "id": "R20",
+      "nama": "Produk nyata sampai Rp200.000",
+      "kekuatan": "hard",
+      "bisa_dilonggarkan": true,
+      "jika": [
+        {
+          "var": "budget_hosting",
+          "op": "==",
+          "nilai": "le200k"
+        },
+        {
+          "var": "skala",
+          "op": "==",
+          "nilai": "produk_nyata"
+        }
+      ],
+      "maka": {
+        "atribut": "biaya_produk_bulan",
+        "op": "<=",
+        "nilai": 200000
+      },
+      "penjelasan": "Biaya hosting yang selalu aktif untuk stack ini masih di bawah Rp200.000 per bulan.",
+      "label_longgar": "Naikkan budget hosting"
     }
   ],
   "kompatibilitas": [
@@ -186,8 +465,16 @@
       "id": "K01",
       "nama": "Produk nyata dengan hosting gratis",
       "jika": [
-        {"var": "skala", "op": "==", "nilai": "produk_nyata"},
-        {"var": "budget_hosting", "op": "==", "nilai": "gratis"}
+        {
+          "var": "skala",
+          "op": "==",
+          "nilai": "produk_nyata"
+        },
+        {
+          "var": "budget_hosting",
+          "op": "==",
+          "nilai": "gratis"
+        }
       ],
       "pesan": "Produk yang dipakai banyak orang di hosting gratis berisiko kena batas kuota. Siapkan rencana kalau penggunanya bertambah."
     },
@@ -195,9 +482,21 @@
       "id": "K02",
       "nama": "Game sendirian dengan deadline pendek",
       "jika": [
-        {"var": "jenis_proyek", "op": "==", "nilai": "game"},
-        {"var": "deadline", "op": "==", "nilai": "le2"},
-        {"var": "ukuran_tim", "op": "==", "nilai": "1"}
+        {
+          "var": "jenis_proyek",
+          "op": "==",
+          "nilai": "game"
+        },
+        {
+          "var": "deadline",
+          "op": "==",
+          "nilai": "le2"
+        },
+        {
+          "var": "ukuran_tim",
+          "op": "==",
+          "nilai": "1"
+        }
       ],
       "pesan": "Membuat game sendirian dalam 2 minggu itu berat. Kecilkan cakupannya, misalnya satu level atau satu mekanik utama."
     },
@@ -205,9 +504,30 @@
       "id": "K03",
       "nama": "iOS tanpa bahasa yang cocok",
       "jika": [
-        {"var": "jenis_proyek", "op": "==", "nilai": "mobile_app"},
-        {"var": "platform_mobile", "op": "in", "nilai": ["ios", "keduanya"]},
-        {"var": "bahasa_dikuasai", "op": "not_intersects", "nilai": ["swift", "dart", "javascript", "typescript", "csharp"]}
+        {
+          "var": "jenis_proyek",
+          "op": "==",
+          "nilai": "mobile_app"
+        },
+        {
+          "var": "platform_mobile",
+          "op": "in",
+          "nilai": [
+            "ios",
+            "keduanya"
+          ]
+        },
+        {
+          "var": "bahasa_dikuasai",
+          "op": "not_intersects",
+          "nilai": [
+            "swift",
+            "dart",
+            "javascript",
+            "typescript",
+            "csharp"
+          ]
+        }
       ],
       "pesan": "Aplikasi iOS native butuh Swift dan perangkat Mac. Stack cross-platform biasanya lebih realistis kalau belum menguasai Swift."
     },
@@ -215,8 +535,16 @@
       "id": "K04",
       "nama": "Web app yang harus offline",
       "jika": [
-        {"var": "jenis_proyek", "op": "==", "nilai": "web_app"},
-        {"var": "butuh_offline", "op": "==", "nilai": true}
+        {
+          "var": "jenis_proyek",
+          "op": "==",
+          "nilai": "web_app"
+        },
+        {
+          "var": "butuh_offline",
+          "op": "==",
+          "nilai": true
+        }
       ],
       "pesan": "Aplikasi web yang jalan tanpa internet butuh teknik PWA, jadi pilihan stack-nya lebih sedikit."
     }
