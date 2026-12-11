@@ -69,7 +69,7 @@ Satu stack terdiri dari beberapa teknologi (misalnya Next.js dan Supabase). Nila
 | Atribut | Sumber |
 |---|---|
 | `realtime_bawaan`, `auth_bawaan`, `offline_support`, `cross_platform`, `platform`, `tipe_db` | Dokumentasi resmi tiap framework dan layanan |
-| `free_tier`, `biaya_min_bulan` | Halaman harga layanan hosting (paket gratis atau paket termurah) |
+| `free_tier`, `biaya_min_bulan`, `biaya_produk_bulan` | Halaman harga resmi layanan hosting, dicek Desember 2026 (lihat bagian 7) |
 | `dev_speed`, `performa`, `skalabilitas` | Penilaian tim, alasannya ditulis di field `alasan` |
 
 Setiap stack menyimpan asal nilainya di field `sumber`.
@@ -151,14 +151,75 @@ Setiap stack menyimpan asal nilainya di field `sumber`.
 | Tauri + Svelte | Rust, Svelte | ya | 4 | 5 | 3 (2, +1) |
 | Python + PySide6 (Qt) | Python | ya | 4 | 4 | 3 (3, +0) |
 
-## 7. Keterbatasan
+## 7. Biaya hosting
+
+Ada dua angka biaya per stack:
+
+| Atribut | Arti | Dipakai saat |
+|---|---|---|
+| `biaya_min_bulan` | Biaya termurah untuk mulai. Boleh memakai paket gratis walaupun aplikasinya tidur saat sepi atau dibatasi kuota. | Skala proyek kuliah, tugas akhir, atau lomba |
+| `biaya_produk_bulan` | Paket termurah yang **selalu aktif**: tidak tidur, tidak di-pause, dan tidak kedaluwarsa. | Skala produk nyata |
+
+Harga dalam USD dikonversi dengan **kurs asumsi Rp16.500 per USD** dan dibulatkan ke ribuan. Biaya pendaftaran toko aplikasi (Google Play, Apple Developer Program) dan perangkat keras IoT tidak dihitung.
+
+Harga yang dicek di halaman resmi (Desember 2026):
+
+| Layanan | Paket gratis | Paket berbayar termurah yang dipakai |
+|---|---|---|
+| Render | Web service tidur setelah 15 menit tanpa trafik; PostgreSQL gratis kedaluwarsa 30 hari | Web service 512 MB USD 7/bulan; PostgreSQL 256 MB USD 6/bulan |
+| Supabase | Proyek di-pause setelah 1 minggu tidak aktif | Pro USD 25/bulan |
+| Neon | Tidak di-pause, compute dihentikan sementara bila kuota 100 CU-jam habis | Tidak dipakai (paket gratis dianggap cukup) |
+| MongoDB Atlas | M0 gratis selamanya, 512 MB | Tidak dipakai (M0 dianggap cukup) |
+| PythonAnywhere | 100 detik CPU per hari | Developer USD 10/bulan |
+| Hugging Face Spaces | CPU Basic gratis | CPU Upgrade USD 22/bulan |
+| Firebase | Spark gratis dengan kuota harian, tanpa batas waktu | Tidak dipakai (Spark dianggap cukup) |
+| Vercel | Hobby gratis dengan batas pemakaian | Tidak dipakai |
+| Azure | Paket F1 tidak didukung untuk produksi | App Service B1 + SQL Basic, perkiraan USD 18/bulan (harga tidak terbaca dari halaman, jadi ditandai perkiraan) |
+| Shared hosting PHP dan VPS lokal | - | Perkiraan Rp25.000 dan Rp60.000 per bulan |
+
+| Stack | Biaya mulai | Biaya produk nyata | Catatan |
+|---|---|---|---|
+| Laravel + MySQL | Rp0 | Rp25.000 | Perkiraan shared hosting PHP lokal yang selalu aktif. |
+| CodeIgniter 4 + MySQL | Rp0 | Rp25.000 | Perkiraan shared hosting PHP lokal yang selalu aktif. |
+| Django + PostgreSQL | Rp0 | Rp214.000 | Render web service 512 MB (USD 7) + Render PostgreSQL 256 MB (USD 6). Paket gratis Render tidur setelah 15 menit dan database gratisnya kedaluwarsa 30 hari. |
+| Flask + SQLite | Rp0 | Rp165.000 | PythonAnywhere Developer (USD 10). Paket gratis dibatasi 100 detik CPU per hari. |
+| FastAPI + React + PostgreSQL | Rp0 | Rp214.000 | Render web service (USD 7) + Render PostgreSQL (USD 6); frontend di Vercel Hobby gratis. |
+| MERN (MongoDB, Express, React, Node.js) | Rp0 | Rp116.000 | Render web service (USD 7); MongoDB Atlas M0 gratis selamanya (512 MB). |
+| Next.js + Supabase | Rp0 | Rp412.000 | Supabase Pro (USD 25). Proyek Supabase gratis di-pause setelah 1 minggu tidak aktif. |
+| Next.js + Prisma + PostgreSQL | Rp0 | Rp0 | Vercel Hobby dan Neon Free tidak tidur; Neon menghentikan sementara compute bila kuota 100 CU-jam per bulan habis. |
+| SvelteKit + PocketBase | Rp60.000 | Rp60.000 | Perkiraan VPS kecil lokal. |
+| Vue + Firebase | Rp0 | Rp0 | Firebase Spark gratis tanpa batas waktu; bayar sesuai pemakaian (Blaze) bila melewati kuota. |
+| Spring Boot + PostgreSQL | Rp0 | Rp214.000 | Render web service (USD 7) + Render PostgreSQL (USD 6). |
+| Go (Gin) + PostgreSQL | Rp0 | Rp214.000 | Render web service (USD 7) + Render PostgreSQL (USD 6). |
+| ASP.NET Core + SQL Server | Rp0 | Rp297.000 | Perkiraan Azure App Service B1 + Azure SQL Basic. Paket gratis F1 tidak didukung untuk produksi. |
+| Flutter + Firebase | Rp0 | Rp0 | Firebase Spark gratis. Biaya pendaftaran toko aplikasi tidak dihitung. |
+| Flutter + Supabase | Rp0 | Rp412.000 | Supabase Pro (USD 25) agar proyek tidak di-pause. |
+| React Native (Expo) + Firebase | Rp0 | Rp0 | Firebase Spark dan paket gratis Expo. Biaya pendaftaran toko aplikasi tidak dihitung. |
+| Kotlin (Jetpack Compose) + Room | Rp0 | Rp0 | Data disimpan di perangkat, tidak perlu hosting. |
+| SwiftUI + CloudKit | Rp0 | Rp0 | Kuota gratis CloudKit. Biaya Apple Developer Program untuk rilis tidak dihitung. |
+| Ionic + Capacitor + SQLite | Rp0 | Rp0 | Data disimpan di perangkat, tidak perlu hosting. |
+| Streamlit + SQLite | Rp0 | Rp116.000 | Render web service (USD 7) agar aplikasi selalu aktif; Streamlit Community Cloud gratis tetapi aplikasi bisa tidur bila sepi. |
+| Gradio + Hugging Face Spaces | Rp0 | Rp363.000 | Hugging Face Spaces CPU Upgrade (USD 22). CPU Basic gratis bisa tidur bila tidak dipakai. |
+| Jupyter + pandas + scikit-learn | Rp0 | Rp0 | Dijalankan lokal atau di Google Colab. |
+| Arduino + MQTT + Node-RED | Rp0 | Rp0 | Broker dan dashboard di jaringan lokal; biaya perangkat keras tidak dihitung. |
+| ESP32 + Firebase Realtime Database | Rp0 | Rp0 | Kuota gratis Firebase Realtime Database; biaya perangkat keras tidak dihitung. |
+| Raspberry Pi + Python + MQTT | Rp0 | Rp0 | Berjalan di Raspberry Pi sendiri; biaya perangkat keras tidak dihitung. |
+| MicroPython + ESP32 + MQTT | Rp0 | Rp0 | Broker lokal; biaya perangkat keras tidak dihitung. |
+| Unity (C#) | Rp0 | Rp0 | Unity Personal gratis; distribusi lewat itch.io. |
+| Godot (GDScript) | Rp0 | Rp0 | Open source; distribusi lewat itch.io. |
+| Phaser (JavaScript) | Rp0 | Rp0 | Hosting statis gratis (GitHub Pages atau itch.io). |
+| Electron + React | Rp0 | Rp0 | Aplikasi desktop, tidak perlu hosting. |
+| Tauri + Svelte | Rp0 | Rp0 | Aplikasi desktop, tidak perlu hosting. |
+| Python + PySide6 (Qt) | Rp0 | Rp0 | Aplikasi desktop, tidak perlu hosting. |
+
+## 8. Keterbatasan
 
 - Responden survei didominasi developer profesional, sehingga indikator pemula hanya perkiraan kasar tingkat kesulitan.
 - Stack berlabel proksi memakai data bahasa, bukan data framework itu sendiri.
-- Harga hosting dapat berubah; nilai di katalog adalah paket gratis atau paket termurah saat data disusun.
+- Harga hosting dapat berubah dan kurs USD ke Rupiah adalah asumsi. Beberapa nilai (shared hosting, VPS, Azure) adalah perkiraan.
 - Skor kuantil bersifat relatif di dalam kategori: skor 2 berarti lebih rendah dari kebanyakan teknologi lain di kategori yang sama, bukan berarti buruk.
 
-## 8. Menjalankan ulang
+## 9. Menjalankan ulang
 
 ```bash
 pip install -r requirements-dev.txt
