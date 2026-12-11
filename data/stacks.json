@@ -1,0 +1,2117 @@
+{
+  "versi": 1,
+  "catatan": "Atribut komunitas, kepuasan, learning_curve, skor_survei, dan sumber diisi oleh tools/derive_scores.py dari Stack Overflow Developer Survey. Atribut lain diisi dari dokumentasi resmi dan penilaian tim.",
+  "stack": [
+    {
+      "id": "laravel-mysql",
+      "nama": "Laravel + MySQL",
+      "deskripsi": "Framework PHP lengkap dengan ORM, routing, dan starter kit login. Cocok untuk sistem informasi dan aplikasi CRUD.",
+      "komponen": {
+        "frontend": "Blade + Tailwind",
+        "backend": "Laravel (PHP)",
+        "database": "MySQL",
+        "hosting": "Shared hosting PHP"
+      },
+      "jenis_didukung": [
+        "web_app",
+        "api_backend"
+      ],
+      "bahasa": [
+        "php"
+      ],
+      "platform": [
+        "web"
+      ],
+      "tipe_db": "relasional",
+      "cross_platform": false,
+      "realtime_bawaan": false,
+      "auth_bawaan": true,
+      "offline_support": false,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 5,
+      "performa": 3,
+      "skalabilitas": 4,
+      "alasan": "Scaffolding dan starter kit membuat CRUD sangat cepat. Performa cukup untuk sebagian besar aplikasi; bisa diskalakan dengan queue dan cache.",
+      "survei": [
+        {
+          "kategori": "WebFramework",
+          "nama": "Laravel"
+        },
+        {
+          "kategori": "Databases",
+          "nama": "MySQL"
+        }
+      ],
+      "proksi": false,
+      "ikon": [
+        "laravel",
+        "mysql"
+      ],
+      "komunitas": 4,
+      "kepuasan": 3,
+      "learning_curve": 3,
+      "skor_survei": {
+        "rata_usage": 4.0,
+        "rata_admired": 3.0,
+        "rata_learner": 3.0,
+        "learning_curve_dasar": 3
+      },
+      "sumber": {
+        "komunitas": "survei",
+        "kepuasan": "survei",
+        "learning_curve": "survei",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "codeigniter-mysql",
+      "nama": "CodeIgniter 4 + MySQL",
+      "deskripsi": "Framework PHP ringan dengan struktur sederhana. Mudah dijalankan di shared hosting murah.",
+      "komponen": {
+        "frontend": "View PHP + Bootstrap",
+        "backend": "CodeIgniter 4 (PHP)",
+        "database": "MySQL",
+        "hosting": "Shared hosting PHP"
+      },
+      "jenis_didukung": [
+        "web_app",
+        "api_backend"
+      ],
+      "bahasa": [
+        "php"
+      ],
+      "platform": [
+        "web"
+      ],
+      "tipe_db": "relasional",
+      "cross_platform": false,
+      "realtime_bawaan": false,
+      "auth_bawaan": true,
+      "offline_support": false,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 4,
+      "performa": 4,
+      "skalabilitas": 3,
+      "alasan": "Ringan dan cepat dijalankan, tetapi ekosistem paketnya lebih kecil dari Laravel. Autentikasi tersedia lewat paket resmi Shield.",
+      "survei": [
+        {
+          "kategori": "Languages",
+          "nama": "PHP"
+        },
+        {
+          "kategori": "Databases",
+          "nama": "MySQL"
+        }
+      ],
+      "proksi": true,
+      "penyesuaian_learning_curve": {
+        "nilai": -1,
+        "alasan": "Strukturnya lebih sederhana dari framework PHP lain dan dokumentasinya ringkas."
+      },
+      "ikon": [
+        "codeigniter",
+        "mysql"
+      ],
+      "komunitas": 4,
+      "kepuasan": 3,
+      "learning_curve": 2,
+      "skor_survei": {
+        "rata_usage": 4.5,
+        "rata_admired": 2.5,
+        "rata_learner": 3.0,
+        "learning_curve_dasar": 3
+      },
+      "sumber": {
+        "komunitas": "survei (proksi bahasa)",
+        "kepuasan": "survei (proksi bahasa)",
+        "learning_curve": "survei + penyesuaian tim",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "django-postgresql",
+      "nama": "Django + PostgreSQL",
+      "deskripsi": "Framework Python lengkap dengan panel admin, ORM, dan sistem login bawaan.",
+      "komponen": {
+        "frontend": "Django Templates",
+        "backend": "Django (Python)",
+        "database": "PostgreSQL",
+        "hosting": "Render + Neon"
+      },
+      "jenis_didukung": [
+        "web_app",
+        "api_backend"
+      ],
+      "bahasa": [
+        "python"
+      ],
+      "platform": [
+        "web"
+      ],
+      "tipe_db": "relasional",
+      "cross_platform": false,
+      "realtime_bawaan": false,
+      "auth_bawaan": true,
+      "offline_support": false,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 4,
+      "performa": 3,
+      "skalabilitas": 4,
+      "alasan": "Panel admin otomatis mempercepat pembuatan back office. Dipakai di layanan besar, tetapi butuh konfigurasi untuk performa tinggi.",
+      "survei": [
+        {
+          "kategori": "WebFramework",
+          "nama": "Django"
+        },
+        {
+          "kategori": "Databases",
+          "nama": "PostgreSQL"
+        }
+      ],
+      "proksi": false,
+      "ikon": [
+        "django",
+        "postgresql"
+      ],
+      "komunitas": 5,
+      "kepuasan": 4,
+      "learning_curve": 3,
+      "skor_survei": {
+        "rata_usage": 4.5,
+        "rata_admired": 3.5,
+        "rata_learner": 3.0,
+        "learning_curve_dasar": 3
+      },
+      "sumber": {
+        "komunitas": "survei",
+        "kepuasan": "survei",
+        "learning_curve": "survei",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "flask-sqlite",
+      "nama": "Flask + SQLite",
+      "deskripsi": "Microframework Python yang minimalis. Pas untuk aplikasi kecil, prototipe, dan demo model.",
+      "komponen": {
+        "frontend": "Jinja2 + HTML",
+        "backend": "Flask (Python)",
+        "database": "SQLite",
+        "hosting": "PythonAnywhere"
+      },
+      "jenis_didukung": [
+        "web_app",
+        "api_backend",
+        "ml_data"
+      ],
+      "bahasa": [
+        "python"
+      ],
+      "platform": [
+        "web"
+      ],
+      "tipe_db": "relasional",
+      "cross_platform": false,
+      "realtime_bawaan": false,
+      "auth_bawaan": false,
+      "offline_support": false,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 4,
+      "performa": 3,
+      "skalabilitas": 2,
+      "alasan": "Sedikit konsep yang harus dipelajari, cepat untuk aplikasi kecil. SQLite tidak cocok untuk banyak penulisan bersamaan.",
+      "survei": [
+        {
+          "kategori": "WebFramework",
+          "nama": "Flask"
+        },
+        {
+          "kategori": "Databases",
+          "nama": "SQLite"
+        }
+      ],
+      "proksi": false,
+      "ikon": [
+        "flask",
+        "sqlite"
+      ],
+      "komunitas": 5,
+      "kepuasan": 3,
+      "learning_curve": 1,
+      "skor_survei": {
+        "rata_usage": 4.5,
+        "rata_admired": 3.0,
+        "rata_learner": 4.5,
+        "learning_curve_dasar": 1
+      },
+      "sumber": {
+        "komunitas": "survei",
+        "kepuasan": "survei",
+        "learning_curve": "survei",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "fastapi-react-postgresql",
+      "nama": "FastAPI + React + PostgreSQL",
+      "deskripsi": "Backend Python modern dengan dokumentasi API otomatis, dipadukan frontend React.",
+      "komponen": {
+        "frontend": "React (Vite)",
+        "backend": "FastAPI (Python)",
+        "database": "PostgreSQL",
+        "hosting": "Render + Vercel + Neon"
+      },
+      "jenis_didukung": [
+        "web_app",
+        "api_backend",
+        "ml_data"
+      ],
+      "bahasa": [
+        "python",
+        "javascript"
+      ],
+      "platform": [
+        "web"
+      ],
+      "tipe_db": "relasional",
+      "cross_platform": false,
+      "realtime_bawaan": true,
+      "auth_bawaan": false,
+      "offline_support": false,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 4,
+      "performa": 4,
+      "skalabilitas": 4,
+      "alasan": "FastAPI asinkron dan cepat, mendukung WebSocket bawaan, serta mudah menyajikan model machine learning sebagai API.",
+      "survei": [
+        {
+          "kategori": "WebFramework",
+          "nama": "FastAPI"
+        },
+        {
+          "kategori": "WebFramework",
+          "nama": "React"
+        },
+        {
+          "kategori": "Databases",
+          "nama": "PostgreSQL"
+        }
+      ],
+      "proksi": false,
+      "ikon": [
+        "fastapi",
+        "react",
+        "postgresql"
+      ],
+      "komunitas": 5,
+      "kepuasan": 4,
+      "learning_curve": 3,
+      "skor_survei": {
+        "rata_usage": 5.0,
+        "rata_admired": 4.0,
+        "rata_learner": 2.67,
+        "learning_curve_dasar": 3
+      },
+      "sumber": {
+        "komunitas": "survei",
+        "kepuasan": "survei",
+        "learning_curve": "survei",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "mern",
+      "nama": "MERN (MongoDB, Express, React, Node.js)",
+      "deskripsi": "Satu bahasa, JavaScript, dari frontend sampai backend dengan database dokumen.",
+      "komponen": {
+        "frontend": "React",
+        "backend": "Express (Node.js)",
+        "database": "MongoDB Atlas",
+        "hosting": "Render + Vercel"
+      },
+      "jenis_didukung": [
+        "web_app",
+        "api_backend"
+      ],
+      "bahasa": [
+        "javascript"
+      ],
+      "platform": [
+        "web"
+      ],
+      "tipe_db": "dokumen",
+      "cross_platform": false,
+      "realtime_bawaan": false,
+      "auth_bawaan": false,
+      "offline_support": false,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 4,
+      "performa": 4,
+      "skalabilitas": 4,
+      "alasan": "Satu bahasa untuk semua lapisan mempercepat tim kecil. Login dan realtime perlu pustaka tambahan seperti Passport dan Socket.IO.",
+      "survei": [
+        {
+          "kategori": "WebFramework",
+          "nama": "React"
+        },
+        {
+          "kategori": "WebFramework",
+          "nama": "Express"
+        },
+        {
+          "kategori": "WebFramework",
+          "nama": "Node.js"
+        },
+        {
+          "kategori": "Databases",
+          "nama": "MongoDB"
+        }
+      ],
+      "proksi": false,
+      "ikon": [
+        "mongodb",
+        "express",
+        "react",
+        "nodejs"
+      ],
+      "komunitas": 5,
+      "kepuasan": 3,
+      "learning_curve": 2,
+      "skor_survei": {
+        "rata_usage": 4.5,
+        "rata_admired": 2.75,
+        "rata_learner": 3.5,
+        "learning_curve_dasar": 2
+      },
+      "sumber": {
+        "komunitas": "survei",
+        "kepuasan": "survei",
+        "learning_curve": "survei",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "nextjs-supabase",
+      "nama": "Next.js + Supabase",
+      "deskripsi": "Framework React full-stack dengan backend siap pakai: database Postgres, login, realtime, dan storage.",
+      "komponen": {
+        "frontend": "Next.js (React)",
+        "backend": "Supabase",
+        "database": "PostgreSQL (Supabase)",
+        "hosting": "Vercel + Supabase"
+      },
+      "jenis_didukung": [
+        "web_app"
+      ],
+      "bahasa": [
+        "javascript"
+      ],
+      "platform": [
+        "web"
+      ],
+      "tipe_db": "relasional",
+      "cross_platform": false,
+      "realtime_bawaan": true,
+      "auth_bawaan": true,
+      "offline_support": false,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 5,
+      "performa": 4,
+      "skalabilitas": 4,
+      "alasan": "Login, realtime, dan database sudah tersedia sehingga tim bisa fokus ke fitur. Paket gratis cukup untuk demo dan proyek kecil.",
+      "survei": [
+        {
+          "kategori": "WebFramework",
+          "nama": "Next.js"
+        },
+        {
+          "kategori": "Databases",
+          "nama": "Supabase"
+        }
+      ],
+      "proksi": false,
+      "ikon": [
+        "nextjs",
+        "supabase"
+      ],
+      "komunitas": 5,
+      "kepuasan": 3,
+      "learning_curve": 2,
+      "skor_survei": {
+        "rata_usage": 4.5,
+        "rata_admired": 3.0,
+        "rata_learner": 4.5,
+        "learning_curve_dasar": 1
+      },
+      "sumber": {
+        "komunitas": "survei",
+        "kepuasan": "survei",
+        "learning_curve": "survei + penyesuaian tim",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      },
+      "penyesuaian_learning_curve": {
+        "nilai": 1,
+        "alasan": "Konsep server component dan client component di Next.js butuh waktu untuk dipahami."
+      }
+    },
+    {
+      "id": "nextjs-prisma-postgresql",
+      "nama": "Next.js + Prisma + PostgreSQL",
+      "deskripsi": "Full-stack TypeScript dengan ORM bertipe kuat, cocok untuk aplikasi yang skemanya kompleks.",
+      "komponen": {
+        "frontend": "Next.js (React)",
+        "backend": "Next.js API Routes + Prisma",
+        "database": "PostgreSQL",
+        "hosting": "Vercel + Neon"
+      },
+      "jenis_didukung": [
+        "web_app",
+        "api_backend"
+      ],
+      "bahasa": [
+        "typescript"
+      ],
+      "platform": [
+        "web"
+      ],
+      "tipe_db": "relasional",
+      "cross_platform": false,
+      "realtime_bawaan": false,
+      "auth_bawaan": false,
+      "offline_support": false,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 4,
+      "performa": 4,
+      "skalabilitas": 5,
+      "alasan": "Tipe data dari database sampai UI mengurangi bug pada skema besar. Login perlu Auth.js atau layanan lain.",
+      "survei": [
+        {
+          "kategori": "WebFramework",
+          "nama": "Next.js"
+        },
+        {
+          "kategori": "Languages",
+          "nama": "TypeScript"
+        },
+        {
+          "kategori": "Databases",
+          "nama": "PostgreSQL"
+        }
+      ],
+      "proksi": false,
+      "ikon": [
+        "nextjs",
+        "prisma",
+        "postgresql"
+      ],
+      "komunitas": 5,
+      "kepuasan": 4,
+      "learning_curve": 4,
+      "skor_survei": {
+        "rata_usage": 5.0,
+        "rata_admired": 4.0,
+        "rata_learner": 2.33,
+        "learning_curve_dasar": 4
+      },
+      "sumber": {
+        "komunitas": "survei",
+        "kepuasan": "survei",
+        "learning_curve": "survei",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "sveltekit-pocketbase",
+      "nama": "SvelteKit + PocketBase",
+      "deskripsi": "Frontend Svelte yang ringkas dengan backend satu file berisi database, login, dan realtime.",
+      "komponen": {
+        "frontend": "SvelteKit",
+        "backend": "PocketBase",
+        "database": "SQLite (PocketBase)",
+        "hosting": "VPS kecil"
+      },
+      "jenis_didukung": [
+        "web_app"
+      ],
+      "bahasa": [
+        "javascript"
+      ],
+      "platform": [
+        "web"
+      ],
+      "tipe_db": "relasional",
+      "cross_platform": false,
+      "realtime_bawaan": true,
+      "auth_bawaan": true,
+      "offline_support": false,
+      "free_tier": false,
+      "biaya_min_bulan": 60000,
+      "dev_speed": 5,
+      "performa": 4,
+      "skalabilitas": 3,
+      "alasan": "PocketBase cukup dijalankan sebagai satu file sehingga setup sangat cepat, tetapi butuh VPS sendiri dan cocok untuk skala kecil sampai menengah.",
+      "survei": [
+        {
+          "kategori": "WebFramework",
+          "nama": "SvelteKit"
+        },
+        {
+          "kategori": "Databases",
+          "nama": "Pocketbase"
+        }
+      ],
+      "proksi": false,
+      "ikon": [
+        "svelte",
+        "pocketbase"
+      ],
+      "komunitas": 2,
+      "kepuasan": 5,
+      "learning_curve": 1,
+      "skor_survei": {
+        "rata_usage": 1.5,
+        "rata_admired": 4.5,
+        "rata_learner": 5.0,
+        "learning_curve_dasar": 1
+      },
+      "sumber": {
+        "komunitas": "survei",
+        "kepuasan": "survei",
+        "learning_curve": "survei",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "vue-firebase",
+      "nama": "Vue + Firebase",
+      "deskripsi": "Frontend Vue yang mudah dipelajari dengan backend Firebase tanpa server.",
+      "komponen": {
+        "frontend": "Vue 3 (Vite)",
+        "backend": "Firebase",
+        "database": "Cloud Firestore",
+        "hosting": "Firebase Hosting"
+      },
+      "jenis_didukung": [
+        "web_app"
+      ],
+      "bahasa": [
+        "javascript"
+      ],
+      "platform": [
+        "web"
+      ],
+      "tipe_db": "dokumen",
+      "cross_platform": false,
+      "realtime_bawaan": true,
+      "auth_bawaan": true,
+      "offline_support": true,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 5,
+      "performa": 4,
+      "skalabilitas": 4,
+      "alasan": "Tanpa server yang harus dikelola; Firestore menyediakan sinkronisasi realtime dan cache offline.",
+      "survei": [
+        {
+          "kategori": "WebFramework",
+          "nama": "Vue.js"
+        },
+        {
+          "kategori": "Databases",
+          "nama": "Cloud Firestore"
+        }
+      ],
+      "proksi": false,
+      "ikon": [
+        "vuejs",
+        "firebase"
+      ],
+      "komunitas": 4,
+      "kepuasan": 3,
+      "learning_curve": 3,
+      "skor_survei": {
+        "rata_usage": 4.0,
+        "rata_admired": 2.5,
+        "rata_learner": 3.0,
+        "learning_curve_dasar": 3
+      },
+      "sumber": {
+        "komunitas": "survei",
+        "kepuasan": "survei",
+        "learning_curve": "survei",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "springboot-postgresql",
+      "nama": "Spring Boot + PostgreSQL",
+      "deskripsi": "Framework Java standar industri untuk backend skala besar.",
+      "komponen": {
+        "frontend": "Thymeleaf atau SPA terpisah",
+        "backend": "Spring Boot (Java)",
+        "database": "PostgreSQL",
+        "hosting": "Render (Docker) + Neon"
+      },
+      "jenis_didukung": [
+        "web_app",
+        "api_backend"
+      ],
+      "bahasa": [
+        "java"
+      ],
+      "platform": [
+        "web"
+      ],
+      "tipe_db": "relasional",
+      "cross_platform": false,
+      "realtime_bawaan": false,
+      "auth_bawaan": true,
+      "offline_support": false,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 3,
+      "performa": 4,
+      "skalabilitas": 5,
+      "alasan": "Sangat matang untuk sistem besar dan banyak dipakai perusahaan, tetapi konfigurasinya banyak dan butuh waktu belajar.",
+      "survei": [
+        {
+          "kategori": "WebFramework",
+          "nama": "Spring Boot"
+        },
+        {
+          "kategori": "Databases",
+          "nama": "PostgreSQL"
+        }
+      ],
+      "proksi": false,
+      "penyesuaian_learning_curve": {
+        "nilai": 1,
+        "alasan": "Banyak konsep (dependency injection, anotasi, JPA) yang harus dipahami sebelum produktif."
+      },
+      "ikon": [
+        "spring",
+        "postgresql"
+      ],
+      "komunitas": 5,
+      "kepuasan": 5,
+      "learning_curve": 5,
+      "skor_survei": {
+        "rata_usage": 4.5,
+        "rata_admired": 4.5,
+        "rata_learner": 2.0,
+        "learning_curve_dasar": 4
+      },
+      "sumber": {
+        "komunitas": "survei",
+        "kepuasan": "survei",
+        "learning_curve": "survei + penyesuaian tim",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "go-gin-postgresql",
+      "nama": "Go (Gin) + PostgreSQL",
+      "deskripsi": "Backend Go yang cepat dan hemat memori untuk API dengan trafik tinggi.",
+      "komponen": {
+        "frontend": "Tidak ada (API saja)",
+        "backend": "Gin (Go)",
+        "database": "PostgreSQL",
+        "hosting": "Render + Neon"
+      },
+      "jenis_didukung": [
+        "api_backend"
+      ],
+      "bahasa": [
+        "go"
+      ],
+      "platform": [
+        "web"
+      ],
+      "tipe_db": "relasional",
+      "cross_platform": false,
+      "realtime_bawaan": false,
+      "auth_bawaan": false,
+      "offline_support": false,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 3,
+      "performa": 5,
+      "skalabilitas": 5,
+      "alasan": "Performa dan konkurensi sangat baik, tetapi lebih banyak kode manual dibanding framework lengkap.",
+      "survei": [
+        {
+          "kategori": "Languages",
+          "nama": "Go"
+        },
+        {
+          "kategori": "Databases",
+          "nama": "PostgreSQL"
+        }
+      ],
+      "proksi": true,
+      "ikon": [
+        "go",
+        "postgresql"
+      ],
+      "komunitas": 4,
+      "kepuasan": 5,
+      "learning_curve": 4,
+      "skor_survei": {
+        "rata_usage": 4.5,
+        "rata_admired": 4.5,
+        "rata_learner": 2.0,
+        "learning_curve_dasar": 4
+      },
+      "sumber": {
+        "komunitas": "survei (proksi bahasa)",
+        "kepuasan": "survei (proksi bahasa)",
+        "learning_curve": "survei",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "aspnet-sqlserver",
+      "nama": "ASP.NET Core + SQL Server",
+      "deskripsi": "Framework C# dari Microsoft dengan Identity untuk login dan SignalR untuk realtime.",
+      "komponen": {
+        "frontend": "Razor Pages atau Blazor",
+        "backend": "ASP.NET Core (C#)",
+        "database": "SQL Server",
+        "hosting": "Azure App Service (paket gratis)"
+      },
+      "jenis_didukung": [
+        "web_app",
+        "api_backend"
+      ],
+      "bahasa": [
+        "csharp"
+      ],
+      "platform": [
+        "web"
+      ],
+      "tipe_db": "relasional",
+      "cross_platform": false,
+      "realtime_bawaan": true,
+      "auth_bawaan": true,
+      "offline_support": false,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 4,
+      "performa": 5,
+      "skalabilitas": 5,
+      "alasan": "Salah satu framework web tercepat dengan tooling yang lengkap; Identity dan SignalR sudah termasuk.",
+      "survei": [
+        {
+          "kategori": "WebFramework",
+          "nama": "ASP.NET Core"
+        },
+        {
+          "kategori": "Databases",
+          "nama": "Microsoft SQL Server"
+        }
+      ],
+      "proksi": false,
+      "ikon": [
+        "dotnetcore",
+        "microsoftsqlserver"
+      ],
+      "komunitas": 5,
+      "kepuasan": 5,
+      "learning_curve": 5,
+      "skor_survei": {
+        "rata_usage": 5.0,
+        "rata_admired": 4.5,
+        "rata_learner": 1.0,
+        "learning_curve_dasar": 5
+      },
+      "sumber": {
+        "komunitas": "survei",
+        "kepuasan": "survei",
+        "learning_curve": "survei",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "flutter-firebase",
+      "nama": "Flutter + Firebase",
+      "deskripsi": "Satu kode Dart untuk Android, iOS, web, dan desktop dengan backend Firebase.",
+      "komponen": {
+        "frontend": "Flutter (Dart)",
+        "backend": "Firebase",
+        "database": "Cloud Firestore",
+        "hosting": "Firebase"
+      },
+      "jenis_didukung": [
+        "mobile_app",
+        "desktop"
+      ],
+      "bahasa": [
+        "dart"
+      ],
+      "platform": [
+        "android",
+        "ios",
+        "web",
+        "desktop"
+      ],
+      "tipe_db": "dokumen",
+      "cross_platform": true,
+      "realtime_bawaan": true,
+      "auth_bawaan": true,
+      "offline_support": true,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 4,
+      "performa": 4,
+      "skalabilitas": 4,
+      "alasan": "Hot reload dan widget lengkap mempercepat pembuatan UI; Firestore menyediakan realtime dan cache offline.",
+      "survei": [
+        {
+          "kategori": "Languages",
+          "nama": "Dart"
+        },
+        {
+          "kategori": "Databases",
+          "nama": "Cloud Firestore"
+        }
+      ],
+      "proksi": true,
+      "ikon": [
+        "flutter",
+        "firebase"
+      ],
+      "komunitas": 4,
+      "kepuasan": 3,
+      "learning_curve": 2,
+      "skor_survei": {
+        "rata_usage": 3.5,
+        "rata_admired": 2.5,
+        "rata_learner": 3.5,
+        "learning_curve_dasar": 2
+      },
+      "sumber": {
+        "komunitas": "survei (proksi bahasa)",
+        "kepuasan": "survei (proksi bahasa)",
+        "learning_curve": "survei",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "flutter-supabase",
+      "nama": "Flutter + Supabase",
+      "deskripsi": "Aplikasi Flutter dengan backend Postgres, login, dan realtime dari Supabase.",
+      "komponen": {
+        "frontend": "Flutter (Dart)",
+        "backend": "Supabase",
+        "database": "PostgreSQL (Supabase)",
+        "hosting": "Supabase"
+      },
+      "jenis_didukung": [
+        "mobile_app"
+      ],
+      "bahasa": [
+        "dart"
+      ],
+      "platform": [
+        "android",
+        "ios",
+        "web",
+        "desktop"
+      ],
+      "tipe_db": "relasional",
+      "cross_platform": true,
+      "realtime_bawaan": true,
+      "auth_bawaan": true,
+      "offline_support": false,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 4,
+      "performa": 4,
+      "skalabilitas": 4,
+      "alasan": "Cocok bila data relasional; mode offline perlu ditambahkan sendiri.",
+      "survei": [
+        {
+          "kategori": "Languages",
+          "nama": "Dart"
+        },
+        {
+          "kategori": "Databases",
+          "nama": "Supabase"
+        }
+      ],
+      "proksi": true,
+      "ikon": [
+        "flutter",
+        "supabase"
+      ],
+      "komunitas": 4,
+      "kepuasan": 4,
+      "learning_curve": 2,
+      "skor_survei": {
+        "rata_usage": 4.0,
+        "rata_admired": 3.5,
+        "rata_learner": 4.0,
+        "learning_curve_dasar": 2
+      },
+      "sumber": {
+        "komunitas": "survei (proksi bahasa)",
+        "kepuasan": "survei (proksi bahasa)",
+        "learning_curve": "survei",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "reactnative-expo-firebase",
+      "nama": "React Native (Expo) + Firebase",
+      "deskripsi": "Aplikasi mobile dengan JavaScript dan React, dibantu Expo untuk build dan uji di HP.",
+      "komponen": {
+        "frontend": "React Native (Expo)",
+        "backend": "Firebase",
+        "database": "Cloud Firestore",
+        "hosting": "Firebase + Expo"
+      },
+      "jenis_didukung": [
+        "mobile_app"
+      ],
+      "bahasa": [
+        "javascript"
+      ],
+      "platform": [
+        "android",
+        "ios"
+      ],
+      "tipe_db": "dokumen",
+      "cross_platform": true,
+      "realtime_bawaan": true,
+      "auth_bawaan": true,
+      "offline_support": true,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 5,
+      "performa": 3,
+      "skalabilitas": 4,
+      "alasan": "Developer web bisa langsung membuat aplikasi mobile; Expo Go memudahkan uji di HP tanpa setup Android Studio.",
+      "survei": [
+        {
+          "kategori": "Languages",
+          "nama": "JavaScript"
+        },
+        {
+          "kategori": "WebFramework",
+          "nama": "React"
+        },
+        {
+          "kategori": "Databases",
+          "nama": "Cloud Firestore"
+        }
+      ],
+      "proksi": true,
+      "ikon": [
+        "react",
+        "firebase"
+      ],
+      "komunitas": 4,
+      "kepuasan": 3,
+      "learning_curve": 3,
+      "skor_survei": {
+        "rata_usage": 4.33,
+        "rata_admired": 2.67,
+        "rata_learner": 3.0,
+        "learning_curve_dasar": 3
+      },
+      "sumber": {
+        "komunitas": "survei (proksi bahasa)",
+        "kepuasan": "survei (proksi bahasa)",
+        "learning_curve": "survei",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "kotlin-compose-room",
+      "nama": "Kotlin (Jetpack Compose) + Room",
+      "deskripsi": "Aplikasi Android native modern dengan database lokal Room.",
+      "komponen": {
+        "frontend": "Jetpack Compose",
+        "backend": "Tidak ada (lokal)",
+        "database": "Room (SQLite)",
+        "hosting": "Tidak perlu"
+      },
+      "jenis_didukung": [
+        "mobile_app"
+      ],
+      "bahasa": [
+        "kotlin"
+      ],
+      "platform": [
+        "android"
+      ],
+      "tipe_db": "relasional",
+      "cross_platform": false,
+      "realtime_bawaan": false,
+      "auth_bawaan": false,
+      "offline_support": true,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 3,
+      "performa": 5,
+      "skalabilitas": 3,
+      "alasan": "Performa dan akses fitur Android paling baik, tetapi hanya untuk Android dan butuh Android Studio.",
+      "survei": [
+        {
+          "kategori": "Languages",
+          "nama": "Kotlin"
+        },
+        {
+          "kategori": "Databases",
+          "nama": "SQLite"
+        }
+      ],
+      "proksi": true,
+      "ikon": [
+        "kotlin",
+        "android"
+      ],
+      "komunitas": 4,
+      "kepuasan": 4,
+      "learning_curve": 3,
+      "skor_survei": {
+        "rata_usage": 4.5,
+        "rata_admired": 4.0,
+        "rata_learner": 3.0,
+        "learning_curve_dasar": 3
+      },
+      "sumber": {
+        "komunitas": "survei (proksi bahasa)",
+        "kepuasan": "survei (proksi bahasa)",
+        "learning_curve": "survei",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "swiftui-cloudkit",
+      "nama": "SwiftUI + CloudKit",
+      "deskripsi": "Aplikasi iOS native dengan sinkronisasi data lewat iCloud.",
+      "komponen": {
+        "frontend": "SwiftUI",
+        "backend": "CloudKit",
+        "database": "CloudKit + SwiftData",
+        "hosting": "iCloud"
+      },
+      "jenis_didukung": [
+        "mobile_app"
+      ],
+      "bahasa": [
+        "swift"
+      ],
+      "platform": [
+        "ios"
+      ],
+      "tipe_db": "dokumen",
+      "cross_platform": false,
+      "realtime_bawaan": false,
+      "auth_bawaan": true,
+      "offline_support": true,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 4,
+      "performa": 5,
+      "skalabilitas": 4,
+      "alasan": "Pengalaman iOS paling mulus dan login memakai akun iCloud, tetapi wajib Mac dan hanya untuk ekosistem Apple.",
+      "survei": [
+        {
+          "kategori": "Languages",
+          "nama": "Swift"
+        }
+      ],
+      "proksi": true,
+      "ikon": [
+        "swift",
+        "apple"
+      ],
+      "komunitas": 4,
+      "kepuasan": 4,
+      "learning_curve": 4,
+      "skor_survei": {
+        "rata_usage": 4.0,
+        "rata_admired": 4.0,
+        "rata_learner": 1.0,
+        "learning_curve_dasar": 5
+      },
+      "sumber": {
+        "komunitas": "survei (proksi bahasa)",
+        "kepuasan": "survei (proksi bahasa)",
+        "learning_curve": "survei + penyesuaian tim",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      },
+      "penyesuaian_learning_curve": {
+        "nilai": -1,
+        "alasan": "Proksi Swift didominasi developer profesional; SwiftUI deklaratif dan Xcode menyediakan template siap pakai."
+      }
+    },
+    {
+      "id": "ionic-capacitor-sqlite",
+      "nama": "Ionic + Capacitor + SQLite",
+      "deskripsi": "Aplikasi mobile dari teknologi web (HTML, CSS, JavaScript) dengan database lokal.",
+      "komponen": {
+        "frontend": "Ionic (Angular, React, atau Vue)",
+        "backend": "Tidak ada (lokal)",
+        "database": "SQLite (Capacitor)",
+        "hosting": "Tidak perlu"
+      },
+      "jenis_didukung": [
+        "mobile_app"
+      ],
+      "bahasa": [
+        "javascript"
+      ],
+      "platform": [
+        "android",
+        "ios",
+        "web"
+      ],
+      "tipe_db": "relasional",
+      "cross_platform": true,
+      "realtime_bawaan": false,
+      "auth_bawaan": false,
+      "offline_support": true,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 4,
+      "performa": 3,
+      "skalabilitas": 3,
+      "alasan": "Memakai skill web yang sudah ada; performa di bawah aplikasi native untuk animasi berat.",
+      "survei": [
+        {
+          "kategori": "Languages",
+          "nama": "JavaScript"
+        },
+        {
+          "kategori": "Databases",
+          "nama": "SQLite"
+        }
+      ],
+      "proksi": true,
+      "ikon": [
+        "ionic",
+        "sqlite"
+      ],
+      "komunitas": 4,
+      "kepuasan": 4,
+      "learning_curve": 3,
+      "skor_survei": {
+        "rata_usage": 5.0,
+        "rata_admired": 4.0,
+        "rata_learner": 3.0,
+        "learning_curve_dasar": 3
+      },
+      "sumber": {
+        "komunitas": "survei (proksi bahasa)",
+        "kepuasan": "survei (proksi bahasa)",
+        "learning_curve": "survei",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "streamlit-sqlite",
+      "nama": "Streamlit + SQLite",
+      "deskripsi": "Membuat aplikasi data dan demo model hanya dengan Python, tanpa HTML.",
+      "komponen": {
+        "frontend": "Streamlit",
+        "backend": "Streamlit (Python)",
+        "database": "SQLite",
+        "hosting": "Streamlit Community Cloud"
+      },
+      "jenis_didukung": [
+        "ml_data"
+      ],
+      "bahasa": [
+        "python"
+      ],
+      "platform": [
+        "web"
+      ],
+      "tipe_db": "relasional",
+      "cross_platform": false,
+      "realtime_bawaan": false,
+      "auth_bawaan": true,
+      "offline_support": false,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 5,
+      "performa": 2,
+      "skalabilitas": 2,
+      "alasan": "Dashboard dan demo jadi dalam hitungan jam; tidak dirancang untuk banyak pengguna bersamaan.",
+      "survei": [
+        {
+          "kategori": "Languages",
+          "nama": "Python"
+        },
+        {
+          "kategori": "Databases",
+          "nama": "SQLite"
+        }
+      ],
+      "proksi": true,
+      "penyesuaian_learning_curve": {
+        "nilai": -1,
+        "alasan": "Cukup menulis skrip Python biasa; tidak perlu memahami HTML, CSS, atau routing."
+      },
+      "ikon": [
+        "streamlit",
+        "sqlite"
+      ],
+      "komunitas": 4,
+      "kepuasan": 5,
+      "learning_curve": 1,
+      "skor_survei": {
+        "rata_usage": 5.0,
+        "rata_admired": 4.5,
+        "rata_learner": 3.5,
+        "learning_curve_dasar": 2
+      },
+      "sumber": {
+        "komunitas": "survei (proksi bahasa)",
+        "kepuasan": "survei (proksi bahasa)",
+        "learning_curve": "survei + penyesuaian tim",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "gradio-hfspaces",
+      "nama": "Gradio + Hugging Face Spaces",
+      "deskripsi": "Antarmuka demo untuk model machine learning yang bisa dibagikan lewat link.",
+      "komponen": {
+        "frontend": "Gradio",
+        "backend": "Python",
+        "database": "Tidak ada",
+        "hosting": "Hugging Face Spaces"
+      },
+      "jenis_didukung": [
+        "ml_data"
+      ],
+      "bahasa": [
+        "python"
+      ],
+      "platform": [
+        "web"
+      ],
+      "tipe_db": "tidak_ada",
+      "cross_platform": false,
+      "realtime_bawaan": false,
+      "auth_bawaan": false,
+      "offline_support": false,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 5,
+      "performa": 2,
+      "skalabilitas": 2,
+      "alasan": "Paling cepat untuk memamerkan model; tidak untuk aplikasi dengan data pengguna.",
+      "survei": [
+        {
+          "kategori": "Languages",
+          "nama": "Python"
+        }
+      ],
+      "proksi": true,
+      "penyesuaian_learning_curve": {
+        "nilai": -1,
+        "alasan": "Antarmuka dibuat dari beberapa baris Python."
+      },
+      "ikon": [
+        "gradio",
+        "huggingface"
+      ],
+      "komunitas": 4,
+      "kepuasan": 4,
+      "learning_curve": 2,
+      "skor_survei": {
+        "rata_usage": 5.0,
+        "rata_admired": 4.0,
+        "rata_learner": 3.0,
+        "learning_curve_dasar": 3
+      },
+      "sumber": {
+        "komunitas": "survei (proksi bahasa)",
+        "kepuasan": "survei (proksi bahasa)",
+        "learning_curve": "survei + penyesuaian tim",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "jupyter-sklearn",
+      "nama": "Jupyter + pandas + scikit-learn",
+      "deskripsi": "Lingkungan analisis data dan pemodelan klasik yang bisa dijalankan di laptop atau Google Colab.",
+      "komponen": {
+        "frontend": "Jupyter Notebook",
+        "backend": "Python (pandas, scikit-learn)",
+        "database": "File CSV",
+        "hosting": "Lokal atau Google Colab"
+      },
+      "jenis_didukung": [
+        "ml_data"
+      ],
+      "bahasa": [
+        "python"
+      ],
+      "platform": [
+        "desktop",
+        "web"
+      ],
+      "tipe_db": "tidak_ada",
+      "cross_platform": false,
+      "realtime_bawaan": false,
+      "auth_bawaan": false,
+      "offline_support": true,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 5,
+      "performa": 3,
+      "skalabilitas": 2,
+      "alasan": "Ideal untuk eksplorasi data dan eksperimen model; bukan untuk aplikasi yang dipakai pengguna akhir.",
+      "survei": [
+        {
+          "kategori": "Languages",
+          "nama": "Python"
+        }
+      ],
+      "proksi": true,
+      "ikon": [
+        "jupyter",
+        "scikitlearn"
+      ],
+      "komunitas": 4,
+      "kepuasan": 4,
+      "learning_curve": 3,
+      "skor_survei": {
+        "rata_usage": 5.0,
+        "rata_admired": 4.0,
+        "rata_learner": 3.0,
+        "learning_curve_dasar": 3
+      },
+      "sumber": {
+        "komunitas": "survei (proksi bahasa)",
+        "kepuasan": "survei (proksi bahasa)",
+        "learning_curve": "survei",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "arduino-mqtt-nodered",
+      "nama": "Arduino + MQTT + Node-RED",
+      "deskripsi": "Mikrokontroler Arduino mengirim data sensor lewat MQTT ke dashboard Node-RED.",
+      "komponen": {
+        "frontend": "Node-RED Dashboard",
+        "backend": "Mosquitto (MQTT) + Node-RED",
+        "database": "Tidak ada",
+        "hosting": "Laptop atau Raspberry Pi lokal"
+      },
+      "jenis_didukung": [
+        "iot"
+      ],
+      "bahasa": [
+        "cpp"
+      ],
+      "platform": [
+        "embedded",
+        "web"
+      ],
+      "tipe_db": "tidak_ada",
+      "cross_platform": false,
+      "realtime_bawaan": true,
+      "auth_bawaan": false,
+      "offline_support": true,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 4,
+      "performa": 3,
+      "skalabilitas": 3,
+      "alasan": "Node-RED berbasis drag and drop sehingga dashboard cepat jadi; MQTT ringan dan jalan di jaringan lokal.",
+      "survei": [
+        {
+          "kategori": "Languages",
+          "nama": "C++"
+        },
+        {
+          "kategori": "Languages",
+          "nama": "JavaScript"
+        }
+      ],
+      "proksi": true,
+      "ikon": [
+        "arduino",
+        "nodered"
+      ],
+      "komunitas": 4,
+      "kepuasan": 3,
+      "learning_curve": 3,
+      "skor_survei": {
+        "rata_usage": 5.0,
+        "rata_admired": 3.0,
+        "rata_learner": 3.0,
+        "learning_curve_dasar": 3
+      },
+      "sumber": {
+        "komunitas": "survei (proksi bahasa)",
+        "kepuasan": "survei (proksi bahasa)",
+        "learning_curve": "survei",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "esp32-firebase",
+      "nama": "ESP32 + Firebase Realtime Database",
+      "deskripsi": "ESP32 dengan WiFi mengirim data langsung ke cloud, bisa dipantau dari aplikasi atau web.",
+      "komponen": {
+        "frontend": "Web atau aplikasi Firebase",
+        "backend": "Firebase",
+        "database": "Firebase Realtime Database",
+        "hosting": "Firebase"
+      },
+      "jenis_didukung": [
+        "iot"
+      ],
+      "bahasa": [
+        "cpp"
+      ],
+      "platform": [
+        "embedded",
+        "web"
+      ],
+      "tipe_db": "dokumen",
+      "cross_platform": false,
+      "realtime_bawaan": true,
+      "auth_bawaan": true,
+      "offline_support": false,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 4,
+      "performa": 3,
+      "skalabilitas": 4,
+      "alasan": "Data sensor bisa dipantau dari mana saja tanpa server sendiri; butuh koneksi internet.",
+      "survei": [
+        {
+          "kategori": "Languages",
+          "nama": "C++"
+        },
+        {
+          "kategori": "Databases",
+          "nama": "Firebase Realtime Database"
+        }
+      ],
+      "proksi": true,
+      "ikon": [
+        "arduino",
+        "firebase"
+      ],
+      "komunitas": 4,
+      "kepuasan": 3,
+      "learning_curve": 2,
+      "skor_survei": {
+        "rata_usage": 3.5,
+        "rata_admired": 3.0,
+        "rata_learner": 4.5,
+        "learning_curve_dasar": 1
+      },
+      "sumber": {
+        "komunitas": "survei (proksi bahasa)",
+        "kepuasan": "survei (proksi bahasa)",
+        "learning_curve": "survei + penyesuaian tim",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      },
+      "penyesuaian_learning_curve": {
+        "nilai": 1,
+        "alasan": "Perlu mengatur WiFi, sertifikat, dan library Firebase di mikrokontroler."
+      }
+    },
+    {
+      "id": "raspberrypi-python-mqtt",
+      "nama": "Raspberry Pi + Python + MQTT",
+      "deskripsi": "Komputer mini yang membaca sensor dengan Python dan menyimpan data di SQLite lokal.",
+      "komponen": {
+        "frontend": "Flask dashboard lokal",
+        "backend": "Python + Mosquitto",
+        "database": "SQLite",
+        "hosting": "Raspberry Pi"
+      },
+      "jenis_didukung": [
+        "iot"
+      ],
+      "bahasa": [
+        "python"
+      ],
+      "platform": [
+        "embedded"
+      ],
+      "tipe_db": "relasional",
+      "cross_platform": false,
+      "realtime_bawaan": true,
+      "auth_bawaan": false,
+      "offline_support": true,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 4,
+      "performa": 3,
+      "skalabilitas": 3,
+      "alasan": "Bisa menjalankan Linux penuh sehingga mudah menambah logika dan penyimpanan; perangkatnya lebih mahal dari mikrokontroler.",
+      "survei": [
+        {
+          "kategori": "Languages",
+          "nama": "Python"
+        },
+        {
+          "kategori": "Databases",
+          "nama": "SQLite"
+        }
+      ],
+      "proksi": true,
+      "ikon": [
+        "raspberrypi",
+        "python"
+      ],
+      "komunitas": 4,
+      "kepuasan": 5,
+      "learning_curve": 2,
+      "skor_survei": {
+        "rata_usage": 5.0,
+        "rata_admired": 4.5,
+        "rata_learner": 3.5,
+        "learning_curve_dasar": 2
+      },
+      "sumber": {
+        "komunitas": "survei (proksi bahasa)",
+        "kepuasan": "survei (proksi bahasa)",
+        "learning_curve": "survei",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "micropython-esp32-mqtt",
+      "nama": "MicroPython + ESP32 + MQTT",
+      "deskripsi": "Memprogram ESP32 dengan Python versi ringan, mengirim data lewat MQTT.",
+      "komponen": {
+        "frontend": "Dashboard MQTT (mis. Node-RED)",
+        "backend": "Mosquitto (MQTT)",
+        "database": "Tidak ada",
+        "hosting": "Broker lokal"
+      },
+      "jenis_didukung": [
+        "iot"
+      ],
+      "bahasa": [
+        "python"
+      ],
+      "platform": [
+        "embedded"
+      ],
+      "tipe_db": "tidak_ada",
+      "cross_platform": false,
+      "realtime_bawaan": true,
+      "auth_bawaan": false,
+      "offline_support": true,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 4,
+      "performa": 2,
+      "skalabilitas": 3,
+      "alasan": "Cocok bagi yang sudah bisa Python; lebih lambat dari C++ untuk tugas yang butuh timing ketat.",
+      "survei": [
+        {
+          "kategori": "Languages",
+          "nama": "MicroPython"
+        }
+      ],
+      "proksi": true,
+      "ikon": [
+        "micropython",
+        "mqtt"
+      ],
+      "komunitas": 2,
+      "kepuasan": 2,
+      "learning_curve": 1,
+      "skor_survei": {
+        "rata_usage": 2.0,
+        "rata_admired": 2.0,
+        "rata_learner": 5.0,
+        "learning_curve_dasar": 1
+      },
+      "sumber": {
+        "komunitas": "survei (proksi bahasa)",
+        "kepuasan": "survei (proksi bahasa)",
+        "learning_curve": "survei",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "unity",
+      "nama": "Unity (C#)",
+      "deskripsi": "Game engine populer untuk game 2D dan 3D di HP, PC, dan web.",
+      "komponen": {
+        "frontend": "Unity Editor",
+        "backend": "C# scripting",
+        "database": "Tidak ada",
+        "hosting": "itch.io atau toko aplikasi"
+      },
+      "jenis_didukung": [
+        "game"
+      ],
+      "bahasa": [
+        "csharp"
+      ],
+      "platform": [
+        "android",
+        "ios",
+        "web",
+        "desktop"
+      ],
+      "tipe_db": "tidak_ada",
+      "cross_platform": true,
+      "realtime_bawaan": false,
+      "auth_bawaan": false,
+      "offline_support": true,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 3,
+      "performa": 4,
+      "skalabilitas": 4,
+      "alasan": "Aset store dan tutorial sangat banyak; editornya berat dan butuh waktu adaptasi.",
+      "survei": [
+        {
+          "kategori": "Languages",
+          "nama": "C#"
+        }
+      ],
+      "proksi": true,
+      "penyesuaian_learning_curve": {
+        "nilai": -1,
+        "alasan": "Proksi C# didominasi developer enterprise; Unity menyediakan jalur belajar pemula (Unity Learn) dan editor visual."
+      },
+      "ikon": [
+        "unity",
+        "csharp"
+      ],
+      "komunitas": 4,
+      "kepuasan": 4,
+      "learning_curve": 4,
+      "skor_survei": {
+        "rata_usage": 5.0,
+        "rata_admired": 4.0,
+        "rata_learner": 1.0,
+        "learning_curve_dasar": 5
+      },
+      "sumber": {
+        "komunitas": "survei (proksi bahasa)",
+        "kepuasan": "survei (proksi bahasa)",
+        "learning_curve": "survei + penyesuaian tim",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "godot",
+      "nama": "Godot (GDScript)",
+      "deskripsi": "Game engine open source yang ringan, kuat untuk game 2D.",
+      "komponen": {
+        "frontend": "Godot Editor",
+        "backend": "GDScript",
+        "database": "Tidak ada",
+        "hosting": "itch.io"
+      },
+      "jenis_didukung": [
+        "game"
+      ],
+      "bahasa": [
+        "gdscript"
+      ],
+      "platform": [
+        "android",
+        "ios",
+        "web",
+        "desktop"
+      ],
+      "tipe_db": "tidak_ada",
+      "cross_platform": true,
+      "realtime_bawaan": false,
+      "auth_bawaan": false,
+      "offline_support": true,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 4,
+      "performa": 3,
+      "skalabilitas": 3,
+      "alasan": "Ukuran kecil dan cepat dibuka; GDScript mirip Python sehingga mudah dipelajari.",
+      "survei": [
+        {
+          "kategori": "Languages",
+          "nama": "GDScript"
+        }
+      ],
+      "proksi": true,
+      "ikon": [
+        "godot"
+      ],
+      "komunitas": 3,
+      "kepuasan": 5,
+      "learning_curve": 1,
+      "skor_survei": {
+        "rata_usage": 3.0,
+        "rata_admired": 5.0,
+        "rata_learner": 5.0,
+        "learning_curve_dasar": 1
+      },
+      "sumber": {
+        "komunitas": "survei (proksi bahasa)",
+        "kepuasan": "survei (proksi bahasa)",
+        "learning_curve": "survei",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "phaser",
+      "nama": "Phaser (JavaScript)",
+      "deskripsi": "Framework game 2D berbasis browser, dimainkan langsung lewat link.",
+      "komponen": {
+        "frontend": "Phaser",
+        "backend": "Tidak ada",
+        "database": "Tidak ada",
+        "hosting": "GitHub Pages atau itch.io"
+      },
+      "jenis_didukung": [
+        "game"
+      ],
+      "bahasa": [
+        "javascript"
+      ],
+      "platform": [
+        "web"
+      ],
+      "tipe_db": "tidak_ada",
+      "cross_platform": true,
+      "realtime_bawaan": false,
+      "auth_bawaan": false,
+      "offline_support": false,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 4,
+      "performa": 3,
+      "skalabilitas": 3,
+      "alasan": "Tidak perlu instal engine; cocok untuk game 2D sederhana dan game jam.",
+      "survei": [
+        {
+          "kategori": "Languages",
+          "nama": "JavaScript"
+        }
+      ],
+      "proksi": true,
+      "ikon": [
+        "phaser",
+        "javascript"
+      ],
+      "komunitas": 4,
+      "kepuasan": 3,
+      "learning_curve": 3,
+      "skor_survei": {
+        "rata_usage": 5.0,
+        "rata_admired": 3.0,
+        "rata_learner": 2.0,
+        "learning_curve_dasar": 4
+      },
+      "sumber": {
+        "komunitas": "survei (proksi bahasa)",
+        "kepuasan": "survei (proksi bahasa)",
+        "learning_curve": "survei + penyesuaian tim",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      },
+      "penyesuaian_learning_curve": {
+        "nilai": -1,
+        "alasan": "Proksi JavaScript mencakup semua developer web; Phaser sendiri hanya butuh JavaScript dasar dan banyak contoh siap pakai."
+      }
+    },
+    {
+      "id": "electron-react",
+      "nama": "Electron + React",
+      "deskripsi": "Aplikasi desktop dari teknologi web untuk Windows, macOS, dan Linux.",
+      "komponen": {
+        "frontend": "React",
+        "backend": "Electron (Node.js)",
+        "database": "SQLite lokal",
+        "hosting": "Tidak perlu"
+      },
+      "jenis_didukung": [
+        "desktop"
+      ],
+      "bahasa": [
+        "javascript"
+      ],
+      "platform": [
+        "desktop"
+      ],
+      "tipe_db": "relasional",
+      "cross_platform": true,
+      "realtime_bawaan": false,
+      "auth_bawaan": false,
+      "offline_support": true,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 4,
+      "performa": 2,
+      "skalabilitas": 3,
+      "alasan": "Skill web langsung terpakai; ukuran aplikasi besar dan boros memori.",
+      "survei": [
+        {
+          "kategori": "Languages",
+          "nama": "JavaScript"
+        },
+        {
+          "kategori": "WebFramework",
+          "nama": "React"
+        }
+      ],
+      "proksi": true,
+      "ikon": [
+        "electron",
+        "react"
+      ],
+      "komunitas": 4,
+      "kepuasan": 3,
+      "learning_curve": 3,
+      "skor_survei": {
+        "rata_usage": 5.0,
+        "rata_admired": 3.0,
+        "rata_learner": 2.5,
+        "learning_curve_dasar": 3
+      },
+      "sumber": {
+        "komunitas": "survei (proksi bahasa)",
+        "kepuasan": "survei (proksi bahasa)",
+        "learning_curve": "survei",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "tauri-svelte",
+      "nama": "Tauri + Svelte",
+      "deskripsi": "Aplikasi desktop ringan dengan UI web dan backend Rust.",
+      "komponen": {
+        "frontend": "Svelte",
+        "backend": "Tauri (Rust)",
+        "database": "SQLite lokal",
+        "hosting": "Tidak perlu"
+      },
+      "jenis_didukung": [
+        "desktop"
+      ],
+      "bahasa": [
+        "javascript",
+        "rust"
+      ],
+      "platform": [
+        "desktop"
+      ],
+      "tipe_db": "relasional",
+      "cross_platform": true,
+      "realtime_bawaan": false,
+      "auth_bawaan": false,
+      "offline_support": true,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 3,
+      "performa": 5,
+      "skalabilitas": 3,
+      "alasan": "Ukuran aplikasi jauh lebih kecil dari Electron; bagian backend perlu Rust.",
+      "survei": [
+        {
+          "kategori": "Languages",
+          "nama": "Rust"
+        },
+        {
+          "kategori": "WebFramework",
+          "nama": "Svelte"
+        }
+      ],
+      "proksi": true,
+      "penyesuaian_learning_curve": {
+        "nilai": 1,
+        "alasan": "Bagian backend memakai Rust, yang dikenal sulit dipelajari (ownership dan borrow checker)."
+      },
+      "ikon": [
+        "tauri",
+        "svelte"
+      ],
+      "komunitas": 4,
+      "kepuasan": 5,
+      "learning_curve": 3,
+      "skor_survei": {
+        "rata_usage": 3.5,
+        "rata_admired": 5.0,
+        "rata_learner": 4.0,
+        "learning_curve_dasar": 2
+      },
+      "sumber": {
+        "komunitas": "survei (proksi bahasa)",
+        "kepuasan": "survei (proksi bahasa)",
+        "learning_curve": "survei + penyesuaian tim",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    },
+    {
+      "id": "python-pyside6",
+      "nama": "Python + PySide6 (Qt)",
+      "deskripsi": "Aplikasi desktop native dengan Python memakai toolkit Qt.",
+      "komponen": {
+        "frontend": "Qt (PySide6)",
+        "backend": "Python",
+        "database": "SQLite lokal",
+        "hosting": "Tidak perlu"
+      },
+      "jenis_didukung": [
+        "desktop"
+      ],
+      "bahasa": [
+        "python"
+      ],
+      "platform": [
+        "desktop"
+      ],
+      "tipe_db": "relasional",
+      "cross_platform": true,
+      "realtime_bawaan": false,
+      "auth_bawaan": false,
+      "offline_support": true,
+      "free_tier": true,
+      "biaya_min_bulan": 0,
+      "dev_speed": 4,
+      "performa": 3,
+      "skalabilitas": 3,
+      "alasan": "Widget Qt lengkap dan tampilan native; packaging menjadi file instalasi butuh langkah tambahan.",
+      "survei": [
+        {
+          "kategori": "Languages",
+          "nama": "Python"
+        }
+      ],
+      "proksi": true,
+      "ikon": [
+        "qt",
+        "python"
+      ],
+      "komunitas": 4,
+      "kepuasan": 4,
+      "learning_curve": 3,
+      "skor_survei": {
+        "rata_usage": 5.0,
+        "rata_admired": 4.0,
+        "rata_learner": 3.0,
+        "learning_curve_dasar": 3
+      },
+      "sumber": {
+        "komunitas": "survei (proksi bahasa)",
+        "kepuasan": "survei (proksi bahasa)",
+        "learning_curve": "survei",
+        "dev_speed": "penilaian tim",
+        "performa": "penilaian tim",
+        "skalabilitas": "penilaian tim",
+        "fitur_dan_biaya": "dokumentasi resmi"
+      }
+    }
+  ]
+}
