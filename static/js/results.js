@@ -28,18 +28,17 @@
     return opt ? opt.label : null;
   }
 
+  const TEAM = { "1": "working alone", "2-3": "team of 2 to 3", "4+": "team of 4 or more" };
+
   function summary() {
     const parts = [];
-    const add = (id, prefix) => {
-      const label = optionLabel(id);
-      if (label) parts.push((prefix || "") + (parts.length || prefix ? lcFirst(label) : label));
-    };
-    add("jenis_proyek");
-    add("platform_mobile");
-    add("ukuran_tim", "dikerjakan ");
-    add("deadline", "deadline ");
-    add("skala");
-    add("budget_hosting", "hosting ");
+    const add = (text) => { if (text) parts.push(text); };
+    add(optionLabel("jenis_proyek"));
+    add(optionLabel("platform_mobile"));
+    add(TEAM[answers.ukuran_tim]);
+    if (optionLabel("deadline")) add("deadline " + lcFirst(optionLabel("deadline")));
+    if (optionLabel("skala")) add(lcFirst(optionLabel("skala")));
+    if (optionLabel("budget_hosting")) add("hosting budget " + lcFirst(optionLabel("budget_hosting")));
     return ucFirst(parts.join(", ")) + ".";
   }
 
@@ -59,15 +58,19 @@
     const base = pct(skor.utility);
     const bonus = total - base;
     return el("div", { class: "detail-block" },
-      el("h3", { text: "Rincian skor" }),
-      el("div", { class: "rincian" }, skor.rincian.map((r) => el("div", { class: "rincian-row" },
+      el("h3", { text: "Score breakdown" }),
+      el("p", { class: "rincian-intro small muted", text: "Value: how well this stack does on each point. Weight: how much that point counts, taken from your priority sliders (a 5 counts five times as much as a 1). All weights add up to 100%." }),
+      el("div", { class: "rincian" },
+        el("div", { class: "rincian-row rincian-head", "aria-hidden": "true" },
+          el("span", {}), el("span", {}), el("span", { class: "num", text: "Value" }), el("span", { class: "num", text: "Weight" })),
+        skor.rincian.map((r) => el("div", { class: "rincian-row" },
         el("span", { text: r.label }),
         el("span", { class: "bar", "aria-hidden": "true" }, el("span", { style: `width:${pct(r.nilai)}%` })),
-        el("span", { class: "num", text: `${pct(r.nilai)}%` }),
-        el("span", { class: "num muted", text: `bobot ${pct(r.bobot)}%` })))),
+        el("span", { class: "num", "aria-label": `value ${pct(r.nilai)}%`, text: `${pct(r.nilai)}%` }),
+        el("span", { class: "num muted", "aria-label": `weight ${pct(r.bobot)}%`, text: `${pct(r.bobot)}%` })))),
       el("p", { class: "rincian-total", text: bonus > 0
-        ? `Skor ${total}: nilai dasar ${base} ditambah bonus ${bonus} dari aturan pilihan yang terpenuhi.`
-        : `Skor ${total} berasal dari nilai dasar. Tidak ada bonus aturan pilihan.` }));
+        ? `Score ${total}: a base of ${base} (each value times its weight, added up) plus a ${bonus} bonus for optional rules this stack meets.`
+        : `Score ${total}: each value times its weight, added up. No optional rule bonus.` }));
   }
 
   function critiqueButtons(stack) {
@@ -86,7 +89,7 @@
         },
       }));
     return el("div", { class: "critique", role: "group", "aria-labelledby": `cr-${stack.id}` },
-      el("h3", { id: `cr-${stack.id}`, text: `Cari alternatif dari ${stack.nama} yang` }),
+      el("h3", { id: `cr-${stack.id}`, text: `Find an alternative to ${stack.nama}` }),
       el("div", { class: "critique-buttons" }, buttons));
   }
 
@@ -94,14 +97,14 @@
     const s = item.stack;
     const p = item.penjelasan;
     const right = [
-      el("div", { class: "detail-block" }, el("h3", { text: "Kenapa stack ini" }), reasons(p.alasan)),
+      el("div", { class: "detail-block" }, el("h3", { text: "Why this stack" }), reasons(p.alasan)),
     ];
     if (p.catatan.length) {
-      right.push(el("div", { class: "detail-block" }, el("h3", { text: "Perlu diperhatikan" }),
+      right.push(el("div", { class: "detail-block" }, el("h3", { text: "Worth noting" }),
         el("ul", { class: "alasan perhatian" }, p.catatan.map((c) => el("li", {}, icon("x"), el("span", { text: c }))))));
     }
-    right.push(el("div", { class: "detail-block biaya" }, el("h3", { text: "Biaya hosting" }),
-      el("p", {}, `${rupiah(s.biaya_min_bulan)} per bulan untuk demo, ${rupiah(s.biaya_produk_bulan)} per bulan untuk produk nyata.`),
+    right.push(el("div", { class: "detail-block biaya" }, el("h3", { text: "Hosting cost" }),
+      el("p", {}, `${rupiah(s.biaya_min_bulan)} per month for a demo, ${rupiah(s.biaya_produk_bulan)} per month for a real product.`),
       s.catatan_biaya ? el("p", { class: "small muted", text: s.catatan_biaya }) : null));
 
     return el("div", {},
@@ -116,10 +119,10 @@
     return el("section", { class: "panel top-pick" + (isNew ? " baru" : ""), "aria-labelledby": "top-name" },
       el("div", { class: "head" },
         el("div", {},
-          el("p", { class: "peringkat-label" }, logos(s.ikon), "Pilihan utama"),
+          el("p", { class: "peringkat-label" }, logos(s.ikon), "Top pick"),
           el("h2", { id: "top-name" }, s.nama),
           el("p", { class: "deskripsi", text: s.deskripsi })),
-        el("p", { class: "skor-besar" }, el("span", { text: "Skor" }), el("strong", { text: String(pct(item.skor.total)) }))),
+        el("p", { class: "skor-besar" }, el("span", { text: "Score" }), el("strong", { text: String(pct(item.skor.total)) }))),
       detail(item, true));
   }
 
@@ -140,7 +143,7 @@
     el("span", {}, el("span", { class: "row-name", text: s.nama }),
       el("span", { class: "row-sub", text: item.penjelasan.keunggulan[0] || s.deskripsi })),
     logos(s.ikon),
-    el("span", { class: "row-score" }, el("span", { class: "sr-only", text: "skor " }), String(pct(item.skor.total))),
+    el("span", { class: "row-score" }, el("span", { class: "sr-only", text: "score " }), String(pct(item.skor.total))),
     icon("chevron-down"));
     return el("li", { class: isNew ? "baru" : null }, toggle, panel);
   }
@@ -151,8 +154,8 @@
     const chips = [];
     critiques.forEach((c, i) => {
       chips.push(el("span", { class: "chip" },
-        `${knowledge.critiques[c.jenis] || c.jenis}, dibanding ${stackName(c.acuan)}`,
-        el("button", { type: "button", "aria-label": "Hapus permintaan ini", onclick: () => {
+        `${knowledge.critiques[c.jenis] || c.jenis}, compared with ${stackName(c.acuan)}`,
+        el("button", { type: "button", "aria-label": "Remove this request", onclick: () => {
           critiques = critiques.filter((_, j) => j !== i);
           dropCritiqueRelaxations();
           save();
@@ -161,9 +164,9 @@
     });
     relaxed.forEach((id) => {
       const rule = knowledge.rules.filter.find((r) => r.id === id);
-      const label = rule ? rule.label_longgar : `Longgarkan permintaan ${id.slice(1)}`;
+      const label = rule ? rule.label_longgar : `Relax request ${id.slice(1)}`;
       chips.push(el("span", { class: "chip" }, label,
-        el("button", { type: "button", "aria-label": "Kembalikan kebutuhan ini", onclick: () => {
+        el("button", { type: "button", "aria-label": "Restore this requirement", onclick: () => {
           relaxed = relaxed.filter((x) => x !== id);
           save();
           load(true);
@@ -171,7 +174,7 @@
     });
     if (!chips.length && !requestError) return null;
     return el("div", { class: "permintaan" },
-      chips.length ? el("span", { class: "muted", text: "Permintaanmu:" }) : null,
+      chips.length ? el("span", { class: "muted", text: "Your requests:" }) : null,
       chips,
       requestError ? el("p", { class: "error-text", role: "alert", style: "flex-basis:100%", text: requestError }) : null);
   }
@@ -179,18 +182,18 @@
   function relaxation(data) {
     const options = data.relaxation || [];
     return el("section", { class: "relax", "aria-labelledby": "relax-title" },
-      el("h2", { id: "relax-title", text: "Belum ada stack yang memenuhi semua kebutuhanmu" }),
+      el("h2", { id: "relax-title", text: "No stack meets all your needs yet" }),
       el("p", { text: options.length
-        ? "Longgarkan salah satu kebutuhan di bawah untuk melihat pilihan."
-        : "Tidak ada kebutuhan yang bisa dilonggarkan untuk jawaban ini. Ubah jawaban untuk melihat pilihan lain." }),
+        ? "Relax one of the needs below to see options."
+        : "None of these needs can be relaxed. Edit your answers to see other options." }),
       options.length ? el("ul", { class: "relax-list" }, options.map((o) => el("li", {},
-        el("button", { type: "button", class: "btn btn-sec", text: o.rule.map((r, i) => (i ? lcFirst(r.label) : r.label)).join(" dan "), onclick: () => {
+        el("button", { type: "button", class: "btn btn-sec", text: o.rule.map((r, i) => (i ? lcFirst(r.label) : r.label)).join(" and "), onclick: () => {
           relaxed = relaxed.concat(o.rule.map((r) => r.id).filter((id) => !relaxed.includes(id)));
           save();
           load(true);
         } }),
-        el("span", { class: "small muted", text: `Memunculkan ${o.jumlah_stack} stack${o.jumlah_stack > o.contoh.length ? ", antara lain" : ""}: ${o.contoh.join(", ")}` })))) : null,
-      el("p", { style: "margin-top:28px" }, el("a", { href: "/wizard", text: "Ubah jawaban" })));
+        el("span", { class: "small muted", text: `Shows ${o.jumlah_stack} ${o.jumlah_stack === 1 ? "stack" : "stacks"}${o.jumlah_stack > o.contoh.length ? ", including" : ""}: ${o.contoh.join(", ")}` })))) : null,
+      el("p", { style: "margin-top:28px" }, el("a", { href: "/wizard", text: "Edit answers" })));
   }
 
   function render(data, moveFocus) {
@@ -198,17 +201,17 @@
     const isNew = (id) => previousIds !== null && !previousIds.includes(id);
 
     const status = data.hasil.length
-      ? `${data.jumlah_kandidat} stack memenuhi semua aturan wajib.` + (data.jumlah_kandidat > data.hasil.length ? ` Ini ${data.hasil.length} yang paling cocok.` : "")
-      : "Tidak ada stack yang memenuhi semua aturan wajib.";
+      ? `${data.jumlah_kandidat} ${data.jumlah_kandidat === 1 ? "stack meets" : "stacks meet"} every required rule.` + (data.jumlah_kandidat > data.hasil.length ? ` Here are the ${data.hasil.length} best fits.` : "")
+      : "No stack meets every required rule.";
     const statusLine = el("p", { class: "status-line", id: "status", tabindex: "-1", text: status });
 
     const parts = [
       el("div", { class: "results-head" },
         el("div", {},
-          el("h1", { text: "Stack untuk proyekmu" }),
+          el("h1", { text: "Stacks for your project" }),
           el("p", { class: "ringkasan", text: summary() }),
           statusLine),
-        el("a", { class: "btn btn-sec", href: "/wizard" }, icon("rotate-ccw"), "Ubah jawaban")),
+        el("a", { class: "btn btn-sec", href: "/wizard" }, icon("rotate-ccw"), "Edit answers")),
     ];
     if (data.peringatan.length) {
       parts.push(el("div", { class: "notes-stack" }, data.peringatan.map((w) => el("div", { class: "catatan" },
@@ -223,7 +226,7 @@
       parts.push(topPick(first, isNew(first.stack.id)));
       if (rest.length) {
         parts.push(el("section", { style: "margin-top:40px", "aria-labelledby": "others-title" },
-          el("h2", { id: "others-title", style: "font-size:var(--fs-3)", text: "Pilihan lain" }),
+          el("h2", { id: "others-title", style: "font-size:var(--fs-3)", text: "Other options" }),
           el("ol", { class: "others" }, rest.map((item) => otherRow(item, isNew(item.stack.id))))));
       }
     }
@@ -246,22 +249,22 @@
           critiques = critiques.slice(0, -1);
           dropCritiqueRelaxations();
           save();
-          requestError = `Permintaan terakhir tidak bisa dipakai. ${detail}`.trim();
+          requestError = `Your last request could not be applied. ${detail}`.trim();
           return api("/api/recommend", { jawaban: answers, critiques, dilonggarkan: relaxed })
             .then((data) => render(data, moveFocus));
         }
         root.replaceChildren(el("div", { class: "empty" },
-          el("h1", { text: "Jawabanmu perlu dilengkapi" }),
+          el("h1", { text: "Some answers are missing" }),
           el("p", { text: detail || error.message }),
-          el("a", { class: "btn", href: "/wizard", text: "Ubah jawaban" })));
+          el("a", { class: "btn", href: "/wizard", text: "Edit answers" })));
       });
   }
 
   if (!answers) {
     root.replaceChildren(el("div", { class: "empty" },
-      el("h1", { text: "Ceritakan proyekmu dulu" }),
-      el("p", { text: "Jawab beberapa pertanyaan singkat, lalu TechSage menampilkan stack yang cocok di halaman ini." }),
-      el("a", { class: "btn", href: "/wizard", text: "Cari stack saya" })));
+      el("h1", { text: "Tell us about your project first" }),
+      el("p", { text: "Answer a few short questions and TechSage shows the stacks that fit on this page." }),
+      el("a", { class: "btn", href: "/wizard", text: "Find my stack" })));
     return;
   }
 
@@ -273,7 +276,7 @@
     })
     .catch(() => {
       root.replaceChildren(el("div", { class: "empty" },
-        el("h1", { text: "Hasil belum bisa dimuat" }),
-        el("p", { text: "Server tidak merespons. Muat ulang halaman ini." })));
+        el("h1", { text: "Results could not load" }),
+        el("p", { text: "The server did not respond. Reload this page." })));
     });
 })();

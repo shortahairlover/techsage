@@ -26,11 +26,11 @@
       target.replaceChildren(
         el("h2", { class: "contoh-nama", style: "font-size:var(--fs-3)" }, logos(top.stack.ikon), top.stack.nama),
         diagram(top.stack.komponen, { animate: true }),
-        el("h3", { class: "sr-only", text: "Alasan" }),
+        el("h3", { class: "sr-only", text: "Reasons" }),
         reasons(soft.length ? soft : top.penjelasan.alasan, 3),
       );
     })
     .catch(() => {
-      target.replaceChildren(el("p", { class: "muted small", text: "Contoh belum bisa dimuat. Mulai dengan jawabanmu sendiri lewat tombol Cari stack saya." }));
+      target.replaceChildren(el("p", { class: "muted small", text: "The example could not load. Start with your own answers using Find my stack." }));
     });
 })();

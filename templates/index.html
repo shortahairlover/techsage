@@ -1,40 +1,40 @@
 {% extends "base.html" %}
-{% block title %}Rekomendasi tech stack untuk proyekmu{% endblock %}
+{% block title %}Find the right tech stack for your project{% endblock %}
 {% block page %}home{% endblock %}
 {% block content %}
 <div class="wrap">
   <section class="hero" aria-labelledby="hero-title">
     <div>
-      <h1 id="hero-title">Stack apa yang cocok untuk proyekmu?</h1>
-      <p class="hero-lead">Jawab beberapa pertanyaan singkat. TechSage memilih kombinasi frontend, backend, database, dan hosting yang realistis untuk kondisimu, lengkap dengan alasannya.</p>
+      <h1 id="hero-title">Which stack fits your project?</h1>
+      <p class="hero-lead">Answer a few short questions. TechSage picks a realistic mix of frontend, backend, database, and hosting for your situation, and tells you why.</p>
       <div class="hero-actions">
-        <a class="btn" href="{{ url_for('wizard') }}">Cari stack saya</a>
-        <a href="{{ url_for('knowledge_page') }}">Lihat aturan yang dipakai</a>
+        <a class="btn" href="{{ url_for('wizard') }}">Find my stack</a>
+        <a href="{{ url_for('knowledge_page') }}">See the rules it uses</a>
       </div>
     </div>
     <div class="panel contoh" id="contoh" aria-live="polite">
-      <p class="contoh-kasus small muted">Contoh: aplikasi web, sudah bisa PHP, dikerjakan sendiri, deadline 2 minggu, hosting gratis</p>
-      <div id="contoh-isi"><p class="muted small">Menghitung contoh rekomendasi...</p></div>
+      <p class="contoh-kasus small muted">Example: web app, knows PHP, working alone, 2-week deadline, free hosting</p>
+      <div id="contoh-isi"><p class="muted small">Working out an example recommendation...</p></div>
     </div>
   </section>
 
   <section class="langkah" aria-labelledby="langkah-title">
-    <h2 id="langkah-title" class="sr-only">Cara kerjanya</h2>
+    <h2 id="langkah-title" class="sr-only">How it works</h2>
     <ol>
       <li>
-        <h3>Ceritakan proyekmu</h3>
-        <p>Jenis proyek, bahasa yang kamu kuasai, deadline, kebutuhan fitur, dan budget hosting.</p>
+        <h3>Describe your project</h3>
+        <p>Project type, languages you know, deadline, features you need, and hosting budget.</p>
       </li>
       <li>
-        <h3>Sistem menyaring dengan {{ jumlah_aturan }} aturan</h3>
-        <p>Stack yang melanggar aturan wajib dibuang. Sisanya diurutkan sesuai prioritasmu.</p>
+        <h3>{{ jumlah_aturan }} rules filter the options</h3>
+        <p>Stacks that break a required rule are dropped. The rest are ranked by your priorities.</p>
       </li>
       <li>
-        <h3>Pilih, atau minta alternatif</h3>
-        <p>Setiap hasil punya alasan. Minta yang lebih mudah, lebih murah, atau lebih cepat dikerjakan.</p>
+        <h3>Pick one, or ask for alternatives</h3>
+        <p>Every result comes with reasons. Ask for something easier, cheaper, or faster to build.</p>
       </li>
     </ol>
-    <p class="data-note small muted">Berisi {{ jumlah_stack }} stack. Nilai komunitas, kepuasan, dan kurva belajar diambil dari {{ survei.sumber or "Stack Overflow Developer Survey" }}{% if survei.total_responden %} ({{ survei.total_responden | ribuan }} responden){% endif %}. Biaya hosting diambil dari halaman harga resmi tiap layanan.</p>
+    <p class="data-note small muted">Covers {{ jumlah_stack }} stacks. Community, satisfaction, and learning curve scores come from the {{ survei.sumber or "Stack Overflow Developer Survey" }}{% if survei.total_responden %} ({{ survei.total_responden | ribuan }} respondents){% endif %}. Hosting costs come from each service's official pricing page.</p>
   </section>
 </div>
 {% endblock %}

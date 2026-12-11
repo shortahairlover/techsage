@@ -1,18 +1,18 @@
 {% extends "base.html" %}
-{% block title %}Basis pengetahuan{% endblock %}
+{% block title %}Knowledge base{% endblock %}
 {% block page %}knowledge{% endblock %}
 {% block content %}
 <div class="wrap">
   <div class="kb-head">
-    <h1>Basis pengetahuan</h1>
-    <p>Semua aturan dan data yang dipakai TechSage untuk memilih stack. Tidak ada model yang dilatih; setiap rekomendasi bisa ditelusuri ke aturan di halaman ini.</p>
+    <h1>Knowledge base</h1>
+    <p>Every rule and data point TechSage uses to pick a stack. No model is trained; every recommendation can be traced back to the rules on this page.</p>
   </div>
-  <div class="tabs" role="tablist" aria-label="Bagian basis pengetahuan">
-    <button type="button" role="tab" id="tab-aturan" aria-controls="panel-aturan" aria-selected="true">Aturan</button>
-    <button type="button" role="tab" id="tab-katalog" aria-controls="panel-katalog" aria-selected="false" tabindex="-1">Katalog stack</button>
-    <button type="button" role="tab" id="tab-sumber" aria-controls="panel-sumber" aria-selected="false" tabindex="-1">Sumber data</button>
+  <div class="tabs" role="tablist" aria-label="Knowledge base sections">
+    <button type="button" role="tab" id="tab-aturan" aria-controls="panel-aturan" aria-selected="true">Rules</button>
+    <button type="button" role="tab" id="tab-katalog" aria-controls="panel-katalog" aria-selected="false" tabindex="-1">Stack catalog</button>
+    <button type="button" role="tab" id="tab-sumber" aria-controls="panel-sumber" aria-selected="false" tabindex="-1">Data sources</button>
   </div>
-  <div role="tabpanel" id="panel-aturan" aria-labelledby="tab-aturan" tabindex="0"><p class="muted">Memuat aturan...</p></div>
+  <div role="tabpanel" id="panel-aturan" aria-labelledby="tab-aturan" tabindex="0"><p class="muted">Loading rules...</p></div>
   <div role="tabpanel" id="panel-katalog" aria-labelledby="tab-katalog" tabindex="0" hidden></div>
   <div role="tabpanel" id="panel-sumber" aria-labelledby="tab-sumber" tabindex="0" hidden></div>
 </div>

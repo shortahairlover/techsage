@@ -45,13 +45,13 @@
   }
 
   function isEmptyLayer(value) {
-    return !value || /^(tidak ada|tidak perlu)$/i.test(value.trim());
+    return !value || /^(none|not needed)$/i.test(value.trim());
   }
 
   /* Four stacked slabs, Frontend on top. With animate, they are drawn bottom up. */
   function diagram(komponen, options) {
     const opts = options || {};
-    const list = el("ul", { class: "diagram" + (opts.animate ? " gambar" : ""), "aria-label": "Lapisan stack" });
+    const list = el("ul", { class: "diagram" + (opts.animate ? " gambar" : ""), "aria-label": "Stack layers" });
     LAYERS.forEach(([key, label], index) => {
       const value = (komponen || {})[key];
       const svg = document.createElementNS(SVG_NS, "svg");
@@ -66,13 +66,13 @@
       },
       svg,
       el("span", { class: "slab-layer", text: label }),
-      el("span", { class: "slab-value" + (isEmptyLayer(value) ? " kosong" : ""), text: value || "Tidak ada" })));
+      el("span", { class: "slab-value" + (isEmptyLayer(value) ? " kosong" : ""), text: value || "None" })));
     });
     return list;
   }
 
   function rupiah(n) {
-    return "Rp" + Number(n || 0).toLocaleString("id-ID");
+    return "Rp" + Number(n || 0).toLocaleString("en-US");
   }
 
   async function api(path, body) {
@@ -83,7 +83,7 @@
     let data = null;
     try { data = await response.json(); } catch (e) { data = null; }
     if (!response.ok) {
-      const error = new Error((data && data.error) || "Server tidak merespons dengan benar.");
+      const error = new Error((data && data.error) || "The server did not respond as expected.");
       error.detail = (data && data.detail) || [];
       throw error;
     }

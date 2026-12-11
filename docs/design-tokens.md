@@ -234,12 +234,13 @@ Penomoran 1 sampai 5 dipakai karena hasil memang berurutan (peringkat).
 
 ## 5. Copy
 
-- Bahasa Indonesia, kalimat aktif, sentence case, tanpa emoji dan tanpa em dash.
-- Satu nama untuk satu aksi di seluruh alur: tombol **"Cari stack saya"** menghasilkan judul **"Stack untuk proyekmu"**.
-- Tombol critique menyebut hasilnya: "Cari yang lebih mudah dipelajari", bukan "Kritik".
-- Error menjelaskan yang terjadi dan cara memperbaikinya: "Pilih salah satu jawaban untuk lanjut."
+- Antarmuka berbahasa Inggris (diputuskan setelah wireframe dibuat; teks Indonesia di wireframe bagian 4 hanya draf). Kalimat aktif, sentence case, tanpa emoji dan tanpa em dash.
+- Satu nama untuk satu aksi di seluruh alur: tombol **"Find my stack"** menghasilkan judul **"Stacks for your project"**.
+- Tombol critique menyebut hasilnya: "Cheaper", "Easier to learn", bukan "Critique".
+- Error menjelaskan yang terjadi dan cara memperbaikinya: "Choose an answer to continue."
 - Kosong adalah ajakan bertindak, lihat 4.4.
-- Istilah teknis kuliah (MAUT, constraint) hanya muncul di halaman Basis pengetahuan; halaman lain memakai bahasa pengguna ("skor", "aturan").
+- Istilah teknis (MAUT, constraint) hanya muncul di halaman Knowledge base; halaman lain memakai bahasa pengguna ("score", "rules").
+- Biaya tetap dalam Rupiah karena audiensnya mahasiswa Indonesia, ditulis dengan format Inggris (Rp25,000).
 
 ## 6. Kualitas dasar
 

@@ -4,22 +4,22 @@
   const { el, api, store } = window.TS;
 
   const SHORT = {
-    jenis_proyek: "Proyek",
+    jenis_proyek: "Project",
     platform_mobile: "Platform",
-    bahasa_dikuasai: "Bahasa",
-    ukuran_tim: "Tim",
+    bahasa_dikuasai: "Languages",
+    ukuran_tim: "Team",
     deadline: "Deadline",
-    skala: "Tujuan",
+    skala: "Purpose",
     butuh_realtime: "Realtime",
     butuh_auth: "Login",
     tipe_data: "Data",
     butuh_offline: "Offline",
     budget_hosting: "Hosting",
-    prioritas: "Prioritas",
+    prioritas: "Priorities",
   };
   const BOOL_OPTIONS = [
-    { nilai: true, label: "Ya" },
-    { nilai: false, label: "Tidak" },
+    { nilai: true, label: "Yes" },
+    { nilai: false, label: "No" },
   ];
 
   const form = document.getElementById("wizard-form");
@@ -74,17 +74,17 @@
   }
 
   function optionLabel(q, value) {
-    if (q.tipe === "boolean") return value ? "Ya" : "Tidak";
+    if (q.tipe === "boolean") return value ? "Yes" : "No";
     const opt = (q.opsi || []).find((o) => o.nilai === value);
     return opt ? opt.label : String(value);
   }
 
   function answerText(q) {
     const v = answers[q.id];
-    if (q.tipe === "multi") return v.length ? v.map((x) => optionLabel(q, x)).join(", ") : "Belum ada";
+    if (q.tipe === "multi") return v.length ? v.map((x) => optionLabel(q, x)).join(", ") : "None yet";
     if (q.tipe === "sliders") {
       const top = q.dimensi.filter((d) => (v[d.nilai] || d.default) >= 4).map((d) => d.label);
-      return top.length ? "Utamakan " + top.join(", ").toLowerCase() : "Seimbang";
+      return top.length ? "Focus on " + top.join(", ").toLowerCase() : "Balanced";
     }
     return optionLabel(q, v);
   }
@@ -94,7 +94,7 @@
   function renderNotes() {
     const answered = visibleQuestions().filter((q) => q.id in answers);
     if (!answered.length) {
-      notesAnswers.replaceChildren(el("p", { class: "kosong", text: "Jawabanmu dan aturan yang aktif akan muncul di sini." }));
+      notesAnswers.replaceChildren(el("p", { class: "kosong", text: "Your answers and the rules they switch on appear here." }));
     } else {
       notesAnswers.replaceChildren(el("dl", {}, answered.map((q) => [
         el("dt", { text: SHORT[q.id] || q.id }),
@@ -109,18 +109,18 @@
       const li = el("li", {},
         el("span", { class: "rid", text: r.id }),
         el("span", { text: r.nama }),
-        el("span", { class: "rjenis", text: r.kekuatan === "hard" ? "wajib" : "pilihan" }));
+        el("span", { class: "rjenis", text: r.kekuatan === "hard" ? "required" : "optional" }));
       if (!shownRules.has(r.id)) { li.classList.add("baru"); }
       fresh.add(r.id);
       return li;
     });
     shownRules = fresh;
-    notesCount.textContent = active.length ? `(${active.length} aturan aktif)` : "";
+    notesCount.textContent = active.length ? `(${active.length} active rules)` : "";
 
     const parts = [];
-    if (active.length) parts.push(el("h3", { text: "Aturan aktif" }), el("ul", { class: "rule-list" }, items));
+    if (active.length) parts.push(el("h3", { text: "Active rules" }), el("ul", { class: "rule-list" }, items));
     if (warnings.length) {
-      parts.push(el("h3", { text: "Perlu diperhatikan" }),
+      parts.push(el("h3", { text: "Worth noting" }),
         el("ul", { class: "rule-list" }, warnings.map((w) => el("li", {},
           el("span", { class: "rid", text: w.id }),
           el("span", { text: w.nama }),
@@ -165,18 +165,18 @@
     const current = Object.assign({}, ...q.dimensi.map((d) => ({ [d.nilai]: d.default })), answers[q.id] || {});
     answers[q.id] = current;
     return el("div", { class: "sliders" },
-      el("p", { class: "slider-scale", "aria-hidden": "true", text: "1 tidak penting, 5 sangat penting" }),
+      el("p", { class: "slider-scale", "aria-hidden": "true", text: "1 not important, 5 very important" }),
       q.dimensi.map((d) => {
         const id = "s-" + d.nilai;
         const out = el("output", { for: id, text: String(current[d.nilai]) });
         const input = el("input", {
           type: "range", id, min: q.min, max: q.max, step: 1, value: current[d.nilai],
-          "aria-valuetext": `${current[d.nilai]} dari 5`,
+          "aria-valuetext": `${current[d.nilai]} of 5`,
           oninput: (e) => {
             const v = Number(e.target.value);
             answers[q.id][d.nilai] = v;
             out.textContent = String(v);
-            e.target.setAttribute("aria-valuetext", `${v} dari 5`);
+            e.target.setAttribute("aria-valuetext", `${v} of 5`);
             renderNotes();
           },
         });
@@ -186,16 +186,16 @@
 
   function updateNextLabel(q) {
     const list = visibleQuestions();
-    if (step === list.length - 1) btnNext.textContent = "Cari stack saya";
-    else if (q.tipe === "multi" && !asList(answers[q.id]).length) btnNext.textContent = "Lewati";
-    else btnNext.textContent = "Lanjut";
+    if (step === list.length - 1) btnNext.textContent = "Find my stack";
+    else if (q.tipe === "multi" && !asList(answers[q.id]).length) btnNext.textContent = "Skip";
+    else btnNext.textContent = "Next";
   }
 
   function render(focus) {
     const list = visibleQuestions();
     step = Math.max(0, Math.min(step, list.length - 1));
     const q = list[step];
-    progressText.textContent = `Pertanyaan ${step + 1} dari ${list.length}`;
+    progressText.textContent = `Question ${step + 1} of ${list.length}`;
     progressBar.style.width = `${((step + 1) / list.length) * 100}%`;
 
     let body;
@@ -221,7 +221,7 @@
     const q = list[step];
     if (q.tipe === "multi" && !(q.id in answers)) answers[q.id] = [];
     if (q.wajib && q.tipe !== "multi" && !(q.id in answers)) {
-      showError("Pilih salah satu jawaban untuk lanjut.");
+      showError("Choose an answer to continue.");
       return;
     }
     if (step < list.length - 1) {
@@ -241,7 +241,7 @@
     store.set("jawaban", clean);
     store.remove("critiques");
     store.remove("dilonggarkan");
-    window.location.href = "/hasil";
+    window.location.href = "/results";
   }
 
   /* The note is a collapsible panel on narrow screens; CSS keeps it open on wide ones. */
@@ -261,6 +261,6 @@
       render(false);
     })
     .catch(() => {
-      progressText.textContent = "Pertanyaan belum bisa dimuat. Muat ulang halaman ini.";
+      progressText.textContent = "The questions could not load. Reload this page.";
     });
 })();

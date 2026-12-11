@@ -1,26 +1,26 @@
 {% extends "base.html" %}
-{% block title %}Cari stack{% endblock %}
+{% block title %}Find a stack{% endblock %}
 {% block page %}wizard{% endblock %}
 {% block content %}
 <div class="wrap">
   <div class="wizard">
     <form class="question" id="wizard-form" novalidate>
-      <p class="progress-text" id="progress-text" aria-live="polite">Memuat pertanyaan...</p>
+      <p class="progress-text" id="progress-text" aria-live="polite">Loading questions...</p>
       <div class="progress" aria-hidden="true"><span id="progress-bar" style="width:0"></span></div>
       <div id="question"></div>
       <div class="wizard-nav">
-        <button type="button" class="btn btn-sec" id="btn-back" hidden>Kembali</button>
-        <button type="submit" class="btn" id="btn-next" disabled>Lanjut</button>
+        <button type="button" class="btn btn-sec" id="btn-back" hidden>Back</button>
+        <button type="submit" class="btn" id="btn-next" disabled>Next</button>
         <p class="error-text" id="error" role="alert" hidden></p>
       </div>
     </form>
     <aside class="notes panel" id="notes" aria-labelledby="notes-title">
       <button type="button" class="notes-toggle" id="notes-toggle" aria-expanded="false" aria-controls="notes-body">
-        <span>Catatan konsultasi <span class="muted small" id="notes-count"></span></span>
+        <span>Consultation notes <span class="muted small" id="notes-count"></span></span>
         <span class="ico" aria-hidden="true" style="--i:url(/static/icons/ui/chevron-down.svg)"></span>
       </button>
       <div class="notes-body" id="notes-body">
-        <h2 id="notes-title">Catatan konsultasi</h2>
+        <h2 id="notes-title">Consultation notes</h2>
         <div id="notes-answers"></div>
         <div id="notes-rules"></div>
       </div>
