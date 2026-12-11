@@ -33,9 +33,18 @@ def create_app(knowledge: Knowledge | None = None) -> Flask:
 
     # Pages -------------------------------------------------------------------
 
+    @app.template_filter("ribuan")
+    def thousands(value: int) -> str:
+        return f"{int(value):,}".replace(",", ".")
+
     @app.get("/")
     def home():
-        return render_template("index.html")
+        return render_template(
+            "index.html",
+            jumlah_stack=len(kb.stacks),
+            jumlah_aturan=len(kb.filter_rules),
+            survei=survey_meta,
+        )
 
     @app.get("/wizard")
     def wizard():

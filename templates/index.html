@@ -1,13 +1,43 @@
-<!DOCTYPE html>
-<html lang="id">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Beranda | TechSage</title>
-</head>
-<body>
-  <main>
-    <h1>Beranda</h1>
-  </main>
-</body>
-</html>
+{% extends "base.html" %}
+{% block title %}Rekomendasi tech stack untuk proyekmu{% endblock %}
+{% block page %}home{% endblock %}
+{% block content %}
+<div class="wrap">
+  <section class="hero" aria-labelledby="hero-title">
+    <div>
+      <h1 id="hero-title">Stack apa yang cocok untuk proyekmu?</h1>
+      <p class="hero-lead">Jawab beberapa pertanyaan singkat. TechSage memilih kombinasi frontend, backend, database, dan hosting yang realistis untuk kondisimu, lengkap dengan alasannya.</p>
+      <div class="hero-actions">
+        <a class="btn" href="{{ url_for('wizard') }}">Cari stack saya</a>
+        <a href="{{ url_for('knowledge_page') }}">Lihat aturan yang dipakai</a>
+      </div>
+    </div>
+    <div class="panel contoh" id="contoh" aria-live="polite">
+      <p class="contoh-kasus small muted">Contoh: aplikasi web, sudah bisa PHP, dikerjakan sendiri, deadline 2 minggu, hosting gratis</p>
+      <div id="contoh-isi"><p class="muted small">Menghitung contoh rekomendasi...</p></div>
+    </div>
+  </section>
+
+  <section class="langkah" aria-labelledby="langkah-title">
+    <h2 id="langkah-title" class="sr-only">Cara kerjanya</h2>
+    <ol>
+      <li>
+        <h3>Ceritakan proyekmu</h3>
+        <p>Jenis proyek, bahasa yang kamu kuasai, deadline, kebutuhan fitur, dan budget hosting.</p>
+      </li>
+      <li>
+        <h3>Sistem menyaring dengan {{ jumlah_aturan }} aturan</h3>
+        <p>Stack yang melanggar aturan wajib dibuang. Sisanya diurutkan sesuai prioritasmu.</p>
+      </li>
+      <li>
+        <h3>Pilih, atau minta alternatif</h3>
+        <p>Setiap hasil punya alasan. Minta yang lebih mudah, lebih murah, atau lebih cepat dikerjakan.</p>
+      </li>
+    </ol>
+    <p class="data-note small muted">Berisi {{ jumlah_stack }} stack. Nilai komunitas, kepuasan, dan kurva belajar diambil dari {{ survei.sumber or "Stack Overflow Developer Survey" }}{% if survei.total_responden %} ({{ survei.total_responden | ribuan }} responden){% endif %}. Biaya hosting diambil dari halaman harga resmi tiap layanan.</p>
+  </section>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/home.js') }}"></script>
+{% endblock %}
