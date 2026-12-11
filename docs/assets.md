@@ -22,7 +22,7 @@ Disimpan di `static/icons/ui/`.
 
 | Sumber | Lisensi | Ikon |
 |---|---|---|
-| [Lucide](https://lucide.dev) | ISC | arrow-left (kembali), check (aturan terpenuhi), x (hapus permintaan), circle-alert (catatan peringatan), chevron-down (buka baris hasil), sliders-horizontal (prioritas), book-open (basis pengetahuan), rotate-ccw (ubah jawaban), layers (lapisan) |
+| [Lucide](https://lucide.dev) | ISC | arrow-left (kembali), check (aturan terpenuhi), x (hapus permintaan), chevron-down (buka baris hasil), sliders-horizontal (prioritas), book-open (basis pengetahuan), rotate-ccw (ubah jawaban), layers (lapisan) |
 
 ## 3. Font
 
