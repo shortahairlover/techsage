@@ -5,12 +5,12 @@
     {
       "id": "laravel-mysql",
       "nama": "Laravel + MySQL",
-      "deskripsi": "Framework PHP lengkap dengan ORM, routing, dan starter kit login. Cocok untuk sistem informasi dan aplikasi CRUD.",
+      "deskripsi": "Full PHP framework with an ORM, routing, and login starter kits. Great for information systems and CRUD apps.",
       "komponen": {
         "frontend": "Blade + Tailwind",
         "backend": "Laravel (PHP)",
         "database": "MySQL",
-        "hosting": "Shared hosting PHP"
+        "hosting": "PHP shared hosting"
       },
       "jenis_didukung": [
         "web_app",
@@ -30,7 +30,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 25000,
-      "catatan_biaya": "Perkiraan shared hosting PHP lokal yang selalu aktif.",
+      "catatan_biaya": "Estimate for always-on local PHP shared hosting.",
       "dev_speed": 5,
       "performa": 3,
       "skalabilitas": 4,
@@ -72,12 +72,12 @@
     {
       "id": "codeigniter-mysql",
       "nama": "CodeIgniter 4 + MySQL",
-      "deskripsi": "Framework PHP ringan dengan struktur sederhana. Mudah dijalankan di shared hosting murah.",
+      "deskripsi": "Lightweight PHP framework with a simple structure. Runs easily on cheap shared hosting.",
       "komponen": {
-        "frontend": "View PHP + Bootstrap",
+        "frontend": "PHP views + Bootstrap",
         "backend": "CodeIgniter 4 (PHP)",
         "database": "MySQL",
-        "hosting": "Shared hosting PHP"
+        "hosting": "PHP shared hosting"
       },
       "jenis_didukung": [
         "web_app",
@@ -97,7 +97,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 25000,
-      "catatan_biaya": "Perkiraan shared hosting PHP lokal yang selalu aktif.",
+      "catatan_biaya": "Estimate for always-on local PHP shared hosting.",
       "dev_speed": 4,
       "performa": 4,
       "skalabilitas": 3,
@@ -143,7 +143,7 @@
     {
       "id": "django-postgresql",
       "nama": "Django + PostgreSQL",
-      "deskripsi": "Framework Python lengkap dengan panel admin, ORM, dan sistem login bawaan.",
+      "deskripsi": "Full Python framework with a built-in admin panel, ORM, and login system.",
       "komponen": {
         "frontend": "Django Templates",
         "backend": "Django (Python)",
@@ -168,7 +168,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 214000,
-      "catatan_biaya": "Render web service 512 MB (USD 7) + Render PostgreSQL 256 MB (USD 6). Paket gratis Render tidur setelah 15 menit dan database gratisnya kedaluwarsa 30 hari.",
+      "catatan_biaya": "Render web service 512 MB (USD 7) + Render PostgreSQL 256 MB (USD 6). Render's free plan sleeps after 15 minutes and its free database expires after 30 days.",
       "dev_speed": 4,
       "performa": 3,
       "skalabilitas": 4,
@@ -210,7 +210,7 @@
     {
       "id": "flask-sqlite",
       "nama": "Flask + SQLite",
-      "deskripsi": "Microframework Python yang minimalis. Pas untuk aplikasi kecil, prototipe, dan demo model.",
+      "deskripsi": "Minimal Python microframework. Fits small apps, prototypes, and model demos.",
       "komponen": {
         "frontend": "Jinja2 + HTML",
         "backend": "Flask (Python)",
@@ -236,7 +236,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 165000,
-      "catatan_biaya": "PythonAnywhere Developer (USD 10). Paket gratis dibatasi 100 detik CPU per hari.",
+      "catatan_biaya": "PythonAnywhere Developer (USD 10). The free plan is limited to 100 CPU seconds per day.",
       "dev_speed": 4,
       "performa": 3,
       "skalabilitas": 2,
@@ -278,7 +278,7 @@
     {
       "id": "fastapi-react-postgresql",
       "nama": "FastAPI + React + PostgreSQL",
-      "deskripsi": "Backend Python modern dengan dokumentasi API otomatis, dipadukan frontend React.",
+      "deskripsi": "Modern Python backend with automatic API docs, paired with a React frontend.",
       "komponen": {
         "frontend": "React (Vite)",
         "backend": "FastAPI (Python)",
@@ -305,7 +305,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 214000,
-      "catatan_biaya": "Render web service (USD 7) + Render PostgreSQL (USD 6); frontend di Vercel Hobby gratis.",
+      "catatan_biaya": "Render web service (USD 7) + Render PostgreSQL (USD 6); frontend on the free Vercel Hobby plan.",
       "dev_speed": 4,
       "performa": 4,
       "skalabilitas": 4,
@@ -352,7 +352,7 @@
     {
       "id": "mern",
       "nama": "MERN (MongoDB, Express, React, Node.js)",
-      "deskripsi": "Satu bahasa, JavaScript, dari frontend sampai backend dengan database dokumen.",
+      "deskripsi": "One language, JavaScript, from frontend to backend, with a document database.",
       "komponen": {
         "frontend": "React",
         "backend": "Express (Node.js)",
@@ -377,7 +377,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 116000,
-      "catatan_biaya": "Render web service (USD 7); MongoDB Atlas M0 gratis selamanya (512 MB).",
+      "catatan_biaya": "Render web service (USD 7); MongoDB Atlas M0 is free forever (512 MB).",
       "dev_speed": 4,
       "performa": 4,
       "skalabilitas": 4,
@@ -429,7 +429,7 @@
     {
       "id": "nextjs-supabase",
       "nama": "Next.js + Supabase",
-      "deskripsi": "Framework React full-stack dengan backend siap pakai: database Postgres, login, realtime, dan storage.",
+      "deskripsi": "Full-stack React framework with a ready-made backend: Postgres database, login, realtime, and storage.",
       "komponen": {
         "frontend": "Next.js (React)",
         "backend": "Supabase",
@@ -453,7 +453,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 412000,
-      "catatan_biaya": "Supabase Pro (USD 25). Proyek Supabase gratis di-pause setelah 1 minggu tidak aktif.",
+      "catatan_biaya": "Supabase Pro (USD 25). Free Supabase projects pause after 1 week of inactivity.",
       "dev_speed": 5,
       "performa": 4,
       "skalabilitas": 4,
@@ -499,7 +499,7 @@
     {
       "id": "nextjs-prisma-postgresql",
       "nama": "Next.js + Prisma + PostgreSQL",
-      "deskripsi": "Full-stack TypeScript dengan ORM bertipe kuat, cocok untuk aplikasi yang skemanya kompleks.",
+      "deskripsi": "Full-stack TypeScript with a strongly typed ORM, good for apps with complex schemas.",
       "komponen": {
         "frontend": "Next.js (React)",
         "backend": "Next.js API Routes + Prisma",
@@ -524,7 +524,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 0,
-      "catatan_biaya": "Vercel Hobby dan Neon Free tidak tidur; Neon menghentikan sementara compute bila kuota 100 CU-jam per bulan habis.",
+      "catatan_biaya": "Vercel Hobby and Neon Free don't sleep; Neon suspends compute when the 100 CU-hour monthly quota runs out.",
       "dev_speed": 4,
       "performa": 4,
       "skalabilitas": 5,
@@ -571,7 +571,7 @@
     {
       "id": "sveltekit-pocketbase",
       "nama": "SvelteKit + PocketBase",
-      "deskripsi": "Frontend Svelte yang ringkas dengan backend satu file berisi database, login, dan realtime.",
+      "deskripsi": "Compact Svelte frontend with a single-file backend that includes a database, login, and realtime.",
       "komponen": {
         "frontend": "SvelteKit",
         "backend": "PocketBase",
@@ -595,7 +595,7 @@
       "free_tier": false,
       "biaya_min_bulan": 60000,
       "biaya_produk_bulan": 60000,
-      "catatan_biaya": "Perkiraan VPS kecil lokal.",
+      "catatan_biaya": "Estimate for a small local VPS.",
       "dev_speed": 5,
       "performa": 4,
       "skalabilitas": 3,
@@ -637,7 +637,7 @@
     {
       "id": "vue-firebase",
       "nama": "Vue + Firebase",
-      "deskripsi": "Frontend Vue yang mudah dipelajari dengan backend Firebase tanpa server.",
+      "deskripsi": "Easy-to-learn Vue frontend with a serverless Firebase backend.",
       "komponen": {
         "frontend": "Vue 3 (Vite)",
         "backend": "Firebase",
@@ -661,7 +661,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 0,
-      "catatan_biaya": "Firebase Spark gratis tanpa batas waktu; bayar sesuai pemakaian (Blaze) bila melewati kuota.",
+      "catatan_biaya": "Firebase Spark is free with no time limit; pay as you go (Blaze) beyond the quota.",
       "dev_speed": 5,
       "performa": 4,
       "skalabilitas": 4,
@@ -703,9 +703,9 @@
     {
       "id": "springboot-postgresql",
       "nama": "Spring Boot + PostgreSQL",
-      "deskripsi": "Framework Java standar industri untuk backend skala besar.",
+      "deskripsi": "Industry-standard Java framework for large-scale backends.",
       "komponen": {
-        "frontend": "Thymeleaf atau SPA terpisah",
+        "frontend": "Thymeleaf or a separate SPA",
         "backend": "Spring Boot (Java)",
         "database": "PostgreSQL",
         "hosting": "Render (Docker + PostgreSQL)"
@@ -774,9 +774,9 @@
     {
       "id": "go-gin-postgresql",
       "nama": "Go (Gin) + PostgreSQL",
-      "deskripsi": "Backend Go yang cepat dan hemat memori untuk API dengan trafik tinggi.",
+      "deskripsi": "Fast, memory-efficient Go backend for high-traffic APIs.",
       "komponen": {
-        "frontend": "Tidak ada (API saja)",
+        "frontend": "None (API only)",
         "backend": "Gin (Go)",
         "database": "PostgreSQL",
         "hosting": "Render (web + PostgreSQL)"
@@ -840,12 +840,12 @@
     {
       "id": "aspnet-sqlserver",
       "nama": "ASP.NET Core + SQL Server",
-      "deskripsi": "Framework C# dari Microsoft dengan Identity untuk login dan SignalR untuk realtime.",
+      "deskripsi": "Microsoft's C# framework with Identity for login and SignalR for realtime.",
       "komponen": {
-        "frontend": "Razor Pages atau Blazor",
+        "frontend": "Razor Pages or Blazor",
         "backend": "ASP.NET Core (C#)",
         "database": "SQL Server",
-        "hosting": "Azure App Service (paket gratis)"
+        "hosting": "Azure App Service (free tier)"
       },
       "jenis_didukung": [
         "web_app",
@@ -865,7 +865,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 297000,
-      "catatan_biaya": "Perkiraan Azure App Service B1 + Azure SQL Basic. Paket gratis F1 tidak didukung untuk produksi.",
+      "catatan_biaya": "Estimate for Azure App Service B1 + Azure SQL Basic. The free F1 plan is not meant for production.",
       "dev_speed": 4,
       "performa": 5,
       "skalabilitas": 5,
@@ -907,7 +907,7 @@
     {
       "id": "flutter-firebase",
       "nama": "Flutter + Firebase",
-      "deskripsi": "Satu kode Dart untuk Android, iOS, web, dan desktop dengan backend Firebase.",
+      "deskripsi": "One Dart codebase for Android, iOS, web, and desktop, with a Firebase backend.",
       "komponen": {
         "frontend": "Flutter (Dart)",
         "backend": "Firebase",
@@ -935,7 +935,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 0,
-      "catatan_biaya": "Firebase Spark gratis. Biaya pendaftaran toko aplikasi tidak dihitung.",
+      "catatan_biaya": "Firebase Spark is free. App store registration fees are not included.",
       "dev_speed": 4,
       "performa": 4,
       "skalabilitas": 4,
@@ -977,7 +977,7 @@
     {
       "id": "flutter-supabase",
       "nama": "Flutter + Supabase",
-      "deskripsi": "Aplikasi Flutter dengan backend Postgres, login, dan realtime dari Supabase.",
+      "deskripsi": "Flutter apps with a Postgres backend, login, and realtime from Supabase.",
       "komponen": {
         "frontend": "Flutter (Dart)",
         "backend": "Supabase",
@@ -1004,7 +1004,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 412000,
-      "catatan_biaya": "Supabase Pro (USD 25) agar proyek tidak di-pause.",
+      "catatan_biaya": "Supabase Pro (USD 25) so the project never pauses.",
       "dev_speed": 4,
       "performa": 4,
       "skalabilitas": 4,
@@ -1046,7 +1046,7 @@
     {
       "id": "reactnative-expo-firebase",
       "nama": "React Native (Expo) + Firebase",
-      "deskripsi": "Aplikasi mobile dengan JavaScript dan React, dibantu Expo untuk build dan uji di HP.",
+      "deskripsi": "Mobile apps with JavaScript and React, with Expo for building and testing on your phone.",
       "komponen": {
         "frontend": "React Native (Expo)",
         "backend": "Firebase",
@@ -1071,7 +1071,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 0,
-      "catatan_biaya": "Firebase Spark dan paket gratis Expo. Biaya pendaftaran toko aplikasi tidak dihitung.",
+      "catatan_biaya": "Firebase Spark and the free Expo plan. App store registration fees are not included.",
       "dev_speed": 5,
       "performa": 3,
       "skalabilitas": 4,
@@ -1117,12 +1117,12 @@
     {
       "id": "kotlin-compose-room",
       "nama": "Kotlin (Jetpack Compose) + Room",
-      "deskripsi": "Aplikasi Android native modern dengan database lokal Room.",
+      "deskripsi": "Modern native Android apps with a local Room database.",
       "komponen": {
         "frontend": "Jetpack Compose",
-        "backend": "Tidak ada (lokal)",
+        "backend": "None (local)",
         "database": "Room (SQLite)",
-        "hosting": "Tidak perlu"
+        "hosting": "Not needed"
       },
       "jenis_didukung": [
         "mobile_app"
@@ -1141,7 +1141,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 0,
-      "catatan_biaya": "Data disimpan di perangkat, tidak perlu hosting.",
+      "catatan_biaya": "Data lives on the device, so no hosting is needed.",
       "dev_speed": 3,
       "performa": 5,
       "skalabilitas": 3,
@@ -1183,7 +1183,7 @@
     {
       "id": "swiftui-cloudkit",
       "nama": "SwiftUI + CloudKit",
-      "deskripsi": "Aplikasi iOS native dengan sinkronisasi data lewat iCloud.",
+      "deskripsi": "Native iOS apps that sync data through iCloud.",
       "komponen": {
         "frontend": "SwiftUI",
         "backend": "CloudKit",
@@ -1207,7 +1207,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 0,
-      "catatan_biaya": "Kuota gratis CloudKit. Biaya Apple Developer Program untuk rilis tidak dihitung.",
+      "catatan_biaya": "Free CloudKit quota. The Apple Developer Program fee for release is not included.",
       "dev_speed": 4,
       "performa": 5,
       "skalabilitas": 4,
@@ -1249,12 +1249,12 @@
     {
       "id": "ionic-capacitor-sqlite",
       "nama": "Ionic + Capacitor + SQLite",
-      "deskripsi": "Aplikasi mobile dari teknologi web (HTML, CSS, JavaScript) dengan database lokal.",
+      "deskripsi": "Mobile apps built from web technology (HTML, CSS, JavaScript) with a local database.",
       "komponen": {
-        "frontend": "Ionic (Angular, React, atau Vue)",
-        "backend": "Tidak ada (lokal)",
+        "frontend": "Ionic (Angular, React, or Vue)",
+        "backend": "None (local)",
         "database": "SQLite (Capacitor)",
-        "hosting": "Tidak perlu"
+        "hosting": "Not needed"
       },
       "jenis_didukung": [
         "mobile_app"
@@ -1275,7 +1275,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 0,
-      "catatan_biaya": "Data disimpan di perangkat, tidak perlu hosting.",
+      "catatan_biaya": "Data lives on the device, so no hosting is needed.",
       "dev_speed": 4,
       "performa": 3,
       "skalabilitas": 3,
@@ -1317,7 +1317,7 @@
     {
       "id": "streamlit-sqlite",
       "nama": "Streamlit + SQLite",
-      "deskripsi": "Membuat aplikasi data dan demo model hanya dengan Python, tanpa HTML.",
+      "deskripsi": "Build data apps and model demos with Python only, no HTML needed.",
       "komponen": {
         "frontend": "Streamlit",
         "backend": "Streamlit (Python)",
@@ -1341,7 +1341,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 116000,
-      "catatan_biaya": "Render web service (USD 7) agar aplikasi selalu aktif; Streamlit Community Cloud gratis tetapi aplikasi bisa tidur bila sepi.",
+      "catatan_biaya": "Render web service (USD 7) to stay always on; Streamlit Community Cloud is free but apps can sleep when idle.",
       "dev_speed": 5,
       "performa": 2,
       "skalabilitas": 2,
@@ -1387,11 +1387,11 @@
     {
       "id": "gradio-hfspaces",
       "nama": "Gradio + Hugging Face Spaces",
-      "deskripsi": "Antarmuka demo untuk model machine learning yang bisa dibagikan lewat link.",
+      "deskripsi": "Demo interfaces for machine learning models that you can share with a link.",
       "komponen": {
         "frontend": "Gradio",
         "backend": "Python",
-        "database": "Tidak ada",
+        "database": "None",
         "hosting": "Hugging Face Spaces"
       },
       "jenis_didukung": [
@@ -1411,7 +1411,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 363000,
-      "catatan_biaya": "Hugging Face Spaces CPU Upgrade (USD 22). CPU Basic gratis bisa tidur bila tidak dipakai.",
+      "catatan_biaya": "Hugging Face Spaces CPU Upgrade (USD 22). The free CPU Basic tier can sleep when unused.",
       "dev_speed": 5,
       "performa": 2,
       "skalabilitas": 2,
@@ -1453,12 +1453,12 @@
     {
       "id": "jupyter-sklearn",
       "nama": "Jupyter + pandas + scikit-learn",
-      "deskripsi": "Lingkungan analisis data dan pemodelan klasik yang bisa dijalankan di laptop atau Google Colab.",
+      "deskripsi": "Data analysis and classic modeling environment that runs on a laptop or Google Colab.",
       "komponen": {
         "frontend": "Jupyter Notebook",
         "backend": "Python (pandas, scikit-learn)",
-        "database": "File CSV",
-        "hosting": "Lokal atau Google Colab"
+        "database": "CSV files",
+        "hosting": "Local or Google Colab"
       },
       "jenis_didukung": [
         "ml_data"
@@ -1478,7 +1478,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 0,
-      "catatan_biaya": "Dijalankan lokal atau di Google Colab.",
+      "catatan_biaya": "Runs locally or on Google Colab.",
       "dev_speed": 5,
       "performa": 3,
       "skalabilitas": 2,
@@ -1516,12 +1516,12 @@
     {
       "id": "arduino-mqtt-nodered",
       "nama": "Arduino + MQTT + Node-RED",
-      "deskripsi": "Mikrokontroler Arduino mengirim data sensor lewat MQTT ke dashboard Node-RED.",
+      "deskripsi": "An Arduino microcontroller sends sensor data over MQTT to a Node-RED dashboard.",
       "komponen": {
         "frontend": "Node-RED Dashboard",
         "backend": "Mosquitto (MQTT) + Node-RED",
-        "database": "Tidak ada",
-        "hosting": "Laptop atau Raspberry Pi lokal"
+        "database": "None",
+        "hosting": "Local laptop or Raspberry Pi"
       },
       "jenis_didukung": [
         "iot"
@@ -1541,7 +1541,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 0,
-      "catatan_biaya": "Broker dan dashboard di jaringan lokal; biaya perangkat keras tidak dihitung.",
+      "catatan_biaya": "Broker and dashboard on a local network; hardware costs are not included.",
       "dev_speed": 4,
       "performa": 3,
       "skalabilitas": 3,
@@ -1583,9 +1583,9 @@
     {
       "id": "esp32-firebase",
       "nama": "ESP32 + Firebase Realtime Database",
-      "deskripsi": "ESP32 dengan WiFi mengirim data langsung ke cloud, bisa dipantau dari aplikasi atau web.",
+      "deskripsi": "An ESP32 with WiFi sends data straight to the cloud, viewable from an app or the web.",
       "komponen": {
-        "frontend": "Web atau aplikasi Firebase",
+        "frontend": "Firebase web or app",
         "backend": "Firebase",
         "database": "Firebase Realtime Database",
         "hosting": "Firebase"
@@ -1608,7 +1608,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 0,
-      "catatan_biaya": "Kuota gratis Firebase Realtime Database; biaya perangkat keras tidak dihitung.",
+      "catatan_biaya": "Free Firebase Realtime Database quota; hardware costs are not included.",
       "dev_speed": 4,
       "performa": 3,
       "skalabilitas": 4,
@@ -1654,9 +1654,9 @@
     {
       "id": "raspberrypi-python-mqtt",
       "nama": "Raspberry Pi + Python + MQTT",
-      "deskripsi": "Komputer mini yang membaca sensor dengan Python dan menyimpan data di SQLite lokal.",
+      "deskripsi": "A mini computer that reads sensors with Python and stores data in local SQLite.",
       "komponen": {
-        "frontend": "Flask dashboard lokal",
+        "frontend": "Local Flask dashboard",
         "backend": "Python + Mosquitto",
         "database": "SQLite",
         "hosting": "Raspberry Pi"
@@ -1678,7 +1678,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 0,
-      "catatan_biaya": "Berjalan di Raspberry Pi sendiri; biaya perangkat keras tidak dihitung.",
+      "catatan_biaya": "Runs on your own Raspberry Pi; hardware costs are not included.",
       "dev_speed": 4,
       "performa": 3,
       "skalabilitas": 3,
@@ -1720,12 +1720,12 @@
     {
       "id": "micropython-esp32-mqtt",
       "nama": "MicroPython + ESP32 + MQTT",
-      "deskripsi": "Memprogram ESP32 dengan Python versi ringan, mengirim data lewat MQTT.",
+      "deskripsi": "Program an ESP32 with a lightweight Python and send data over MQTT.",
       "komponen": {
-        "frontend": "Dashboard MQTT (mis. Node-RED)",
+        "frontend": "MQTT dashboard (e.g. Node-RED)",
         "backend": "Mosquitto (MQTT)",
-        "database": "Tidak ada",
-        "hosting": "Broker lokal"
+        "database": "None",
+        "hosting": "Local broker"
       },
       "jenis_didukung": [
         "iot"
@@ -1744,7 +1744,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 0,
-      "catatan_biaya": "Broker lokal; biaya perangkat keras tidak dihitung.",
+      "catatan_biaya": "Local broker; hardware costs are not included.",
       "dev_speed": 4,
       "performa": 2,
       "skalabilitas": 3,
@@ -1782,12 +1782,12 @@
     {
       "id": "unity",
       "nama": "Unity (C#)",
-      "deskripsi": "Game engine populer untuk game 2D dan 3D di HP, PC, dan web.",
+      "deskripsi": "Popular game engine for 2D and 3D games on phones, PC, and the web.",
       "komponen": {
         "frontend": "Unity Editor",
         "backend": "C# scripting",
-        "database": "Tidak ada",
-        "hosting": "itch.io atau toko aplikasi"
+        "database": "None",
+        "hosting": "itch.io or app stores"
       },
       "jenis_didukung": [
         "game"
@@ -1809,7 +1809,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 0,
-      "catatan_biaya": "Unity Personal gratis; distribusi lewat itch.io.",
+      "catatan_biaya": "Unity Personal is free; distribute through itch.io.",
       "dev_speed": 3,
       "performa": 4,
       "skalabilitas": 4,
@@ -1851,11 +1851,11 @@
     {
       "id": "godot",
       "nama": "Godot (GDScript)",
-      "deskripsi": "Game engine open source yang ringan, kuat untuk game 2D.",
+      "deskripsi": "Lightweight open source game engine, strong for 2D games.",
       "komponen": {
         "frontend": "Godot Editor",
         "backend": "GDScript",
-        "database": "Tidak ada",
+        "database": "None",
         "hosting": "itch.io"
       },
       "jenis_didukung": [
@@ -1878,7 +1878,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 0,
-      "catatan_biaya": "Open source; distribusi lewat itch.io.",
+      "catatan_biaya": "Open source; distribute through itch.io.",
       "dev_speed": 4,
       "performa": 3,
       "skalabilitas": 3,
@@ -1915,12 +1915,12 @@
     {
       "id": "phaser",
       "nama": "Phaser (JavaScript)",
-      "deskripsi": "Framework game 2D berbasis browser, dimainkan langsung lewat link.",
+      "deskripsi": "Browser-based 2D game framework, played straight from a link.",
       "komponen": {
         "frontend": "Phaser",
-        "backend": "Tidak ada",
-        "database": "Tidak ada",
-        "hosting": "GitHub Pages atau itch.io"
+        "backend": "None",
+        "database": "None",
+        "hosting": "GitHub Pages or itch.io"
       },
       "jenis_didukung": [
         "game"
@@ -1939,7 +1939,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 0,
-      "catatan_biaya": "Hosting statis gratis (GitHub Pages atau itch.io).",
+      "catatan_biaya": "Free static hosting (GitHub Pages or itch.io).",
       "dev_speed": 4,
       "performa": 3,
       "skalabilitas": 3,
@@ -1981,12 +1981,12 @@
     {
       "id": "electron-react",
       "nama": "Electron + React",
-      "deskripsi": "Aplikasi desktop dari teknologi web untuk Windows, macOS, dan Linux.",
+      "deskripsi": "Desktop apps from web technology for Windows, macOS, and Linux.",
       "komponen": {
         "frontend": "React",
         "backend": "Electron (Node.js)",
-        "database": "SQLite lokal",
-        "hosting": "Tidak perlu"
+        "database": "Local SQLite",
+        "hosting": "Not needed"
       },
       "jenis_didukung": [
         "desktop"
@@ -2005,7 +2005,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 0,
-      "catatan_biaya": "Aplikasi desktop, tidak perlu hosting.",
+      "catatan_biaya": "Desktop app, no hosting needed.",
       "dev_speed": 4,
       "performa": 2,
       "skalabilitas": 3,
@@ -2047,12 +2047,12 @@
     {
       "id": "tauri-svelte",
       "nama": "Tauri + Svelte",
-      "deskripsi": "Aplikasi desktop ringan dengan UI web dan backend Rust.",
+      "deskripsi": "Lightweight desktop apps with a web UI and a Rust backend.",
       "komponen": {
         "frontend": "Svelte",
         "backend": "Tauri (Rust)",
-        "database": "SQLite lokal",
-        "hosting": "Tidak perlu"
+        "database": "Local SQLite",
+        "hosting": "Not needed"
       },
       "jenis_didukung": [
         "desktop"
@@ -2072,7 +2072,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 0,
-      "catatan_biaya": "Aplikasi desktop, tidak perlu hosting.",
+      "catatan_biaya": "Desktop app, no hosting needed.",
       "dev_speed": 3,
       "performa": 5,
       "skalabilitas": 3,
@@ -2118,12 +2118,12 @@
     {
       "id": "python-pyside6",
       "nama": "Python + PySide6 (Qt)",
-      "deskripsi": "Aplikasi desktop native dengan Python memakai toolkit Qt.",
+      "deskripsi": "Native desktop apps in Python using the Qt toolkit.",
       "komponen": {
         "frontend": "Qt (PySide6)",
         "backend": "Python",
-        "database": "SQLite lokal",
-        "hosting": "Tidak perlu"
+        "database": "Local SQLite",
+        "hosting": "Not needed"
       },
       "jenis_didukung": [
         "desktop"
@@ -2142,7 +2142,7 @@
       "free_tier": true,
       "biaya_min_bulan": 0,
       "biaya_produk_bulan": 0,
-      "catatan_biaya": "Aplikasi desktop, tidak perlu hosting.",
+      "catatan_biaya": "Desktop app, no hosting needed.",
       "dev_speed": 4,
       "performa": 3,
       "skalabilitas": 3,

@@ -8,39 +8,39 @@ from __future__ import annotations
 
 CRITIQUES = {
     "lebih_mudah": {
-        "label": "Lebih mudah dipelajari",
+        "label": "Easier to learn",
         "atribut": "learning_curve",
         "op": "<",
-        "kalimat": "lebih mudah dipelajari daripada {acuan}",
+        "kalimat": "is easier to learn than {acuan}",
     },
     "lebih_cepat": {
-        "label": "Lebih cepat dikembangkan",
+        "label": "Faster to build",
         "atribut": "dev_speed",
         "op": ">",
-        "kalimat": "lebih cepat dikembangkan daripada {acuan}",
+        "kalimat": "is faster to build than {acuan}",
     },
     "lebih_kencang": {
-        "label": "Performa lebih tinggi",
+        "label": "Higher performance",
         "atribut": "performa",
         "op": ">",
-        "kalimat": "performanya lebih tinggi daripada {acuan}",
+        "kalimat": "performs better than {acuan}",
     },
     "lebih_scalable": {
-        "label": "Lebih siap untuk banyak pengguna",
+        "label": "Ready for more users",
         "atribut": "skalabilitas",
         "op": ">",
-        "kalimat": "lebih siap untuk banyak pengguna daripada {acuan}",
+        "kalimat": "handles more users than {acuan}",
     },
     "lebih_murah": {
-        "label": "Lebih murah",
+        "label": "Cheaper",
         "atribut": "biaya_produk_bulan",
         "op": "<",
-        "kalimat": "biaya hostingnya lebih murah daripada {acuan}",
+        "kalimat": "costs less to host than {acuan}",
     },
     "bahasa_saya": {
-        "label": "Pakai bahasa yang saya kuasai",
+        "label": "Uses a language I know",
         "atribut": None,
-        "kalimat": "memakai bahasa yang kamu kuasai",
+        "kalimat": "uses a language you know",
     },
 }
 
@@ -73,8 +73,8 @@ def critique_rule(kind: str, reference: dict | None, index: int) -> dict:
         "bisa_dilonggarkan": True,
         "jika": [],
         "maka": maka,
-        "penjelasan": f"Sesuai permintaanmu, stack ini {kalimat}.",
-        "label_longgar": f"Batalkan permintaan \"{spec['label'].lower()}\"",
+        "penjelasan": f"As you asked, this stack {kalimat}.",
+        "label_longgar": f"Cancel the request \"{spec['label'].lower()}\"",
         "critique": {"jenis": kind, "acuan": reference["id"] if reference else None},
     }
 

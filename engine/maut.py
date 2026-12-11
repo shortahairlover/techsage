@@ -9,13 +9,13 @@ Values v_i are attribute values mapped to the range 0-1.
 from __future__ import annotations
 
 DIMENSIONS = {
-    "kemudahan": "Mudah dipelajari",
-    "kecepatan_develop": "Cepat dikembangkan",
-    "performa": "Performa",
-    "skalabilitas": "Siap untuk banyak pengguna",
-    "komunitas": "Komunitas besar",
-    "kepuasan": "Disukai developer",
-    "biaya": "Biaya murah",
+    "kemudahan": "Easy to learn",
+    "kecepatan_develop": "Fast to build",
+    "performa": "Performance",
+    "skalabilitas": "Ready for many users",
+    "komunitas": "Large community",
+    "kepuasan": "Loved by developers",
+    "biaya": "Low cost",
 }
 DEFAULT_PRIORITY = 3
 DEFAULT_SOFT_BONUS = 0.05

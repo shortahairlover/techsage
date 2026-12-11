@@ -10,7 +10,7 @@ def client(kb):
     return app.test_client()
 
 
-@pytest.mark.parametrize("path", ["/", "/wizard", "/hasil", "/basis-pengetahuan"])
+@pytest.mark.parametrize("path", ["/", "/wizard", "/results", "/knowledge"])
 def test_pages_render(client, path):
     response = client.get(path)
     assert response.status_code == 200
@@ -20,8 +20,8 @@ def test_pages_render(client, path):
 
 def test_home_counts_come_from_knowledge(client, kb):
     html = client.get("/").get_data(as_text=True)
-    assert f"{len(kb.filter_rules)} aturan" in html
-    assert f"{len(kb.stacks)} stack" in html
+    assert f"{len(kb.filter_rules)} rules" in html
+    assert f"{len(kb.stacks)} stacks" in html
 
 
 def test_static_assets_exist(client, kb):
@@ -74,7 +74,7 @@ def test_missing_required_answer(client, personas):
     answers = dict(personas["A"])
     del answers["deadline"]
     data = client.post("/api/recommend", json={"jawaban": answers}).get_json()
-    assert {"field": "deadline", "pesan": "Pertanyaan ini wajib dijawab."} in data["detail"]
+    assert {"field": "deadline", "pesan": "Answer this question to continue."} in data["detail"]
 
 
 def test_platform_required_only_for_mobile(client, personas):

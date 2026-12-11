@@ -35,7 +35,7 @@ def create_app(knowledge: Knowledge | None = None) -> Flask:
 
     @app.template_filter("ribuan")
     def thousands(value: int) -> str:
-        return f"{int(value):,}".replace(",", ".")
+        return f"{int(value):,}"
 
     @app.get("/")
     def home():
@@ -50,11 +50,11 @@ def create_app(knowledge: Knowledge | None = None) -> Flask:
     def wizard():
         return render_template("wizard.html")
 
-    @app.get("/hasil")
+    @app.get("/results")
     def results():
         return render_template("results.html")
 
-    @app.get("/basis-pengetahuan")
+    @app.get("/knowledge")
     def knowledge_page():
         return render_template("knowledge.html")
 
@@ -77,7 +77,7 @@ def create_app(knowledge: Knowledge | None = None) -> Flask:
     def api_recommend():
         body = request.get_json(silent=True)
         if not isinstance(body, dict):
-            return bad_request("Body harus berupa JSON.")
+            return bad_request("The request body must be JSON.")
 
         answers = body.get("jawaban")
         critiques = body.get("critiques")
@@ -89,12 +89,12 @@ def create_app(knowledge: Knowledge | None = None) -> Flask:
             + validate_relaxed(relaxed, rule_ids)
         )
         if errors:
-            return bad_request("Jawaban belum valid.", errors)
+            return bad_request("Some answers are not valid.", errors)
 
         try:
             result = recommend(kb, answers, critiques=critiques, relaxed=relaxed)
         except CritiqueError as exc:
-            return bad_request("Critique tidak valid.", [{"field": "critiques", "pesan": str(exc)}])
+            return bad_request("Invalid critique.", [{"field": "critiques", "pesan": str(exc)}])
         return jsonify(result)
 
     @app.errorhandler(HTTPException)

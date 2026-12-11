@@ -40,7 +40,7 @@ def find_relaxations(
         dropped = [r for r in rules if r["id"] in ids]
         suggestions.append({
             "rule": [
-                {"id": r["id"], "nama": r["nama"], "label": r.get("label_longgar", f"Abaikan {r['nama']}")}
+                {"id": r["id"], "nama": r["nama"], "label": r.get("label_longgar", f"Ignore {r['nama']}")}
                 for r in dropped
             ],
             "jumlah_stack": len(passing),

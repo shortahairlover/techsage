@@ -23,9 +23,9 @@ def explain(check: StackCheck, scored: dict) -> dict:
 
     strongest = sorted(scored["rincian"], key=lambda b: b["kontribusi"], reverse=True)[:STRENGTH_COUNT]
     keunggulan = [
-        f"{b['label']}: {round(b['nilai'] * 100)}% dari nilai maksimal" for b in strongest
+        f"{b['label']}: {round(b['nilai'] * 100)}% of the maximum" for b in strongest
     ]
 
-    catatan = [r.get("catatan_gagal", f"Belum memenuhi: {r['nama']}") for r in check.missed_soft]
+    catatan = [r.get("catatan_gagal", f"Not met: {r['nama']}") for r in check.missed_soft]
 
     return {"alasan": alasan, "keunggulan": keunggulan, "catatan": catatan}

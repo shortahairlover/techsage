@@ -5,11 +5,11 @@
     "lisensi": "Open Database License (ODbL) 1.0",
     "total_responden": 30903,
     "definisi": {
-      "usage_pct": "Persentase responden (yang menjawab kategori itu) yang pernah memakai teknologi tersebut.",
-      "admired_pct": "Persentase pemakai yang ingin tetap memakai teknologi tersebut.",
-      "learner_index": "Usage di kalangan pemula (Role = Student atau pengalaman coding <= 3 tahun) dibagi usage semua responden. Di atas 1 berarti relatif lebih populer di kalangan pemula.",
-      "proksi": "Stack yang frameworknya tidak ada di survei memakai data bahasanya; nilai komunitas dibatasi maksimal 4.",
-      "skor": "Peringkat persentil dalam satu kategori dibagi lima kuantil: 20% terbawah = 1, 20% teratas = 5."
+      "usage_pct": "Share of respondents (who answered that category) who have used the technology.",
+      "admired_pct": "Share of users who want to keep using the technology.",
+      "learner_index": "Usage among learners (Role = Student or 3 years of coding or less) divided by usage among all respondents. Above 1 means relatively more popular with learners.",
+      "proksi": "Stacks whose framework is not in the survey use their language's data; their community score is capped at 4.",
+      "skor": "Percentile rank within one category split into five quintiles: bottom 20% = 1, top 20% = 5."
     }
   },
   "kategori": {

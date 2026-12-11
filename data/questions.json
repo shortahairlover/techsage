@@ -3,149 +3,309 @@
   "pertanyaan": [
     {
       "id": "jenis_proyek",
-      "teks": "Proyek apa yang mau kamu bangun?",
-      "bantuan": "Pilih yang paling mendekati. Ini menentukan stack mana yang masuk hitungan.",
+      "teks": "What are you building?",
+      "bantuan": "Pick the closest match. It decides which stacks are considered.",
       "tipe": "single",
       "wajib": true,
       "opsi": [
-        {"nilai": "web_app", "label": "Aplikasi web", "keterangan": "Dashboard, sistem informasi, toko online, portal"},
-        {"nilai": "mobile_app", "label": "Aplikasi mobile", "keterangan": "Aplikasi Android atau iOS"},
-        {"nilai": "api_backend", "label": "API atau backend saja", "keterangan": "Layanan REST/GraphQL untuk aplikasi lain"},
-        {"nilai": "ml_data", "label": "Machine learning atau data", "keterangan": "Model, analisis data, demo AI"},
-        {"nilai": "iot", "label": "IoT", "keterangan": "Sensor, mikrokontroler, perangkat terhubung"},
-        {"nilai": "game", "label": "Game", "keterangan": "Game 2D atau 3D"},
-        {"nilai": "desktop", "label": "Aplikasi desktop", "keterangan": "Aplikasi Windows, macOS, atau Linux"}
+        {
+          "nilai": "web_app",
+          "label": "Web app",
+          "keterangan": "Dashboards, information systems, online stores, portals"
+        },
+        {
+          "nilai": "mobile_app",
+          "label": "Mobile app",
+          "keterangan": "Android or iOS apps"
+        },
+        {
+          "nilai": "api_backend",
+          "label": "API or backend only",
+          "keterangan": "REST or GraphQL services for other apps"
+        },
+        {
+          "nilai": "ml_data",
+          "label": "Machine learning or data",
+          "keterangan": "Models, data analysis, AI demos"
+        },
+        {
+          "nilai": "iot",
+          "label": "IoT",
+          "keterangan": "Sensors, microcontrollers, connected devices"
+        },
+        {
+          "nilai": "game",
+          "label": "Game",
+          "keterangan": "2D or 3D games"
+        },
+        {
+          "nilai": "desktop",
+          "label": "Desktop app",
+          "keterangan": "Windows, macOS, or Linux apps"
+        }
       ]
     },
     {
       "id": "platform_mobile",
-      "teks": "Aplikasinya untuk platform apa?",
-      "bantuan": "Kalau harus jalan di Android dan iOS, stack cross-platform biasanya lebih hemat waktu.",
+      "teks": "Which platform is it for?",
+      "bantuan": "If it must run on Android and iOS, a cross-platform stack usually saves time.",
       "tipe": "single",
       "wajib": true,
-      "tampil_jika": {"var": "jenis_proyek", "op": "==", "nilai": "mobile_app"},
+      "tampil_jika": {
+        "var": "jenis_proyek",
+        "op": "==",
+        "nilai": "mobile_app"
+      },
       "opsi": [
-        {"nilai": "android", "label": "Android saja"},
-        {"nilai": "ios", "label": "iOS saja"},
-        {"nilai": "keduanya", "label": "Android dan iOS"}
+        {
+          "nilai": "android",
+          "label": "Android only"
+        },
+        {
+          "nilai": "ios",
+          "label": "iOS only"
+        },
+        {
+          "nilai": "keduanya",
+          "label": "Android and iOS"
+        }
       ]
     },
     {
       "id": "bahasa_dikuasai",
-      "teks": "Bahasa pemrograman apa yang sudah kamu kuasai?",
-      "bantuan": "Boleh pilih lebih dari satu, atau lewati kalau belum ada yang dikuasai.",
+      "teks": "Which programming languages do you already know?",
+      "bantuan": "Pick as many as you like, or skip if you don't know one yet.",
       "tipe": "multi",
       "wajib": false,
       "opsi": [
-        {"nilai": "javascript", "label": "JavaScript"},
-        {"nilai": "typescript", "label": "TypeScript"},
-        {"nilai": "python", "label": "Python"},
-        {"nilai": "php", "label": "PHP"},
-        {"nilai": "java", "label": "Java"},
-        {"nilai": "kotlin", "label": "Kotlin"},
-        {"nilai": "dart", "label": "Dart"},
-        {"nilai": "csharp", "label": "C#"},
-        {"nilai": "go", "label": "Go"},
-        {"nilai": "swift", "label": "Swift"},
-        {"nilai": "cpp", "label": "C / C++"},
-        {"nilai": "rust", "label": "Rust"}
+        {
+          "nilai": "javascript",
+          "label": "JavaScript"
+        },
+        {
+          "nilai": "typescript",
+          "label": "TypeScript"
+        },
+        {
+          "nilai": "python",
+          "label": "Python"
+        },
+        {
+          "nilai": "php",
+          "label": "PHP"
+        },
+        {
+          "nilai": "java",
+          "label": "Java"
+        },
+        {
+          "nilai": "kotlin",
+          "label": "Kotlin"
+        },
+        {
+          "nilai": "dart",
+          "label": "Dart"
+        },
+        {
+          "nilai": "csharp",
+          "label": "C#"
+        },
+        {
+          "nilai": "go",
+          "label": "Go"
+        },
+        {
+          "nilai": "swift",
+          "label": "Swift"
+        },
+        {
+          "nilai": "cpp",
+          "label": "C / C++"
+        },
+        {
+          "nilai": "rust",
+          "label": "Rust"
+        }
       ]
     },
     {
       "id": "ukuran_tim",
-      "teks": "Berapa orang yang mengerjakan?",
+      "teks": "How many people are working on it?",
       "tipe": "single",
       "wajib": true,
       "opsi": [
-        {"nilai": "1", "label": "Sendiri"},
-        {"nilai": "2-3", "label": "2 sampai 3 orang"},
-        {"nilai": "4+", "label": "4 orang atau lebih"}
+        {
+          "nilai": "1",
+          "label": "Just me"
+        },
+        {
+          "nilai": "2-3",
+          "label": "2 to 3 people"
+        },
+        {
+          "nilai": "4+",
+          "label": "4 or more people"
+        }
       ]
     },
     {
       "id": "deadline",
-      "teks": "Kapan proyeknya harus jadi?",
-      "bantuan": "Deadline pendek membuat sistem memilih stack yang cepat dipelajari atau yang bahasanya sudah kamu kuasai.",
+      "teks": "When does it need to be done?",
+      "bantuan": "A short deadline makes the system prefer stacks that are quick to learn or use a language you already know.",
       "tipe": "single",
       "wajib": true,
       "opsi": [
-        {"nilai": "le2", "label": "2 minggu atau kurang"},
-        {"nilai": "3-6", "label": "3 sampai 6 minggu"},
-        {"nilai": "7-12", "label": "7 sampai 12 minggu"},
-        {"nilai": "gt12", "label": "Lebih dari 12 minggu"}
+        {
+          "nilai": "le2",
+          "label": "2 weeks or less"
+        },
+        {
+          "nilai": "3-6",
+          "label": "3 to 6 weeks"
+        },
+        {
+          "nilai": "7-12",
+          "label": "7 to 12 weeks"
+        },
+        {
+          "nilai": "gt12",
+          "label": "More than 12 weeks"
+        }
       ]
     },
     {
       "id": "skala",
-      "teks": "Untuk apa proyek ini?",
+      "teks": "What is the project for?",
       "tipe": "single",
       "wajib": true,
       "opsi": [
-        {"nilai": "tugas_kuliah", "label": "Proyek kuliah", "keterangan": "Dipakai untuk demo dan penilaian"},
-        {"nilai": "tugas_akhir", "label": "Tugas akhir atau skripsi"},
-        {"nilai": "lomba", "label": "Lomba atau hackathon"},
-        {"nilai": "produk_nyata", "label": "Produk yang dipakai orang banyak"}
+        {
+          "nilai": "tugas_kuliah",
+          "label": "Class project",
+          "keterangan": "Used for a demo and grading"
+        },
+        {
+          "nilai": "tugas_akhir",
+          "label": "Final project or thesis"
+        },
+        {
+          "nilai": "lomba",
+          "label": "Competition or hackathon"
+        },
+        {
+          "nilai": "produk_nyata",
+          "label": "A product many people will use"
+        }
       ]
     },
     {
       "id": "butuh_realtime",
-      "teks": "Apakah butuh fitur realtime?",
-      "bantuan": "Contoh: chat, notifikasi langsung, dashboard yang berubah tanpa refresh.",
+      "teks": "Do you need realtime features?",
+      "bantuan": "For example chat, live notifications, or a dashboard that updates without refreshing.",
       "tipe": "boolean",
       "wajib": true
     },
     {
       "id": "butuh_auth",
-      "teks": "Apakah pengguna perlu login?",
+      "teks": "Do users need to log in?",
       "tipe": "boolean",
       "wajib": true
     },
     {
       "id": "tipe_data",
-      "teks": "Datanya lebih cocok disimpan seperti apa?",
-      "bantuan": "Relasional: tabel yang saling berhubungan (pesanan, mahasiswa, transaksi). Dokumen: data fleksibel seperti JSON (feed, chat, profil).",
+      "teks": "What does your data look like?",
+      "bantuan": "Relational: tables that link to each other (orders, students, transactions). Document: flexible JSON-like data (feeds, chats, profiles).",
       "tipe": "single",
       "wajib": true,
       "opsi": [
-        {"nilai": "relasional", "label": "Tabel yang saling berhubungan"},
-        {"nilai": "dokumen", "label": "Dokumen fleksibel (JSON)"},
-        {"nilai": "tidak_tahu", "label": "Belum tahu"}
+        {
+          "nilai": "relasional",
+          "label": "Tables that link to each other"
+        },
+        {
+          "nilai": "dokumen",
+          "label": "Flexible documents (JSON)"
+        },
+        {
+          "nilai": "tidak_tahu",
+          "label": "Not sure yet"
+        }
       ]
     },
     {
       "id": "butuh_offline",
-      "teks": "Apakah aplikasi harus tetap jalan tanpa internet?",
+      "teks": "Does it have to work without internet?",
       "tipe": "boolean",
       "wajib": true
     },
     {
       "id": "budget_hosting",
-      "teks": "Berapa budget hosting per bulan?",
+      "teks": "What is your monthly hosting budget?",
       "tipe": "single",
       "wajib": true,
       "opsi": [
-        {"nilai": "gratis", "label": "Gratis"},
-        {"nilai": "le50k", "label": "Sampai Rp50.000"},
-        {"nilai": "le200k", "label": "Sampai Rp200.000"},
-        {"nilai": "bebas", "label": "Tidak dibatasi"}
+        {
+          "nilai": "gratis",
+          "label": "Free"
+        },
+        {
+          "nilai": "le50k",
+          "label": "Up to Rp50,000"
+        },
+        {
+          "nilai": "le200k",
+          "label": "Up to Rp200,000"
+        },
+        {
+          "nilai": "bebas",
+          "label": "No limit"
+        }
       ]
     },
     {
       "id": "prioritas",
-      "teks": "Seberapa penting hal-hal ini buatmu?",
-      "bantuan": "Geser dari 1 (tidak penting) sampai 5 (sangat penting). Nilai ini menjadi bobot pengurutan hasil.",
+      "teks": "How much does each of these matter to you?",
+      "bantuan": "Slide from 1 (not important) to 5 (very important). These values become the weights used to rank the results.",
       "tipe": "sliders",
       "wajib": true,
       "min": 1,
       "max": 5,
       "dimensi": [
-        {"nilai": "kemudahan", "label": "Mudah dipelajari", "default": 3},
-        {"nilai": "kecepatan_develop", "label": "Cepat dikembangkan", "default": 3},
-        {"nilai": "performa", "label": "Performa", "default": 3},
-        {"nilai": "skalabilitas", "label": "Siap untuk banyak pengguna", "default": 3},
-        {"nilai": "komunitas", "label": "Komunitas besar", "default": 3},
-        {"nilai": "kepuasan", "label": "Disukai developer", "default": 3},
-        {"nilai": "biaya", "label": "Biaya murah", "default": 3}
+        {
+          "nilai": "kemudahan",
+          "label": "Easy to learn",
+          "default": 3
+        },
+        {
+          "nilai": "kecepatan_develop",
+          "label": "Fast to build",
+          "default": 3
+        },
+        {
+          "nilai": "performa",
+          "label": "Performance",
+          "default": 3
+        },
+        {
+          "nilai": "skalabilitas",
+          "label": "Ready for many users",
+          "default": 3
+        },
+        {
+          "nilai": "komunitas",
+          "label": "Large community",
+          "default": 3
+        },
+        {
+          "nilai": "kepuasan",
+          "label": "Loved by developers",
+          "default": 3
+        },
+        {
+          "nilai": "biaya",
+          "label": "Low cost",
+          "default": 3
+        }
       ]
     }
   ]
