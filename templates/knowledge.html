@@ -1,13 +1,22 @@
-<!DOCTYPE html>
-<html lang="id">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Basis pengetahuan | TechSage</title>
-</head>
-<body>
-  <main>
+{% extends "base.html" %}
+{% block title %}Basis pengetahuan{% endblock %}
+{% block page %}knowledge{% endblock %}
+{% block content %}
+<div class="wrap">
+  <div class="kb-head">
     <h1>Basis pengetahuan</h1>
-  </main>
-</body>
-</html>
+    <p>Semua aturan dan data yang dipakai TechSage untuk memilih stack. Tidak ada model yang dilatih; setiap rekomendasi bisa ditelusuri ke aturan di halaman ini.</p>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Bagian basis pengetahuan">
+    <button type="button" role="tab" id="tab-aturan" aria-controls="panel-aturan" aria-selected="true">Aturan</button>
+    <button type="button" role="tab" id="tab-katalog" aria-controls="panel-katalog" aria-selected="false" tabindex="-1">Katalog stack</button>
+    <button type="button" role="tab" id="tab-sumber" aria-controls="panel-sumber" aria-selected="false" tabindex="-1">Sumber data</button>
+  </div>
+  <div role="tabpanel" id="panel-aturan" aria-labelledby="tab-aturan" tabindex="0"><p class="muted">Memuat aturan...</p></div>
+  <div role="tabpanel" id="panel-katalog" aria-labelledby="tab-katalog" tabindex="0" hidden></div>
+  <div role="tabpanel" id="panel-sumber" aria-labelledby="tab-sumber" tabindex="0" hidden></div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/knowledge.js') }}"></script>
+{% endblock %}

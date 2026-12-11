@@ -581,7 +581,8 @@ table { border-collapse: collapse; width: 100%; font-size: var(--fs-6); }
 th, td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--garis); }
 tbody tr:last-child td { border-bottom: 0; }
 th { font-weight: 650; background: #F9FAFA; white-space: nowrap; }
-td.num, th.num { text-align: right; }
+td.num, th.num { text-align: right; padding-left: 8px; padding-right: 12px; }
+th.num { white-space: normal; width: 84px; line-height: 1.3; }
 .kode { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .logika { color: var(--pudar); min-width: 260px; }
 .logika b { color: var(--tinta); font-weight: 650; }
@@ -591,14 +592,14 @@ td.num, th.num { text-align: right; }
 .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
 .filter-bar button[aria-pressed="true"] { background: var(--tinta); color: #fff; border-color: var(--tinta); }
 
-.komp { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; min-width: 220px; }
+.komp { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; min-width: 200px; }
 .komp li { display: grid; grid-template-columns: 10px 1fr; gap: 8px; align-items: center; }
 .komp li::before { content: ""; width: 8px; height: 8px; border-radius: 2px; background: var(--c); }
 .komp li[data-layer="frontend"] { --c: var(--l-frontend); }
 .komp li[data-layer="backend"] { --c: var(--l-backend); }
 .komp li[data-layer="database"] { --c: var(--l-database); }
 .komp li[data-layer="hosting"] { --c: var(--l-hosting); }
-.stack-cell { min-width: 200px; }
+.stack-cell { min-width: 180px; }
 .stack-cell .logos { margin-bottom: 6px; }
 .stack-cell strong { display: block; font-weight: 650; }
 
