@@ -1,6 +1,6 @@
 {
   "versi": 1,
-  "catatan": "jika: daftar kondisi pada jawaban user (semua harus benar). maka: ekspresi pada atribut stack; nilai bisa berupa {\"var\": nama_jawaban}. Operator kondisi: ==, !=, in, intersects, not_intersects, nonempty. Operator atribut: ==, !=, <=, >=, in, contains, subset, intersects. Gabungan: {\"all\": [...]}, {\"any\": [...]}.",
+  "catatan": "jika: daftar kondisi pada jawaban user (semua harus benar). maka: ekspresi pada atribut stack; nilai bisa berupa {\"var\": nama_jawaban}. Operator kondisi: ==, !=, in, intersects, not_intersects, nonempty. Operator atribut: ==, !=, <=, >=, in, contains, subset, intersects. Gabungan: {\"all\": [...]}, {\"any\": [...]}. catatan_gagal: kalimat yang ditampilkan bila soft rule tidak terpenuhi. bonus: tambahan skor MAUT bila soft rule terpenuhi.",
   "filter": [
     {
       "id": "R01",
@@ -225,6 +225,7 @@
       "id": "R10",
       "nama": "Data dokumen",
       "kekuatan": "soft",
+      "bonus": 0.05,
       "bisa_dilonggarkan": false,
       "jika": [
         {
@@ -241,7 +242,8 @@
           "keduanya"
         ]
       },
-      "penjelasan": "Datamu fleksibel seperti JSON, dan database stack ini berbasis dokumen."
+      "penjelasan": "Datamu fleksibel seperti JSON, dan database stack ini berbasis dokumen.",
+      "catatan_gagal": "Database stack ini relasional, bukan dokumen. Data JSON tetap bisa disimpan, tetapi kurang fleksibel."
     },
     {
       "id": "R11",
@@ -306,6 +308,7 @@
       "id": "R14",
       "nama": "Realtime bawaan",
       "kekuatan": "soft",
+      "bonus": 0.05,
       "bisa_dilonggarkan": false,
       "jika": [
         {
@@ -319,12 +322,14 @@
         "op": "==",
         "nilai": true
       },
-      "penjelasan": "Kamu butuh fitur realtime, dan stack ini sudah menyediakannya tanpa setup tambahan."
+      "penjelasan": "Kamu butuh fitur realtime, dan stack ini sudah menyediakannya tanpa setup tambahan.",
+      "catatan_gagal": "Realtime belum tersedia bawaan; perlu pustaka tambahan seperti WebSocket atau Socket.IO."
     },
     {
       "id": "R15",
       "nama": "Login bawaan",
       "kekuatan": "soft",
+      "bonus": 0.05,
       "bisa_dilonggarkan": false,
       "jika": [
         {
@@ -338,12 +343,14 @@
         "op": "==",
         "nilai": true
       },
-      "penjelasan": "Pengguna perlu login, dan stack ini punya fitur autentikasi bawaan."
+      "penjelasan": "Pengguna perlu login, dan stack ini punya fitur autentikasi bawaan.",
+      "catatan_gagal": "Login belum tersedia bawaan; perlu pustaka atau layanan autentikasi tambahan."
     },
     {
       "id": "R16",
       "nama": "Cepat untuk tim kecil",
       "kekuatan": "soft",
+      "bonus": 0.05,
       "bisa_dilonggarkan": false,
       "jika": [
         {
@@ -362,12 +369,14 @@
         "op": ">=",
         "nilai": 4
       },
-      "penjelasan": "Kamu mengerjakan sendiri, dan stack ini terkenal cepat untuk dikembangkan."
+      "penjelasan": "Kamu mengerjakan sendiri, dan stack ini terkenal cepat untuk dikembangkan.",
+      "catatan_gagal": "Pengembangannya tidak secepat stack lain untuk dikerjakan sendirian."
     },
     {
       "id": "R17",
       "nama": "Bahasa yang dikuasai",
       "kekuatan": "soft",
+      "bonus": 0.1,
       "bisa_dilonggarkan": false,
       "jika": [
         {
@@ -382,7 +391,8 @@
           "var": "bahasa_dikuasai"
         }
       },
-      "penjelasan": "Stack ini memakai bahasa yang sudah kamu kuasai."
+      "penjelasan": "Stack ini memakai bahasa yang sudah kamu kuasai.",
+      "catatan_gagal": "Memakai bahasa yang belum kamu kuasai, jadi perlu waktu belajar tambahan."
     },
     {
       "id": "R18",
