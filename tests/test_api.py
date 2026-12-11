@@ -15,6 +15,21 @@ def test_pages_render(client, path):
     response = client.get(path)
     assert response.status_code == 200
     assert "text/html" in response.content_type
+    assert b"js/common.js" in response.data
+
+
+def test_home_counts_come_from_knowledge(client, kb):
+    html = client.get("/").get_data(as_text=True)
+    assert f"{len(kb.filter_rules)} aturan" in html
+    assert f"{len(kb.stacks)} stack" in html
+
+
+def test_static_assets_exist(client, kb):
+    for path in ["/static/css/app.css", "/static/img/logo.svg", "/static/fonts/plus-jakarta-sans-latin-wght.woff2"]:
+        assert client.get(path).status_code == 200
+    for stack in kb.stacks:
+        for name in stack["ikon"]:
+            assert client.get(f"/static/icons/tech/{name}.svg").status_code == 200, name
 
 
 def test_questions(client):

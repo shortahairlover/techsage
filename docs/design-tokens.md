@@ -44,9 +44,9 @@ Skala ukuran (mengikuti skala klasik The Elements of Typographic Style):
 
 | Token | Ukuran | Tebal | Line height | Dipakai untuk |
 |---|---|---|---|---|
-| `--fs-1` | 48 px | 750 | 1,08 | Judul beranda |
-| `--fs-2` | 36 px | 700 | 1,15 | Judul halaman, nama stack peringkat 1 |
-| `--fs-3` | 24 px | 650 | 1,25 | Pertanyaan wizard, judul bagian |
+| `--fs-1` | 48 px | 750 | 1,08 | Judul halaman hasil dan basis pengetahuan (judul beranda dibesarkan ke 56 px) |
+| `--fs-2` | 36 px | 700 | 1,15 | Pertanyaan wizard, nama stack peringkat 1 |
+| `--fs-3` | 24 px | 650 | 1,25 | Judul bagian |
 | `--fs-4` | 18 px | 600 | 1,4 | Nama stack di daftar, label opsi |
 | `--fs-5` | 16 px | 450 | 1,6 | Teks isi |
 | `--fs-6` | 14 px | 500 | 1,45 | Teks pendukung, isi tabel |
