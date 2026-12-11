@@ -1,0 +1,224 @@
+{
+  "versi": 1,
+  "catatan": "jika: daftar kondisi pada jawaban user (semua harus benar). maka: ekspresi pada atribut stack; nilai bisa berupa {\"var\": nama_jawaban}. Operator kondisi: ==, !=, in, intersects, not_intersects, nonempty. Operator atribut: ==, !=, <=, >=, in, contains, subset, intersects. Gabungan: {\"all\": [...]}, {\"any\": [...]}.",
+  "filter": [
+    {
+      "id": "R01",
+      "nama": "Jenis proyek didukung",
+      "kekuatan": "hard",
+      "bisa_dilonggarkan": false,
+      "jika": [],
+      "maka": {"atribut": "jenis_didukung", "op": "contains", "nilai": {"var": "jenis_proyek"}},
+      "penjelasan": "Stack ini memang dipakai untuk jenis proyek yang kamu pilih."
+    },
+    {
+      "id": "R02",
+      "nama": "Deadline pendek",
+      "kekuatan": "hard",
+      "bisa_dilonggarkan": true,
+      "jika": [{"var": "deadline", "op": "==", "nilai": "le2"}],
+      "maka": {"any": [
+        {"atribut": "learning_curve", "op": "<=", "nilai": 2},
+        {"atribut": "bahasa", "op": "subset", "nilai": {"var": "bahasa_dikuasai"}}
+      ]},
+      "penjelasan": "Deadline 2 minggu atau kurang, jadi stack harus mudah dipelajari atau memakai bahasa yang sudah kamu kuasai.",
+      "label_longgar": "Abaikan batas deadline pendek"
+    },
+    {
+      "id": "R03",
+      "nama": "Hosting gratis",
+      "kekuatan": "hard",
+      "bisa_dilonggarkan": true,
+      "jika": [{"var": "budget_hosting", "op": "==", "nilai": "gratis"}],
+      "maka": {"atribut": "free_tier", "op": "==", "nilai": true},
+      "penjelasan": "Budget hosting gratis, jadi stack harus punya opsi hosting atau free tier tanpa biaya.",
+      "label_longgar": "Izinkan hosting berbayar"
+    },
+    {
+      "id": "R04",
+      "nama": "Budget sampai Rp50.000",
+      "kekuatan": "hard",
+      "bisa_dilonggarkan": true,
+      "jika": [{"var": "budget_hosting", "op": "==", "nilai": "le50k"}],
+      "maka": {"atribut": "biaya_min_bulan", "op": "<=", "nilai": 50000},
+      "penjelasan": "Biaya hosting minimum stack ini masih di bawah Rp50.000 per bulan.",
+      "label_longgar": "Naikkan budget hosting"
+    },
+    {
+      "id": "R05",
+      "nama": "Budget sampai Rp200.000",
+      "kekuatan": "hard",
+      "bisa_dilonggarkan": true,
+      "jika": [{"var": "budget_hosting", "op": "==", "nilai": "le200k"}],
+      "maka": {"atribut": "biaya_min_bulan", "op": "<=", "nilai": 200000},
+      "penjelasan": "Biaya hosting minimum stack ini masih di bawah Rp200.000 per bulan.",
+      "label_longgar": "Naikkan budget hosting"
+    },
+    {
+      "id": "R06",
+      "nama": "Android dan iOS sekaligus",
+      "kekuatan": "hard",
+      "bisa_dilonggarkan": true,
+      "jika": [
+        {"var": "jenis_proyek", "op": "==", "nilai": "mobile_app"},
+        {"var": "platform_mobile", "op": "==", "nilai": "keduanya"}
+      ],
+      "maka": {"atribut": "cross_platform", "op": "==", "nilai": true},
+      "penjelasan": "Target Android dan iOS, jadi stack harus cross-platform (satu kode untuk dua platform).",
+      "label_longgar": "Cukup satu platform dulu"
+    },
+    {
+      "id": "R07",
+      "nama": "Mendukung iOS",
+      "kekuatan": "hard",
+      "bisa_dilonggarkan": true,
+      "jika": [
+        {"var": "jenis_proyek", "op": "==", "nilai": "mobile_app"},
+        {"var": "platform_mobile", "op": "==", "nilai": "ios"}
+      ],
+      "maka": {"atribut": "platform", "op": "contains", "nilai": "ios"},
+      "penjelasan": "Target iOS, jadi stack harus bisa menghasilkan aplikasi iOS.",
+      "label_longgar": "Pertimbangkan Android dulu"
+    },
+    {
+      "id": "R08",
+      "nama": "Mendukung Android",
+      "kekuatan": "hard",
+      "bisa_dilonggarkan": true,
+      "jika": [
+        {"var": "jenis_proyek", "op": "==", "nilai": "mobile_app"},
+        {"var": "platform_mobile", "op": "==", "nilai": "android"}
+      ],
+      "maka": {"atribut": "platform", "op": "contains", "nilai": "android"},
+      "penjelasan": "Target Android, jadi stack harus bisa menghasilkan aplikasi Android.",
+      "label_longgar": "Pertimbangkan iOS dulu"
+    },
+    {
+      "id": "R09",
+      "nama": "Data relasional",
+      "kekuatan": "hard",
+      "bisa_dilonggarkan": true,
+      "jika": [{"var": "tipe_data", "op": "==", "nilai": "relasional"}],
+      "maka": {"atribut": "tipe_db", "op": "in", "nilai": ["relasional", "keduanya"]},
+      "penjelasan": "Datamu berupa tabel yang saling berhubungan, jadi database stack ini relasional.",
+      "label_longgar": "Izinkan database dokumen"
+    },
+    {
+      "id": "R10",
+      "nama": "Data dokumen",
+      "kekuatan": "soft",
+      "bisa_dilonggarkan": false,
+      "jika": [{"var": "tipe_data", "op": "==", "nilai": "dokumen"}],
+      "maka": {"atribut": "tipe_db", "op": "in", "nilai": ["dokumen", "keduanya"]},
+      "penjelasan": "Datamu fleksibel seperti JSON, dan database stack ini berbasis dokumen."
+    },
+    {
+      "id": "R11",
+      "nama": "Bisa offline",
+      "kekuatan": "hard",
+      "bisa_dilonggarkan": true,
+      "jika": [{"var": "butuh_offline", "op": "==", "nilai": true}],
+      "maka": {"atribut": "offline_support", "op": "==", "nilai": true},
+      "penjelasan": "Aplikasi harus jalan tanpa internet, dan stack ini mendukung penyimpanan atau mode offline.",
+      "label_longgar": "Boleh wajib online"
+    },
+    {
+      "id": "R12",
+      "nama": "Siap untuk produk nyata",
+      "kekuatan": "hard",
+      "bisa_dilonggarkan": true,
+      "jika": [{"var": "skala", "op": "==", "nilai": "produk_nyata"}],
+      "maka": {"atribut": "skalabilitas", "op": ">=", "nilai": 4},
+      "penjelasan": "Untuk produk yang dipakai banyak orang, stack ini punya skalabilitas tinggi.",
+      "label_longgar": "Mulai dari skala kecil dulu"
+    },
+    {
+      "id": "R13",
+      "nama": "Machine learning butuh Python",
+      "kekuatan": "hard",
+      "bisa_dilonggarkan": false,
+      "jika": [{"var": "jenis_proyek", "op": "==", "nilai": "ml_data"}],
+      "maka": {"atribut": "bahasa", "op": "contains", "nilai": "python"},
+      "penjelasan": "Proyek machine learning dan data hampir selalu memakai ekosistem Python, dan stack ini berbasis Python."
+    },
+    {
+      "id": "R14",
+      "nama": "Realtime bawaan",
+      "kekuatan": "soft",
+      "bisa_dilonggarkan": false,
+      "jika": [{"var": "butuh_realtime", "op": "==", "nilai": true}],
+      "maka": {"atribut": "realtime_bawaan", "op": "==", "nilai": true},
+      "penjelasan": "Kamu butuh fitur realtime, dan stack ini sudah menyediakannya tanpa setup tambahan."
+    },
+    {
+      "id": "R15",
+      "nama": "Login bawaan",
+      "kekuatan": "soft",
+      "bisa_dilonggarkan": false,
+      "jika": [{"var": "butuh_auth", "op": "==", "nilai": true}],
+      "maka": {"atribut": "auth_bawaan", "op": "==", "nilai": true},
+      "penjelasan": "Pengguna perlu login, dan stack ini punya fitur autentikasi bawaan."
+    },
+    {
+      "id": "R16",
+      "nama": "Cepat untuk tim kecil",
+      "kekuatan": "soft",
+      "bisa_dilonggarkan": false,
+      "jika": [
+        {"var": "ukuran_tim", "op": "==", "nilai": "1"},
+        {"var": "skala", "op": "!=", "nilai": "produk_nyata"}
+      ],
+      "maka": {"atribut": "dev_speed", "op": ">=", "nilai": 4},
+      "penjelasan": "Kamu mengerjakan sendiri, dan stack ini terkenal cepat untuk dikembangkan."
+    },
+    {
+      "id": "R17",
+      "nama": "Bahasa yang dikuasai",
+      "kekuatan": "soft",
+      "bisa_dilonggarkan": false,
+      "jika": [{"var": "bahasa_dikuasai", "op": "nonempty"}],
+      "maka": {"atribut": "bahasa", "op": "intersects", "nilai": {"var": "bahasa_dikuasai"}},
+      "penjelasan": "Stack ini memakai bahasa yang sudah kamu kuasai."
+    }
+  ],
+  "kompatibilitas": [
+    {
+      "id": "K01",
+      "nama": "Produk nyata dengan hosting gratis",
+      "jika": [
+        {"var": "skala", "op": "==", "nilai": "produk_nyata"},
+        {"var": "budget_hosting", "op": "==", "nilai": "gratis"}
+      ],
+      "pesan": "Produk yang dipakai banyak orang di hosting gratis berisiko kena batas kuota. Siapkan rencana kalau penggunanya bertambah."
+    },
+    {
+      "id": "K02",
+      "nama": "Game sendirian dengan deadline pendek",
+      "jika": [
+        {"var": "jenis_proyek", "op": "==", "nilai": "game"},
+        {"var": "deadline", "op": "==", "nilai": "le2"},
+        {"var": "ukuran_tim", "op": "==", "nilai": "1"}
+      ],
+      "pesan": "Membuat game sendirian dalam 2 minggu itu berat. Kecilkan cakupannya, misalnya satu level atau satu mekanik utama."
+    },
+    {
+      "id": "K03",
+      "nama": "iOS tanpa bahasa yang cocok",
+      "jika": [
+        {"var": "jenis_proyek", "op": "==", "nilai": "mobile_app"},
+        {"var": "platform_mobile", "op": "in", "nilai": ["ios", "keduanya"]},
+        {"var": "bahasa_dikuasai", "op": "not_intersects", "nilai": ["swift", "dart", "javascript", "typescript", "csharp"]}
+      ],
+      "pesan": "Aplikasi iOS native butuh Swift dan perangkat Mac. Stack cross-platform biasanya lebih realistis kalau belum menguasai Swift."
+    },
+    {
+      "id": "K04",
+      "nama": "Web app yang harus offline",
+      "jika": [
+        {"var": "jenis_proyek", "op": "==", "nilai": "web_app"},
+        {"var": "butuh_offline", "op": "==", "nilai": true}
+      ],
+      "pesan": "Aplikasi web yang jalan tanpa internet butuh teknik PWA, jadi pilihan stack-nya lebih sedikit."
+    }
+  ]
+}
